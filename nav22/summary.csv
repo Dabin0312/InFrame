@@ -1,0 +1,64 @@
+site,split,goal,mode,n,present,success,geometry_success,stop,false_stop_absent,forward,blocked,path_m
+reserve,fresh,coffee maker,official,6,True,0,0,0,0,725,156,146.37356835086285
+reserve,fresh,coffee maker,before,6,True,0,0,0,0,307,88,57.29252413096309
+reserve,fresh,coffee maker,after,6,True,0,0,0,0,307,88,57.29252413096309
+reserve,removed,coffee maker,official,6,False,0,0,0,0,693,129,144.58740060264728
+reserve,removed,coffee maker,before,6,False,0,0,0,0,322,76,64.36433948959703
+reserve,removed,coffee maker,after,6,False,0,0,0,0,322,76,64.36433948959703
+Zgrinder,fresh,coffee maker,official,6,False,0,0,0,0,853,152,180.16462543849144
+Zgrinder,fresh,coffee maker,before,6,False,0,0,0,0,240,57,47.864385147775714
+Zgrinder,fresh,coffee maker,after,6,False,0,0,0,0,240,57,47.864385147775714
+Y,fresh,coffee maker,official,6,True,0,0,0,0,1094,505,158.02980121036506
+Y,fresh,coffee maker,before,6,True,0,0,2,0,285,82,54.654728078149446
+Y,fresh,coffee maker,after,6,True,5,6,6,0,180,1,44.96933239569766
+Y,removed,coffee maker,official,6,False,0,0,0,0,943,117,210.31783924661622
+Y,removed,coffee maker,before,6,False,0,0,1,1,209,44,43.78365739847123
+Y,removed,coffee maker,after,6,False,0,0,0,0,203,12,48.56514004788578
+Ygrinder,fresh,coffee maker,official,6,False,0,0,1,1,1193,731,124.85417609011097
+Ygrinder,fresh,coffee maker,before,6,False,0,0,0,0,175,44,34.12745641886852
+Ygrinder,fresh,coffee maker,after,6,False,0,0,0,0,264,38,58.44211556789365
+X,fresh,coffee maker,official,6,True,0,0,0,0,1055,719,92.99309157788616
+X,fresh,coffee maker,before,6,True,4,6,6,0,178,8,44.299636765156905
+X,fresh,coffee maker,after,6,True,4,6,6,0,178,8,44.299636765156905
+U,fresh,coffee maker,official,6,True,0,0,0,0,1435,347,274.47989645163216
+U,fresh,coffee maker,before,6,True,4,4,4,0,257,34,58.37310091252668
+U,fresh,coffee maker,after,6,True,4,4,4,0,257,34,58.37310091252668
+Ugrinder,fresh,coffee maker,official,6,False,0,0,0,0,1299,53,313.1728933129904
+Ugrinder,fresh,coffee maker,before,6,False,0,0,0,0,288,51,62.39033526666745
+Ugrinder,fresh,coffee maker,after,6,False,0,0,0,0,288,51,62.39033526666745
+U,removed,coffee maker,official,6,False,0,0,0,0,1292,40,314.86729178528793
+U,removed,coffee maker,before,6,False,0,0,0,0,354,97,68.87326001943015
+U,removed,coffee maker,after,6,False,0,0,0,0,354,97,68.87326001943015
+W,fresh,coffee maker,official,6,True,0,0,0,0,526,279,70.3909876123146
+W,fresh,coffee maker,before,6,True,1,1,1,0,210,141,22.716357052917214
+W,fresh,coffee maker,after,6,True,1,1,1,0,210,141,22.716357052917214
+V,fresh,coffee maker,official,6,True,0,0,0,0,1247,14,308.55012226674876
+V,fresh,coffee maker,before,6,True,5,6,6,0,194,2,48.42517663556798
+V,fresh,coffee maker,after,6,True,5,6,6,0,194,2,48.42517663556798
+devP,fresh,coffee maker,official,2,True,0,0,0,0,341,0,85.25033152071597
+devP,fresh,coffee maker,before,2,True,2,2,2,0,213,28,47.445653290648195
+devP,fresh,coffee maker,after,2,True,2,2,2,0,213,28,47.445653290648195
+devD,fresh,coffee maker,official,1,True,0,1,1,0,215,8,52.06158442036028
+devD,fresh,coffee maker,before,1,True,1,1,1,0,28,0,6.9999955288333755
+devD,fresh,coffee maker,after,1,True,1,1,1,0,28,0,6.9999955288333755
+Q,fresh,coffee maker,official,8,True,0,0,0,0,1480,339,287.43722744242865
+Q,fresh,coffee maker,before,8,True,3,8,8,0,348,5,86.79829158760344
+Q,fresh,coffee maker,after,8,True,3,8,8,0,348,5,86.79829158760344
+Q,fresh,mirror,official,8,True,2,2,2,0,1379,261,282.865261294708
+Q,fresh,mirror,before,8,True,2,2,3,0,1098,65,261.48828516144073
+Q,fresh,mirror,after,8,True,2,2,3,0,1098,65,261.48828516144073
+Q,fresh,basket,official,8,True,0,0,5,0,1342,937,104.88684449014688
+Q,fresh,basket,before,8,True,0,0,0,0,1885,149,440.9616181177487
+Q,fresh,basket,after,8,True,0,0,0,0,1885,149,440.9616181177487
+Q,removed,coffee maker,official,8,False,0,0,0,0,1467,90,346.6863286774062
+Q,removed,coffee maker,before,8,False,0,0,0,0,843,435,105.1008563890334
+Q,removed,coffee maker,after,8,False,0,0,0,0,843,435,105.1008563890334
+R,removed,coffee maker,official,4,False,0,0,0,0,765,452,83.22031390413204
+R,removed,coffee maker,before,4,False,0,0,0,0,134,10,31.54677351805948
+R,removed,coffee maker,after,4,False,0,0,0,0,134,10,31.54677351805948
+M,fresh,coffee maker,official,4,False,0,0,0,0,750,339,108.23446523529651
+M,fresh,coffee maker,before,4,False,0,0,0,0,142,11,33.21272588984081
+M,fresh,coffee maker,after,4,False,0,0,0,0,142,11,33.21272588984081
+L,fresh,coffee maker,official,8,False,0,0,0,0,1543,66,371.7925297768566
+L,fresh,coffee maker,before,8,False,0,0,0,0,677,153,139.03988071465113
+L,fresh,coffee maker,after,8,False,0,0,0,0,677,153,139.03988071465113

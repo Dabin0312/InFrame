@@ -1,0 +1,31 @@
+{
+  "sha": "91a6c8763691a8cfc7ed664b565d147827832ebe385effd5a09ca84aa4b37cef",
+  "parent": "e321d2efa7c85c1be8338895fcefbfbba98b7b4dcbf7c3db77f52e2880050eb4",
+  "previous": "f29a1d214a39a4a57b02bf84efd1c0abd9a12ce3a5b77f85aff821db5defed92",
+  "official": "9615be13e1a8a873e4997faa7b5dcf38eb5f5e4080fb8e99c12e0a4b0ed631cb",
+  "source": "Y closed-loop counterfactual branch supervision plus earlier protected terminal RGBs",
+  "heldout": "108736872_177263607",
+  "stats": {
+    "unique_offenders": 11,
+    "protected": 34,
+    "min_clearance": 2.4827609062194824,
+    "preserved_terminal_max_penalty": 0.0,
+    "width": 65.0,
+    "ridge": 0.001
+  },
+  "base_stats": {
+    "teacher_rows": 798,
+    "reference_correct": 59,
+    "reference_frames": 59,
+    "paired": 202,
+    "source_frames": 2625,
+    "protected": 28,
+    "protected_max_penalty": 0.0
+  },
+  "files": {
+    "r22b_fit.py": "0d4b50c16ee09769b3459c30bacb5e892a430954c208b80cf567ebdc48e803ed",
+    "r22b_policy.py": "340a282ef9f290e2689d47593d212b10d4d95502fd2992488eaa71393d32d58d",
+    "r22b_model.py": "89fe9d34e4efdf813f549e267c28cdcae8d82d638aa4267a680131db92da924c",
+    "r22_mine.py": "a25b8e6055741a51db15dca9e7d04a252b7e509808309f6ae0e16ab09f328e56"
+  }
+}

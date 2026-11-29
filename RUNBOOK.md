@@ -1,4 +1,6 @@
-# 처음 실행하는 순서
+# H4 · 의미 지도와 Go2 모의 실험 재현
+
+현재 OVSegDT 기반 정책은 [주행 비교 화면](https://dabin0312.github.io/InFrame/navigation.html)에서 볼 수 있다. 이 문서의 단계 0~7과 v0.7.0 릴리스는 H4 실험에 해당한다.
 
 **영상만 보려면** [교사 주행](https://github.com/Dabin0312/InFrame/raw/refs/heads/main/evidence/teacher-run.mp4), [학생 비교](https://github.com/Dabin0312/InFrame/raw/refs/heads/main/evidence/student-comparison.mp4), [개선 후 남은 실패](https://github.com/Dabin0312/InFrame/raw/refs/heads/main/evidence/remaining-failure.mp4), [정상 정지와 입력 단절](https://github.com/Dabin0312/InFrame/raw/refs/heads/main/evidence/go2-stop.mp4)을 연다. MP4가 다운로드되면 로컬 플레이어로 재생한다. [검증 기록](evidence/)에는 각 숫자의 JSON·CSV 원본이 있다.
 

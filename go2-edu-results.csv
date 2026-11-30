@@ -83,3 +83,21 @@ edu-floor,laundry hamper,J03R,False,False,time_limit,,False,False,50.0,224,30
 edu-floor,laundry hamper,J04R,False,False,time_limit,,False,False,8.5,83,57
 edu-floor,laundry hamper,J05,False,False,time_limit,,False,False,31.74,188,68
 edu-floor,laundry hamper,J06R,False,False,time_limit,,False,False,8.68,74,45
+edu-official,coffee maker,J01,False,False,time_limit,,False,False,44.53,186,9
+edu-official,coffee maker,J02R,True,True,time_limit,,False,False,29.69,145,35
+edu-official,coffee maker,J03R,True,False,time_limit,,False,False,36.83,168,25
+edu-official,coffee maker,J04R,False,False,time_limit,,False,False,0.0,10,10
+edu-official,coffee maker,J05,True,True,time_limit,,False,False,28.46,154,45
+edu-official,coffee maker,J06R,False,False,time_limit,,False,False,0.0,0,0
+edu-official,vase,J01,True,False,time_limit,,False,False,6.35,187,166
+edu-official,vase,J02R,False,False,time_limit,,False,False,3.52,89,76
+edu-official,vase,J03R,True,False,time_limit,,False,False,7.57,388,359
+edu-official,vase,J04R,True,False,policy_stop,251,False,False,11.33,89,52
+edu-official,vase,J05,True,False,time_limit,,False,False,4.9,440,423
+edu-official,vase,J06R,False,False,policy_stop,25,False,False,0.0,8,8
+edu-official,guitar,J01,False,False,time_limit,,False,False,28.03,179,71
+edu-official,guitar,J02R,False,False,time_limit,,False,False,15.88,101,82
+edu-official,guitar,J03R,False,False,time_limit,,False,False,41.11,188,29
+edu-official,guitar,J04R,False,False,time_limit,,False,False,1.14,69,66
+edu-official,guitar,J05,False,False,time_limit,,False,False,38.74,179,29
+edu-official,guitar,J06R,False,False,time_limit,,False,False,0.0,0,0

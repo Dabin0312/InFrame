@@ -1,0 +1,496 @@
+[
+  {
+    "group": "university",
+    "id": "Materials404",
+    "truth": "outside",
+    "v8": "unreadable",
+    "v9": "unreadable",
+    "sha256": "fab10a0cbb88102e00776f38f30c0230f7def0dc2191982e66a361ab29fe1cfa",
+    "source": "https://www.kmou.ac.kr/old_data/mv_safe_notice_final_2017_1.pdf#page=116",
+    "reference": "점검표의 충압상태불량·사진 순번과 대조. 판독 가능한 사진만 고르지 않고 포함.",
+    "v8_reason": "pointer_or_band_uncertain",
+    "v9_reason": "pointer_or_band_uncertain",
+    "v8_request": "approach",
+    "v9_request": "recenter_valve",
+    "v8_box": [
+      15,
+      95,
+      59,
+      138
+    ],
+    "v9_box": [
+      15,
+      95,
+      59,
+      138
+    ]
+  },
+  {
+    "group": "university",
+    "id": "Environment502",
+    "truth": "outside",
+    "v8": "unreadable",
+    "v9": "unreadable",
+    "sha256": "1501fd9dc833a743d390eb9912a7a07a5f70a032e36f83134e9fb9f0a15b8cce",
+    "source": "https://www.kmou.ac.kr/old_data/mv_safe_notice_final_2017_1.pdf#page=123",
+    "reference": "점검표의 충압상태불량·사진 순번과 대조. 판독 가능한 사진만 고르지 않고 포함.",
+    "v8_reason": "pointer_or_band_uncertain",
+    "v9_reason": "pointer_or_band_uncertain",
+    "v8_request": "approach",
+    "v9_request": "lateral",
+    "v8_box": [
+      74,
+      27,
+      151,
+      103
+    ],
+    "v9_box": [
+      74,
+      27,
+      151,
+      103
+    ]
+  },
+  {
+    "group": "university",
+    "id": "Semiconductor",
+    "truth": "outside",
+    "v8": "outside",
+    "v9": "outside",
+    "sha256": "3a7f75d51fd5feb4aafb9c09a8d816c436a84d4960e0733b096a37a84967de66",
+    "source": "https://www.kmou.ac.kr/old_data/mv_safe_notice_final_2017_1.pdf#page=94",
+    "reference": "점검표의 충압상태불량·사진 순번과 대조. 판독 가능한 사진만 고르지 않고 포함.",
+    "v8_reason": "field_pointer_and_printed_band",
+    "v9_reason": "field_pointer_and_printed_band",
+    "v8_request": "confirm",
+    "v9_request": "confirm",
+    "v8_box": [
+      84,
+      33,
+      234,
+      189
+    ],
+    "v9_box": [
+      84,
+      33,
+      234,
+      189
+    ]
+  },
+  {
+    "group": "hospitality",
+    "id": "K171",
+    "truth": "outside",
+    "v8": "outside",
+    "v9": "outside",
+    "sha256": "99101f065e87f991105c6cbd835ed4e3bc08de0eec881904887a921af24033f7",
+    "source": "https://www.kmou.ac.kr/old_data/mv_safe_notice_final_2016.pdf#page=171",
+    "reference": "당해 정밀안전진단표와 해당 사진 순번",
+    "v8_reason": "field_pointer_and_printed_band",
+    "v9_reason": "field_pointer_and_printed_band",
+    "v8_request": "confirm",
+    "v9_request": "confirm",
+    "v8_box": [
+      109,
+      89,
+      217,
+      198
+    ],
+    "v9_box": [
+      109,
+      89,
+      217,
+      198
+    ]
+  },
+  {
+    "group": "hospitality",
+    "id": "K196",
+    "truth": "outside",
+    "v8": "outside",
+    "v9": "outside",
+    "sha256": "0c16c089d5302aa89b655f56e4fed476c34922ea5bac21213a9cd77d17459669",
+    "source": "https://www.kmou.ac.kr/old_data/mv_safe_notice_final_2016.pdf#page=196",
+    "reference": "당해 정밀안전진단표와 해당 사진 순번",
+    "v8_reason": "aligned_pointer_and_band_in_repeated_crops",
+    "v9_reason": "aligned_pointer_and_band_in_repeated_crops",
+    "v8_request": "confirm",
+    "v9_request": "confirm",
+    "v8_box": [
+      107,
+      54,
+      220,
+      167
+    ],
+    "v9_box": [
+      107,
+      54,
+      220,
+      167
+    ]
+  },
+  {
+    "group": "hospitality",
+    "id": "K268",
+    "truth": "outside",
+    "v8": "outside",
+    "v9": "outside",
+    "sha256": "df3375c6c147555dfa93be94d5221a7643b99826ff984015a355e3b2fe7128cf",
+    "source": "https://www.kmou.ac.kr/old_data/mv_safe_notice_final_2016.pdf#page=268",
+    "reference": "당해 정밀안전진단표와 해당 사진 순번",
+    "v8_reason": "field_pointer_and_printed_band",
+    "v9_reason": "field_pointer_and_printed_band",
+    "v8_request": "confirm",
+    "v9_request": "confirm",
+    "v8_box": [
+      90,
+      72,
+      217,
+      201
+    ],
+    "v9_box": [
+      90,
+      72,
+      217,
+      201
+    ]
+  },
+  {
+    "group": "hospitality",
+    "id": "K356",
+    "truth": "outside",
+    "v8": "unreadable",
+    "v9": "outside",
+    "sha256": "8d4b399c75013630ef58724ee033a96f4f4f2a7f45a3b9a724453a3f3eae3534",
+    "source": "https://www.kmou.ac.kr/old_data/mv_safe_notice_final_2016.pdf#page=356",
+    "reference": "당해 정밀안전진단표와 해당 사진 순번",
+    "v8_reason": "tip_and_ink_disagree",
+    "v9_reason": "silver_shaft_on_coloured_sector",
+    "v8_request": "approach",
+    "v9_request": "confirm",
+    "v8_box": [
+      58,
+      0,
+      248,
+      161
+    ],
+    "v9_box": [
+      58,
+      0,
+      248,
+      161
+    ]
+  },
+  {
+    "group": "hospitality",
+    "id": "K438",
+    "truth": "outside",
+    "v8": "outside",
+    "v9": "outside",
+    "sha256": "d047abbf3aa28dd1332c27987d8df5e851e40b569cf7f8f73e0e4261ec32a1ff",
+    "source": "https://www.kmou.ac.kr/old_data/mv_safe_notice_final_2016.pdf#page=438",
+    "reference": "당해 정밀안전진단표와 해당 사진 순번",
+    "v8_reason": "field_pointer_and_printed_band",
+    "v9_reason": "field_pointer_and_printed_band",
+    "v8_request": "confirm",
+    "v9_request": "confirm",
+    "v8_box": [
+      115,
+      44,
+      229,
+      161
+    ],
+    "v9_box": [
+      115,
+      44,
+      229,
+      161
+    ]
+  },
+  {
+    "group": "hospitality",
+    "id": "K448",
+    "truth": "outside",
+    "v8": "outside",
+    "v9": "outside",
+    "sha256": "ee77c4abf76271d0e155dc51e1c02084345837a3d5ed441df70258509cc1b08e",
+    "source": "https://www.kmou.ac.kr/old_data/mv_safe_notice_final_2016.pdf#page=448",
+    "reference": "당해 정밀안전진단표와 해당 사진 순번",
+    "v8_reason": "field_pointer_and_printed_band",
+    "v9_reason": "field_pointer_and_printed_band",
+    "v8_request": "confirm",
+    "v9_request": "confirm",
+    "v8_box": [
+      137,
+      17,
+      260,
+      141
+    ],
+    "v9_box": [
+      137,
+      17,
+      260,
+      141
+    ]
+  },
+  {
+    "group": "prospective",
+    "id": "S156",
+    "truth": "outside",
+    "v8": "unreadable",
+    "v9": "unreadable",
+    "sha256": "585ef2aabb1404ef7c20e3c2ec334ef599de140a240d1201fafdbeebe081d059",
+    "source": "https://www.shinhan.ac.kr/bbs/kr/197/90886/download.do#page=156",
+    "reference": "기도관 B2010 현장 관련 사진과 충압 부족 점검표. 개선 예시 열 제외",
+    "v8_reason": "tip_and_ink_disagree",
+    "v9_reason": "tip_and_ink_disagree",
+    "v8_request": "approach",
+    "v9_request": "lateral",
+    "v8_box": [
+      268,
+      119,
+      341,
+      188
+    ],
+    "v9_box": [
+      268,
+      119,
+      341,
+      188
+    ]
+  },
+  {
+    "group": "prospective",
+    "id": "S249",
+    "truth": "outside",
+    "v8": "outside",
+    "v9": "outside",
+    "sha256": "6943e908e2f9c2630aebd7e5cc10aab68976285c09df92b12b6b86775b20b255",
+    "source": "https://www.shinhan.ac.kr/bbs/kr/197/90886/download.do#page=249",
+    "reference": "기도관 2200 현장 관련 사진과 충압 부족 점검표. 개선 예시 열 제외",
+    "v8_reason": "field_pointer_and_printed_band",
+    "v9_reason": "field_pointer_and_printed_band",
+    "v8_request": "confirm",
+    "v9_request": "confirm",
+    "v8_box": [
+      234,
+      69,
+      465,
+      289
+    ],
+    "v9_box": [
+      234,
+      69,
+      465,
+      289
+    ]
+  },
+  {
+    "group": "prospective",
+    "id": "S387",
+    "truth": "outside",
+    "v8": "outside",
+    "v9": "outside",
+    "sha256": "6b574bb31a600c82f46759d980033df470d4f561b8ec610f77891b07141be7e1",
+    "source": "https://www.shinhan.ac.kr/bbs/kr/197/90886/download.do#page=387",
+    "reference": "은혜관 5140 현장 관련 사진과 충압 부족 점검표. 개선 예시 열 제외",
+    "v8_reason": "confirmed_pointer_outside_observed_band",
+    "v9_reason": "confirmed_pointer_outside_observed_band",
+    "v8_request": "confirm",
+    "v9_request": "confirm",
+    "v8_box": [
+      255,
+      114,
+      430,
+      285
+    ],
+    "v9_box": [
+      255,
+      114,
+      430,
+      285
+    ]
+  },
+  {
+    "group": "prospective",
+    "id": "YeosuW",
+    "truth": "outside",
+    "v8": "outside",
+    "v9": "outside",
+    "sha256": "8308877d2e72e5962f5c1483a66ed91512ff74e5a4b59849ea608efc3cec60fe",
+    "source": "https://www.nhanews.com/news/articleView.html?idxno=81527",
+    "reference": "웅천생태터널. 같은 원본의 왼쪽 계기와 오른쪽 제조 라벨.",
+    "v8_reason": "pointer_outside_green",
+    "v9_reason": "pointer_outside_green",
+    "v8_request": "confirm",
+    "v9_request": "confirm",
+    "v8_box": [
+      0,
+      165,
+      647,
+      856
+    ],
+    "v9_box": [
+      0,
+      165,
+      647,
+      856
+    ]
+  },
+  {
+    "group": "prospective",
+    "id": "YeosuO",
+    "truth": "outside",
+    "v8": "outside",
+    "v9": "outside",
+    "sha256": "9c651b41442722c242b18876601108f5c22969de4bc8d61ba38f7194e59d7a65",
+    "source": "https://www.nhanews.com/news/articleView.html?idxno=90125",
+    "reference": "박람회터널. 현장 촬영자가 범위 이탈을 명시.",
+    "v8_reason": "coloured_tip_outside_green",
+    "v9_reason": "coloured_tip_outside_green",
+    "v8_request": "confirm",
+    "v9_request": "confirm",
+    "v8_box": [
+      310,
+      393,
+      910,
+      984
+    ],
+    "v9_box": [
+      310,
+      393,
+      910,
+      984
+    ]
+  },
+  {
+    "group": "prospective",
+    "id": "Davis",
+    "truth": "inside",
+    "v8": "inside",
+    "v9": "inside",
+    "sha256": "b9a24cc8cbd642c3d46fe3a5eba550a3a9e8f2e720d77d4710b230ff1d459340",
+    "source": "https://www.bftv.ucdavis.edu/sites/g/files/dgvnsk1346/files/inline-files/FST%20LabSafetySeminar%202024%20with%20notes.pdf#page=40",
+    "reference": "빨간 몸체, 녹색 점검 태그. 계기판 확대 원본에서 노란 바늘 끝이 녹색 내부. 사진 표기 기준.",
+    "v8_reason": "green_print_beyond_stable_pointer",
+    "v9_reason": "green_print_beyond_stable_pointer",
+    "v8_request": "confirm",
+    "v9_request": "confirm",
+    "v8_box": [
+      23,
+      82,
+      140,
+      189
+    ],
+    "v9_box": [
+      23,
+      82,
+      140,
+      189
+    ]
+  },
+  {
+    "group": "prospective",
+    "id": "Hanford",
+    "truth": "unverified",
+    "v8": "outside",
+    "v9": "outside",
+    "sha256": "d7ac0a138538f6f85cc50c3c70403c767ba407a52f8ce7c8e609142fd50fc32c",
+    "source": "https://www.hanford.gov/files.cfm/A%20-%20Fire%20Protection%20Inspection%20%28RL-VPP%20Web%29.pdf#page=14",
+    "reference": "교육 자료에서 정상 범위 확인을 안내하지만 이 설치 기기의 원본만으로 바늘 끝을 독립 확정하지 못해 채점 제외.",
+    "v8_reason": "tip_and_printed_sector",
+    "v9_reason": "tip_and_printed_sector",
+    "v8_request": "confirm",
+    "v9_request": "confirm",
+    "v8_box": [
+      202,
+      9,
+      287,
+      91
+    ],
+    "v9_box": [
+      202,
+      9,
+      287,
+      91
+    ]
+  },
+  {
+    "group": "prospective",
+    "id": "Carolina",
+    "truth": "unverified",
+    "v8": "unreadable",
+    "v9": "unreadable",
+    "sha256": "87d64afe4c39b65763216421385b87432686540c3553591aab94c5532884c34e",
+    "source": "https://sc.edu/about/offices_and_divisions/ehs/documents/chem_lab_safety/fire-extinguisher-monthly-checks.pdf",
+    "reference": "교육 자료에서 정상 범위 확인을 안내하지만 이 설치 기기의 원본만으로 바늘 끝을 독립 확정하지 못해 채점 제외.",
+    "v8_reason": "dial_found_reading_unresolved",
+    "v9_reason": "dial_found_reading_unresolved",
+    "v8_request": "approach",
+    "v9_request": "lateral",
+    "v8_box": [
+      182,
+      209,
+      253,
+      277
+    ],
+    "v9_box": [
+      182,
+      209,
+      253,
+      277
+    ]
+  },
+  {
+    "group": "normal",
+    "id": "SHSU21",
+    "truth": "inside",
+    "v8": "inside",
+    "v9": "inside",
+    "sha256": "78776319c42b2b7fc6f251aa379e33ab3246613891d635069215c55c19353cc3",
+    "source": "https://sacscoc.shsu.edu/2025/support-docs/13.8/10.MonthlyFireExtinguisherInspection.pdf#page=4",
+    "reference": "공개 원본상 바늘 끝이 녹색 내부. 기기 식별: 빨간 손잡이·벽면 목재·BELTON 태그",
+    "v8_reason": "high_resolution_dial_and_pointer",
+    "v9_reason": "high_resolution_dial_and_pointer",
+    "v8_request": "confirm",
+    "v9_request": "confirm",
+    "v8_box": [
+      457,
+      238,
+      586,
+      359
+    ],
+    "v9_box": [
+      457,
+      238,
+      586,
+      359
+    ]
+  },
+  {
+    "group": "normal",
+    "id": "SHSU24",
+    "truth": "inside",
+    "v8": "unreadable",
+    "v9": "unreadable",
+    "sha256": "c5b730abd6dbcf975f573a710036972b302f6da072adbf9406ba98726343f146",
+    "source": "https://sacscoc.shsu.edu/2025/support-docs/13.8/10.MonthlyFireExtinguisherInspection.pdf#page=4",
+    "reference": "공개 원본상 바늘 끝이 녹색 내부. 기기 식별: 은색 손잡이·녹색 고리·다른 하우징. 현장 교육 사진, 고정 방식은 확대사진에서 미확인.",
+    "v8_reason": "tip_and_ink_disagree",
+    "v9_reason": "tip_and_ink_disagree",
+    "v8_request": "approach",
+    "v9_request": "lateral",
+    "v8_box": [
+      78,
+      136,
+      402,
+      474
+    ],
+    "v9_box": [
+      78,
+      136,
+      402,
+      474
+    ]
+  }
+]

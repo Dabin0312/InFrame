@@ -1,0 +1,471 @@
+[
+  {
+    "asset": "Tama",
+    "sha256": "aebfb0b3df31d1e92b75cbdd9e40fa48403cb8ddd6a1bf4775fe2ccde76f28a4",
+    "truth": "inside",
+    "v8": "inside",
+    "v9": "inside"
+  },
+  {
+    "asset": "Tama",
+    "sha256": "8844cfa4eb924c0b8d4db1c8f94da749c2268252833850ca6e8d655b2d813f8b",
+    "truth": "inside",
+    "v8": "inside",
+    "v9": "inside"
+  },
+  {
+    "asset": "Tama",
+    "sha256": "093dbd4e0ec6ca6c2037f671def9f5207b638712dc1004ac40d9212bfa317478",
+    "truth": "inside",
+    "v8": "inside",
+    "v9": "inside"
+  },
+  {
+    "asset": "Stick-orange",
+    "sha256": "5248c89cafabafff15a8a6fde454fa3bbd46037f6df0fb63e69d44f4507c3677",
+    "truth": "inside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Stick-orange",
+    "sha256": "ecd14b0c0c8cae88b60e03658c78b60506d2cf349116b98b8732b6f068f0d491",
+    "truth": "inside",
+    "v8": "inside",
+    "v9": "inside"
+  },
+  {
+    "asset": "Stick-orange",
+    "sha256": "cb0ac059dbd415c1c78025c8adf730633384f817b159f9b8ca9c88635334271a",
+    "truth": "inside",
+    "v8": "inside",
+    "v9": "inside"
+  },
+  {
+    "asset": "Practical",
+    "sha256": "316ab5da8b69b8690c760b4385e7b0edf96e055ebbeb2fb69fcf4fe00d24017b",
+    "truth": "outside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Practical",
+    "sha256": "ebbfd4a88fee5eb367a0d9f5d35517a82564c4dced0f03d8b30dbc8faad42138",
+    "truth": "outside",
+    "v8": "outside",
+    "v9": "outside"
+  },
+  {
+    "asset": "Practical",
+    "sha256": "0bc74c49218e53ba10b276ac13d453b5de0b906f91e73bc633fdd5d652bd39f3",
+    "truth": "outside",
+    "v8": "outside",
+    "v9": "outside"
+  },
+  {
+    "asset": "Stick-white",
+    "sha256": "df021b8f018947c87d578ad88789fa0782da5cb77dcc59c966386228d5c12c5f",
+    "truth": "outside",
+    "v8": "outside",
+    "v9": "outside"
+  },
+  {
+    "asset": "FEMA-red",
+    "sha256": "635e5e3660637c23b93137122464f6085b0ffb8fdff9b9972716c1f95b4faa98",
+    "truth": "outside",
+    "v8": "outside",
+    "v9": "outside"
+  },
+  {
+    "asset": "Ally",
+    "sha256": "ca7cafbf0b1df6041f07cd6151dc86a0268447e8c00ddef9cb6ea0fe03bc03fb",
+    "truth": "inside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Chiba-gold",
+    "sha256": "433effde1e87e329e68399c3b51e1b88f002ae7508db4df2414c66e323bfdca3",
+    "truth": "inside",
+    "v8": "inside",
+    "v9": "inside"
+  },
+  {
+    "asset": "Chiba-gold",
+    "sha256": "ef878d16c4d2b6ee611cd86f5014114e0d62a68deba2fb018a9f5019c7e0c11e",
+    "truth": "inside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Chiba-gold",
+    "sha256": "c75dec8c5e51dcd0ceb93f133b4bb905b9365fc6510d149f15e475627e4acd30",
+    "truth": "inside",
+    "v8": "inside",
+    "v9": "inside"
+  },
+  {
+    "asset": "Chiba-silver",
+    "sha256": "e3c3c3c74f7142853a6c1f302937e4d3453841bed316b537d4409f71a51029d0",
+    "truth": "outside",
+    "v8": "outside",
+    "v9": "outside"
+  },
+  {
+    "asset": "SJSU",
+    "sha256": "bbc92af60255b472979f447a2e28ce8fad89ac051ad5d4146e6fc94860c96e3c",
+    "truth": "inside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "SJSU",
+    "sha256": "ffd6f06d9e1e60214970883113dcb2d97014124e325ea9a0dc9d4abd53c145e2",
+    "truth": "inside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "SJSU",
+    "sha256": "72845fdae775c7f3485b2e28f06b1eb30f53b6be4b564b2c449b2c9973b740d0",
+    "truth": "inside",
+    "v8": "inside",
+    "v9": "inside"
+  },
+  {
+    "asset": "Noah",
+    "sha256": "f759b042b2cf3cdf2a5324aba42ec75465efae9dad3203571cee1ad29e88f535",
+    "truth": "inside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Noah",
+    "sha256": "b17b41be43a219c92369bb0c3567199e447e7b0ef3db08175955d745b25370a6",
+    "truth": "inside",
+    "v8": "inside",
+    "v9": "inside"
+  },
+  {
+    "asset": "Workshop",
+    "sha256": "8d2b7467e1e6be0811310a500926c1bec6c5a9ba676a3dc17a6b4ac0b812220a",
+    "truth": "outside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Workshop",
+    "sha256": "06318530e0b43b39d0422bbb20046d9d36d33c86a5435862694ab6af7d5b18f0",
+    "truth": "outside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Showa",
+    "sha256": "88dda1442e8c04bdca8ab58cf6f00f3a59c3db55aa6dd919f98991edae43d733",
+    "truth": "outside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Showa",
+    "sha256": "fd95e17ac4fb086eb16af09d247965bead865b40263bde440c4d6c8f6335429d",
+    "truth": "outside",
+    "v8": "outside",
+    "v9": "outside"
+  },
+  {
+    "asset": "Hajime-left",
+    "sha256": "8be86e28071c7e1b8ef5db74d0445d5cbac820202272cb15f5335bad4abd1165",
+    "truth": "outside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Hajime-left",
+    "sha256": "a1152d8988fc94b3498a3f4fc67d4d9d68aea9989ba16c5a90c718bd5c13b92d",
+    "truth": "outside",
+    "v8": "outside",
+    "v9": "outside"
+  },
+  {
+    "asset": "Hajime-left",
+    "sha256": "24499ece7a033a7f437837c2349bb97d179c98ef4c0fdda77f08376ae491e8b6",
+    "truth": "outside",
+    "v8": "outside",
+    "v9": "outside"
+  },
+  {
+    "asset": "Hajime-right",
+    "sha256": "f656cd30d836381411d7c2370be1f040f21c9410b71968da4ad8580d8093f4d1",
+    "truth": "inside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Hajime-right",
+    "sha256": "af7a82755a289f2c2c3f4fe30ee2b11c6ad04e1866dbff6ea5c9a8ddf6a0376f",
+    "truth": "inside",
+    "v8": "outside",
+    "v9": "outside"
+  },
+  {
+    "asset": "Hajime-right",
+    "sha256": "422b9eef531c41eaf1ff8e7265d5071c55f274403dd3b8931466ee93f4d2ef5b",
+    "truth": "inside",
+    "v8": "inside",
+    "v9": "inside"
+  },
+  {
+    "asset": "lab308",
+    "sha256": "1d5f7435274d4cc205779b53fc27ed7f3b20479fd825661fbe90f5f2eaf5a34c",
+    "truth": "outside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "factory",
+    "sha256": "6d2242c24b1ee7910f041de2ce606599ba33ba103b975c6f8f35c169a9d74dd4",
+    "truth": "outside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Yoshi",
+    "sha256": "c35be5dce45c23bf6eb8927462cc8e9c882544aed201f0a646d446c703ab52ce",
+    "truth": "outside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Yoshi",
+    "sha256": "3b576d8699be267209c6a67041a788ccc8138cd3eb3b3f178eff5ed6a7597505",
+    "truth": "outside",
+    "v8": "outside",
+    "v9": "outside"
+  },
+  {
+    "asset": "Yoshi",
+    "sha256": "eb982b916d4b7e8f4d793da7f1eea4879065f9e07d287d55071462104b92090f",
+    "truth": "outside",
+    "v8": "outside",
+    "v9": "outside"
+  },
+  {
+    "asset": "Kang",
+    "sha256": "ae654c8a50e223ce82d46599e68b741614ae183307be39131d67c36a6412d698",
+    "truth": "outside",
+    "v8": "outside",
+    "v9": "outside"
+  },
+  {
+    "asset": "Aneron",
+    "sha256": "79d124ada8237444868e60af71aaeb31140c871bf121d0634adfb670a02c0498",
+    "truth": "inside",
+    "v8": "inside",
+    "v9": "inside"
+  },
+  {
+    "asset": "Aneron",
+    "sha256": "38108ab0d4c6ec6ef5482a1b744e712d835466c8a251d460b06573493d9bad12",
+    "truth": "inside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Aneron",
+    "sha256": "3f7a8f79a6d27371a421b2606de3866fff923acb03c5188e9f5e90bedbcb8d5f",
+    "truth": "inside",
+    "v8": "inside",
+    "v9": "inside"
+  },
+  {
+    "asset": "Garage",
+    "sha256": "afda48c1ff8097af3eaea95c08588754791cade6c2690ba21e6cd433931fb06f",
+    "truth": "inside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Garage",
+    "sha256": "24c5aca7a4ee5f4ca6b08c39d03a25b28873ebb8200deaf6e1d3451f8c7d175a",
+    "truth": "inside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Garage",
+    "sha256": "61debaf6ed97e55dde91aaf4954f2e01e591550e4b50322934eb9fb92e5319bb",
+    "truth": "inside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Condo",
+    "sha256": "54ed78c2ce82f27111679a25ae02c0beb931ba7dea82381a736075cefa16404b",
+    "truth": "inside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Condo",
+    "sha256": "c33cb7bf837004ab31df76feaa83c69212a536dd6713bde510a86e96077095e5",
+    "truth": "inside",
+    "v8": "inside",
+    "v9": "inside"
+  },
+  {
+    "asset": "Dry-chemical",
+    "sha256": "b399a0716c02f29aeb889acfa7d4ce5bfb2779f4586cacbd02d95e29ae55ac1e",
+    "truth": "inside",
+    "v8": "inside",
+    "v9": "inside"
+  },
+  {
+    "asset": "Annual",
+    "sha256": "d0219d8c58bf5787838e1ec285952c29ebc300337121c7421b7bc5818b97ee21",
+    "truth": "inside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "AAA-building",
+    "sha256": "84de51d85b931010dbcd8c0c8f380ffac49137afa0828dd5647db3df0e131c85",
+    "truth": "inside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Home-six-kg",
+    "sha256": "d940e2a776af4af373891deea9e8a8e3d3fa2b7fa05adcfb14573d503acdb73d",
+    "truth": "outside",
+    "v8": "outside",
+    "v9": "outside"
+  },
+  {
+    "asset": "Workplace",
+    "sha256": "428a866a7cd11ceb101782aece8b8043af737b24441578ec6649e6f3d44eac14",
+    "truth": "inside",
+    "v8": "inside",
+    "v9": "inside"
+  },
+  {
+    "asset": "Green-tag-wall",
+    "sha256": "b508fc354a420aa0f719ed0a8d5b0f08fbed998e530fd4290d1ae72d6c35cdf8",
+    "truth": "inside",
+    "v8": "inside",
+    "v9": "inside"
+  },
+  {
+    "asset": "Inverted-dial",
+    "sha256": "4bd5eb8af67efd1f80befd405c067d5dab80a1d54420048aa655953d76dc1f0f",
+    "truth": "inside",
+    "v8": "inside",
+    "v9": "inside"
+  },
+  {
+    "asset": "Cabinet-side",
+    "sha256": "950a95361ccc8e194a9a28e1d0875f3101c278339f02959dd9ef1365a6dc4adb",
+    "truth": "inside",
+    "v8": "inside",
+    "v9": "inside"
+  },
+  {
+    "asset": "Pink-valve",
+    "sha256": "c13a50215725e8baa04d13cf337c92fb93ae2d00927f8f09ade4a9f279517047",
+    "truth": "inside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Yellow-tag",
+    "sha256": "5b86f7a62d6c333f0fbcd606672b71bd6ece99d7dfaafaf6c414e945818199b5",
+    "truth": "uncertain",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Entryway",
+    "sha256": "78883ba3b5c4c0d993c1c3e99423ca20b836249c8f2aba94586b49d36b35ab7c",
+    "truth": "no_dial",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Handle-demo",
+    "sha256": "2fd90416b4909574f238d9eff090e36a94fb0d850a3a24c50f45b2cd5bb5e097",
+    "truth": "no_dial",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Semiconductor",
+    "sha256": "3a7f75d51fd5feb4aafb9c09a8d816c436a84d4960e0733b096a37a84967de66",
+    "truth": "outside",
+    "v8": "outside",
+    "v9": "outside"
+  },
+  {
+    "asset": "Materials404",
+    "sha256": "fab10a0cbb88102e00776f38f30c0230f7def0dc2191982e66a361ab29fe1cfa",
+    "truth": "outside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Environment502",
+    "sha256": "1501fd9dc833a743d390eb9912a7a07a5f70a032e36f83134e9fb9f0a15b8cce",
+    "truth": "outside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Training-unit",
+    "sha256": "b96e36844de7616848d0a5cd94f4e08b99ced019ce4f10c33f42dfae0cd9bb70",
+    "truth": "inside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Training-unit",
+    "sha256": "b76a86c1a844d3827f1c070cef8ad62f93c1d0493768f4b1560b525952c8861d",
+    "truth": "inside",
+    "v8": "inside",
+    "v9": "inside"
+  },
+  {
+    "asset": "Training-unit",
+    "sha256": "3b30a7c6226715affe1cdcaa0dfc263caebe15f2a8f1a4fc69fa936eb53b7cc4",
+    "truth": "inside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Workshop",
+    "sha256": "24cb37d4308d1aa39ceb642968f74aa94ba750186ca05574f9afc534c0b9751f",
+    "truth": "inside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Workshop",
+    "sha256": "588d42d617a43e1346044171a969c21de94a8fadd7e0534e4d35e1867fa7740c",
+    "truth": "inside",
+    "v8": "inside",
+    "v9": "inside"
+  },
+  {
+    "asset": "Workshop",
+    "sha256": "f262311cf1806d828e8565edf519f6ef4c0ffb7cf3f9e4778dfceaad8b7b3b8c",
+    "truth": "inside",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  },
+  {
+    "asset": "Workshop-boundary",
+    "sha256": "504c70fa915965269e4f91bf5e199fc2bdbfc444c23b095ce94afca390b3e506",
+    "truth": "uncertain",
+    "v8": "unreadable",
+    "v9": "unreadable"
+  }
+]

@@ -1,0 +1,86 @@
+{
+  "field_replay": {
+    "cabin": {
+      "v8": {
+        "first": "unreadable",
+        "final": "outside",
+        "reason": "two_named_views_agree"
+      },
+      "v9": {
+        "first": "unreadable",
+        "final": "outside",
+        "reason": "two_named_views_agree"
+      }
+    },
+    "workshop": {
+      "v8": {
+        "first": "inside",
+        "final": "inside",
+        "reason": "two_named_views_agree"
+      },
+      "v9": {
+        "first": "inside",
+        "final": "inside",
+        "reason": "two_named_views_agree"
+      }
+    }
+  },
+  "new_video": {
+    "red": {
+      "v8": {
+        "final": "outside",
+        "stations": [
+          "first",
+          "near",
+          "confirm"
+        ],
+        "first": "unreadable",
+        "votes": [
+          "near",
+          "confirm"
+        ]
+      },
+      "v9": {
+        "final": "outside",
+        "stations": [
+          "first",
+          "near",
+          "confirm"
+        ],
+        "first": "unreadable",
+        "votes": [
+          "near",
+          "confirm"
+        ]
+      }
+    },
+    "silver": {
+      "v8": {
+        "final": "inside",
+        "stations": [
+          "first",
+          "near",
+          "confirm"
+        ],
+        "first": "unreadable",
+        "votes": [
+          "near",
+          "confirm"
+        ]
+      },
+      "v9": {
+        "final": "inside",
+        "stations": [
+          "first",
+          "near",
+          "confirm"
+        ],
+        "first": "unreadable",
+        "votes": [
+          "near",
+          "confirm"
+        ]
+      }
+    }
+  }
+}

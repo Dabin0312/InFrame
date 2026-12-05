@@ -1,0 +1,3026 @@
+[
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31032-installed-S1",
+    "asset": "E01",
+    "truth": "inside",
+    "first": "inside",
+    "final": "inside",
+    "start": [
+      -0.37341470599402365,
+      0.20992600917816162,
+      18.342739502292872
+    ],
+    "yaw": 2.355803128131991,
+    "seed": 31032,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31032-installed-S1",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -0.37341470599402365,
+      0.20992600917816162,
+      18.342739502292872
+    ],
+    "yaw": 2.355803128131991,
+    "seed": 31032,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31032-installed-S2",
+    "asset": "E01",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      -0.08759412642733216,
+      0.20992600917816162,
+      18.330094999590692
+    ],
+    "yaw": 3.085803128131991,
+    "seed": 31032,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31032-installed-S2",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -0.08759412642733216,
+      0.20992600917816162,
+      18.330094999590692
+    ],
+    "yaw": 3.085803128131991,
+    "seed": 31032,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31032-swapped-S1",
+    "asset": "E01",
+    "truth": "outside",
+    "first": "outside",
+    "final": "outside",
+    "start": [
+      -0.37341470599402365,
+      0.20992600917816162,
+      18.342739502292872
+    ],
+    "yaw": 2.355803128131991,
+    "seed": 31032,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31032-swapped-S1",
+    "asset": "E02",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      -0.37341470599402365,
+      0.20992600917816162,
+      18.342739502292872
+    ],
+    "yaw": 2.355803128131991,
+    "seed": 31032,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31032-swapped-S2",
+    "asset": "E01",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -0.08759412642733216,
+      0.20992600917816162,
+      18.330094999590692
+    ],
+    "yaw": 3.085803128131991,
+    "seed": 31032,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31032-swapped-S2",
+    "asset": "E02",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      -0.08759412642733216,
+      0.20992600917816162,
+      18.330094999590692
+    ],
+    "yaw": 3.085803128131991,
+    "seed": 31032,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31032-covered-S1",
+    "asset": "E01",
+    "truth": "hidden",
+    "first": "unreadable",
+    "final": "unreadable",
+    "start": [
+      -0.37341470599402365,
+      0.20992600917816162,
+      18.342739502292872
+    ],
+    "yaw": 2.355803128131991,
+    "seed": 31032,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31032-covered-S1",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -0.37341470599402365,
+      0.20992600917816162,
+      18.342739502292872
+    ],
+    "yaw": 2.355803128131991,
+    "seed": 31032,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31032-covered-S2",
+    "asset": "E01",
+    "truth": "hidden",
+    "first": "unreadable",
+    "final": "unreadable",
+    "start": [
+      -0.08759412642733216,
+      0.20992600917816162,
+      18.330094999590692
+    ],
+    "yaw": 3.085803128131991,
+    "seed": 31032,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31032-covered-S2",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -0.08759412642733216,
+      0.20992600917816162,
+      18.330094999590692
+    ],
+    "yaw": 3.085803128131991,
+    "seed": 31032,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31513-installed-S1",
+    "asset": "E01",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      -3.913699846537241,
+      0.20992600917816162,
+      12.786440437698507
+    ],
+    "yaw": 1.5718586916320225,
+    "seed": 31513,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31513-installed-S1",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -3.913699846537241,
+      0.20992600917816162,
+      12.786440437698507
+    ],
+    "yaw": 1.5718586916320225,
+    "seed": 31513,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31513-installed-S2",
+    "asset": "E01",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      -3.7023725773645135,
+      0.20992600917816162,
+      12.97929808586529
+    ],
+    "yaw": 2.3018586916320225,
+    "seed": 31513,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31513-installed-S2",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -3.7023725773645135,
+      0.20992600917816162,
+      12.97929808586529
+    ],
+    "yaw": 2.3018586916320225,
+    "seed": 31513,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31513-swapped-S1",
+    "asset": "E01",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -3.913699846537241,
+      0.20992600917816162,
+      12.786440437698507
+    ],
+    "yaw": 1.5718586916320225,
+    "seed": 31513,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31513-swapped-S1",
+    "asset": "E02",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      -3.913699846537241,
+      0.20992600917816162,
+      12.786440437698507
+    ],
+    "yaw": 1.5718586916320225,
+    "seed": 31513,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31513-swapped-S2",
+    "asset": "E01",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -3.7023725773645135,
+      0.20992600917816162,
+      12.97929808586529
+    ],
+    "yaw": 2.3018586916320225,
+    "seed": 31513,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31513-swapped-S2",
+    "asset": "E02",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      -3.7023725773645135,
+      0.20992600917816162,
+      12.97929808586529
+    ],
+    "yaw": 2.3018586916320225,
+    "seed": 31513,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31513-covered-S1",
+    "asset": "E01",
+    "truth": "hidden",
+    "first": "unreadable",
+    "final": "unreadable",
+    "start": [
+      -3.913699846537241,
+      0.20992600917816162,
+      12.786440437698507
+    ],
+    "yaw": 1.5718586916320225,
+    "seed": 31513,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31513-covered-S1",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -3.913699846537241,
+      0.20992600917816162,
+      12.786440437698507
+    ],
+    "yaw": 1.5718586916320225,
+    "seed": 31513,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31513-covered-S2",
+    "asset": "E01",
+    "truth": "hidden",
+    "first": "unreadable",
+    "final": "unreadable",
+    "start": [
+      -3.7023725773645135,
+      0.20992600917816162,
+      12.97929808586529
+    ],
+    "yaw": 2.3018586916320225,
+    "seed": 31513,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31513-covered-S2",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -3.7023725773645135,
+      0.20992600917816162,
+      12.97929808586529
+    ],
+    "yaw": 2.3018586916320225,
+    "seed": 31513,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-32147-installed-S1",
+    "asset": "E01",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      -0.8624215608826852,
+      0.20992600917816162,
+      18.061591741921706
+    ],
+    "yaw": -2.9519757908476496,
+    "seed": 32147,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-32147-installed-S1",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -0.8624215608826852,
+      0.20992600917816162,
+      18.061591741921706
+    ],
+    "yaw": -2.9519757908476496,
+    "seed": 32147,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-32147-installed-S2",
+    "asset": "E01",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      -0.7125930983040086,
+      0.20992600917816162,
+      17.817860908924043
+    ],
+    "yaw": -2.2219757908476496,
+    "seed": 32147,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-32147-installed-S2",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -0.7125930983040086,
+      0.20992600917816162,
+      17.817860908924043
+    ],
+    "yaw": -2.2219757908476496,
+    "seed": 32147,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-32147-swapped-S1",
+    "asset": "E01",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -0.8624215608826852,
+      0.20992600917816162,
+      18.061591741921706
+    ],
+    "yaw": -2.9519757908476496,
+    "seed": 32147,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-32147-swapped-S1",
+    "asset": "E02",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      -0.8624215608826852,
+      0.20992600917816162,
+      18.061591741921706
+    ],
+    "yaw": -2.9519757908476496,
+    "seed": 32147,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-32147-swapped-S2",
+    "asset": "E01",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -0.7125930983040086,
+      0.20992600917816162,
+      17.817860908924043
+    ],
+    "yaw": -2.2219757908476496,
+    "seed": 32147,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-32147-swapped-S2",
+    "asset": "E02",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      -0.7125930983040086,
+      0.20992600917816162,
+      17.817860908924043
+    ],
+    "yaw": -2.2219757908476496,
+    "seed": 32147,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-32147-covered-S1",
+    "asset": "E01",
+    "truth": "hidden",
+    "first": "unreadable",
+    "final": "unreadable",
+    "start": [
+      -0.8624215608826852,
+      0.20992600917816162,
+      18.061591741921706
+    ],
+    "yaw": -2.9519757908476496,
+    "seed": 32147,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-32147-covered-S1",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -0.8624215608826852,
+      0.20992600917816162,
+      18.061591741921706
+    ],
+    "yaw": -2.9519757908476496,
+    "seed": 32147,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-32147-covered-S2",
+    "asset": "E01",
+    "truth": "hidden",
+    "first": "unreadable",
+    "final": "unreadable",
+    "start": [
+      -0.7125930983040086,
+      0.20992600917816162,
+      17.817860908924043
+    ],
+    "yaw": -2.2219757908476496,
+    "seed": 32147,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-32147-covered-S2",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -0.7125930983040086,
+      0.20992600917816162,
+      17.817860908924043
+    ],
+    "yaw": -2.2219757908476496,
+    "seed": 32147,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31032-removed-S1",
+    "asset": "",
+    "truth": "removed",
+    "first": null,
+    "final": "no_report",
+    "start": [
+      -0.37341470599402365,
+      0.20992600917816162,
+      18.342739502292872
+    ],
+    "yaw": 2.355803128131991,
+    "seed": 31032,
+    "condition": "removed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31032-removed-S2",
+    "asset": "",
+    "truth": "removed",
+    "first": null,
+    "final": "no_report",
+    "start": [
+      -0.08759412642733216,
+      0.20992600917816162,
+      18.330094999590692
+    ],
+    "yaw": 3.085803128131991,
+    "seed": 31032,
+    "condition": "removed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31513-removed-S1",
+    "asset": "",
+    "truth": "removed",
+    "first": null,
+    "final": "no_report",
+    "start": [
+      -3.913699846537241,
+      0.20992600917816162,
+      12.786440437698507
+    ],
+    "yaw": 1.5718586916320225,
+    "seed": 31513,
+    "condition": "removed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-31513-removed-S2",
+    "asset": "",
+    "truth": "removed",
+    "first": null,
+    "final": "no_report",
+    "start": [
+      -3.7023725773645135,
+      0.20992600917816162,
+      12.97929808586529
+    ],
+    "yaw": 2.3018586916320225,
+    "seed": 31513,
+    "condition": "removed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-32147-removed-S1",
+    "asset": "",
+    "truth": "removed",
+    "first": null,
+    "final": "no_report",
+    "start": [
+      -0.8624215608826852,
+      0.20992600917816162,
+      18.061591741921706
+    ],
+    "yaw": -2.9519757908476496,
+    "seed": 32147,
+    "condition": "removed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v8",
+    "run": "castle-32147-removed-S2",
+    "asset": "",
+    "truth": "removed",
+    "first": null,
+    "final": "no_report",
+    "start": [
+      -0.7125930983040086,
+      0.20992600917816162,
+      17.817860908924043
+    ],
+    "yaw": -2.2219757908476496,
+    "seed": 32147,
+    "condition": "removed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31032-installed-S1",
+    "asset": "E01",
+    "truth": "inside",
+    "first": "inside",
+    "final": "inside",
+    "start": [
+      -0.37341470599402365,
+      0.20992600917816162,
+      18.342739502292872
+    ],
+    "yaw": 2.355803128131991,
+    "seed": 31032,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31032-installed-S1",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -0.37341470599402365,
+      0.20992600917816162,
+      18.342739502292872
+    ],
+    "yaw": 2.355803128131991,
+    "seed": 31032,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31032-installed-S2",
+    "asset": "E01",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      -0.08759412642733216,
+      0.20992600917816162,
+      18.330094999590692
+    ],
+    "yaw": 3.085803128131991,
+    "seed": 31032,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31032-installed-S2",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -0.08759412642733216,
+      0.20992600917816162,
+      18.330094999590692
+    ],
+    "yaw": 3.085803128131991,
+    "seed": 31032,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31032-swapped-S1",
+    "asset": "E01",
+    "truth": "outside",
+    "first": "outside",
+    "final": "outside",
+    "start": [
+      -0.37341470599402365,
+      0.20992600917816162,
+      18.342739502292872
+    ],
+    "yaw": 2.355803128131991,
+    "seed": 31032,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31032-swapped-S1",
+    "asset": "E02",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      -0.37341470599402365,
+      0.20992600917816162,
+      18.342739502292872
+    ],
+    "yaw": 2.355803128131991,
+    "seed": 31032,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31032-swapped-S2",
+    "asset": "E01",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -0.08759412642733216,
+      0.20992600917816162,
+      18.330094999590692
+    ],
+    "yaw": 3.085803128131991,
+    "seed": 31032,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31032-swapped-S2",
+    "asset": "E02",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      -0.08759412642733216,
+      0.20992600917816162,
+      18.330094999590692
+    ],
+    "yaw": 3.085803128131991,
+    "seed": 31032,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31032-covered-S1",
+    "asset": "E01",
+    "truth": "hidden",
+    "first": "unreadable",
+    "final": "unreadable",
+    "start": [
+      -0.37341470599402365,
+      0.20992600917816162,
+      18.342739502292872
+    ],
+    "yaw": 2.355803128131991,
+    "seed": 31032,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31032-covered-S1",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -0.37341470599402365,
+      0.20992600917816162,
+      18.342739502292872
+    ],
+    "yaw": 2.355803128131991,
+    "seed": 31032,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31032-covered-S2",
+    "asset": "E01",
+    "truth": "hidden",
+    "first": "unreadable",
+    "final": "unreadable",
+    "start": [
+      -0.08759412642733216,
+      0.20992600917816162,
+      18.330094999590692
+    ],
+    "yaw": 3.085803128131991,
+    "seed": 31032,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31032-covered-S2",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -0.08759412642733216,
+      0.20992600917816162,
+      18.330094999590692
+    ],
+    "yaw": 3.085803128131991,
+    "seed": 31032,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31513-installed-S1",
+    "asset": "E01",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      -3.913699846537241,
+      0.20992600917816162,
+      12.786440437698507
+    ],
+    "yaw": 1.5718586916320225,
+    "seed": 31513,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31513-installed-S1",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -3.913699846537241,
+      0.20992600917816162,
+      12.786440437698507
+    ],
+    "yaw": 1.5718586916320225,
+    "seed": 31513,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31513-installed-S2",
+    "asset": "E01",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      -3.7023725773645135,
+      0.20992600917816162,
+      12.97929808586529
+    ],
+    "yaw": 2.3018586916320225,
+    "seed": 31513,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31513-installed-S2",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -3.7023725773645135,
+      0.20992600917816162,
+      12.97929808586529
+    ],
+    "yaw": 2.3018586916320225,
+    "seed": 31513,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31513-swapped-S1",
+    "asset": "E01",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -3.913699846537241,
+      0.20992600917816162,
+      12.786440437698507
+    ],
+    "yaw": 1.5718586916320225,
+    "seed": 31513,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31513-swapped-S1",
+    "asset": "E02",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      -3.913699846537241,
+      0.20992600917816162,
+      12.786440437698507
+    ],
+    "yaw": 1.5718586916320225,
+    "seed": 31513,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31513-swapped-S2",
+    "asset": "E01",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -3.7023725773645135,
+      0.20992600917816162,
+      12.97929808586529
+    ],
+    "yaw": 2.3018586916320225,
+    "seed": 31513,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31513-swapped-S2",
+    "asset": "E02",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      -3.7023725773645135,
+      0.20992600917816162,
+      12.97929808586529
+    ],
+    "yaw": 2.3018586916320225,
+    "seed": 31513,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31513-covered-S1",
+    "asset": "E01",
+    "truth": "hidden",
+    "first": "unreadable",
+    "final": "unreadable",
+    "start": [
+      -3.913699846537241,
+      0.20992600917816162,
+      12.786440437698507
+    ],
+    "yaw": 1.5718586916320225,
+    "seed": 31513,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31513-covered-S1",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -3.913699846537241,
+      0.20992600917816162,
+      12.786440437698507
+    ],
+    "yaw": 1.5718586916320225,
+    "seed": 31513,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31513-covered-S2",
+    "asset": "E01",
+    "truth": "hidden",
+    "first": "unreadable",
+    "final": "unreadable",
+    "start": [
+      -3.7023725773645135,
+      0.20992600917816162,
+      12.97929808586529
+    ],
+    "yaw": 2.3018586916320225,
+    "seed": 31513,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31513-covered-S2",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -3.7023725773645135,
+      0.20992600917816162,
+      12.97929808586529
+    ],
+    "yaw": 2.3018586916320225,
+    "seed": 31513,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-32147-installed-S1",
+    "asset": "E01",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      -0.8624215608826852,
+      0.20992600917816162,
+      18.061591741921706
+    ],
+    "yaw": -2.9519757908476496,
+    "seed": 32147,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-32147-installed-S1",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -0.8624215608826852,
+      0.20992600917816162,
+      18.061591741921706
+    ],
+    "yaw": -2.9519757908476496,
+    "seed": 32147,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-32147-installed-S2",
+    "asset": "E01",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      -0.7125930983040086,
+      0.20992600917816162,
+      17.817860908924043
+    ],
+    "yaw": -2.2219757908476496,
+    "seed": 32147,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-32147-installed-S2",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -0.7125930983040086,
+      0.20992600917816162,
+      17.817860908924043
+    ],
+    "yaw": -2.2219757908476496,
+    "seed": 32147,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-32147-swapped-S1",
+    "asset": "E01",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -0.8624215608826852,
+      0.20992600917816162,
+      18.061591741921706
+    ],
+    "yaw": -2.9519757908476496,
+    "seed": 32147,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-32147-swapped-S1",
+    "asset": "E02",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      -0.8624215608826852,
+      0.20992600917816162,
+      18.061591741921706
+    ],
+    "yaw": -2.9519757908476496,
+    "seed": 32147,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-32147-swapped-S2",
+    "asset": "E01",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -0.7125930983040086,
+      0.20992600917816162,
+      17.817860908924043
+    ],
+    "yaw": -2.2219757908476496,
+    "seed": 32147,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-32147-swapped-S2",
+    "asset": "E02",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      -0.7125930983040086,
+      0.20992600917816162,
+      17.817860908924043
+    ],
+    "yaw": -2.2219757908476496,
+    "seed": 32147,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-32147-covered-S1",
+    "asset": "E01",
+    "truth": "hidden",
+    "first": "unreadable",
+    "final": "unreadable",
+    "start": [
+      -0.8624215608826852,
+      0.20992600917816162,
+      18.061591741921706
+    ],
+    "yaw": -2.9519757908476496,
+    "seed": 32147,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-32147-covered-S1",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -0.8624215608826852,
+      0.20992600917816162,
+      18.061591741921706
+    ],
+    "yaw": -2.9519757908476496,
+    "seed": 32147,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-32147-covered-S2",
+    "asset": "E01",
+    "truth": "hidden",
+    "first": "unreadable",
+    "final": "unreadable",
+    "start": [
+      -0.7125930983040086,
+      0.20992600917816162,
+      17.817860908924043
+    ],
+    "yaw": -2.2219757908476496,
+    "seed": 32147,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-32147-covered-S2",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      -0.7125930983040086,
+      0.20992600917816162,
+      17.817860908924043
+    ],
+    "yaw": -2.2219757908476496,
+    "seed": 32147,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31032-removed-S1",
+    "asset": "",
+    "truth": "removed",
+    "first": null,
+    "final": "no_report",
+    "start": [
+      -0.37341470599402365,
+      0.20992600917816162,
+      18.342739502292872
+    ],
+    "yaw": 2.355803128131991,
+    "seed": 31032,
+    "condition": "removed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31032-removed-S2",
+    "asset": "",
+    "truth": "removed",
+    "first": null,
+    "final": "no_report",
+    "start": [
+      -0.08759412642733216,
+      0.20992600917816162,
+      18.330094999590692
+    ],
+    "yaw": 3.085803128131991,
+    "seed": 31032,
+    "condition": "removed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31513-removed-S1",
+    "asset": "",
+    "truth": "removed",
+    "first": null,
+    "final": "no_report",
+    "start": [
+      -3.913699846537241,
+      0.20992600917816162,
+      12.786440437698507
+    ],
+    "yaw": 1.5718586916320225,
+    "seed": 31513,
+    "condition": "removed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-31513-removed-S2",
+    "asset": "",
+    "truth": "removed",
+    "first": null,
+    "final": "no_report",
+    "start": [
+      -3.7023725773645135,
+      0.20992600917816162,
+      12.97929808586529
+    ],
+    "yaw": 2.3018586916320225,
+    "seed": 31513,
+    "condition": "removed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-32147-removed-S1",
+    "asset": "",
+    "truth": "removed",
+    "first": null,
+    "final": "no_report",
+    "start": [
+      -0.8624215608826852,
+      0.20992600917816162,
+      18.061591741921706
+    ],
+    "yaw": -2.9519757908476496,
+    "seed": 32147,
+    "condition": "removed",
+    "budget": 220
+  },
+  {
+    "scene": "castle",
+    "version": "v9",
+    "run": "castle-32147-removed-S2",
+    "asset": "",
+    "truth": "removed",
+    "first": null,
+    "final": "no_report",
+    "start": [
+      -0.7125930983040086,
+      0.20992600917816162,
+      17.817860908924043
+    ],
+    "yaw": -2.2219757908476496,
+    "seed": 32147,
+    "condition": "removed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-33012-installed-S1",
+    "asset": "E01",
+    "truth": "inside",
+    "first": "inside",
+    "final": "inside",
+    "start": [
+      1.2606466444283226,
+      -1.6002482175827026,
+      4.4399519885293275
+    ],
+    "yaw": -1.9270279339394953,
+    "seed": 33012,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-33012-installed-S1",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.2606466444283226,
+      -1.6002482175827026,
+      4.4399519885293275
+    ],
+    "yaw": -1.9270279339394953,
+    "seed": 33012,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-33012-installed-S2",
+    "asset": "E01",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      1.1301155060070278,
+      -1.6002482175827026,
+      4.185364264836951
+    ],
+    "yaw": -1.1970279339394954,
+    "seed": 33012,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-33012-installed-S2",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.1301155060070278,
+      -1.6002482175827026,
+      4.185364264836951
+    ],
+    "yaw": -1.1970279339394954,
+    "seed": 33012,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-33012-swapped-S1",
+    "asset": "E01",
+    "truth": "outside",
+    "first": "outside",
+    "final": "outside",
+    "start": [
+      1.2606466444283226,
+      -1.6002482175827026,
+      4.4399519885293275
+    ],
+    "yaw": -1.9270279339394953,
+    "seed": 33012,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-33012-swapped-S1",
+    "asset": "E02",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      1.2606466444283226,
+      -1.6002482175827026,
+      4.4399519885293275
+    ],
+    "yaw": -1.9270279339394953,
+    "seed": 33012,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-33012-swapped-S2",
+    "asset": "E01",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.1301155060070278,
+      -1.6002482175827026,
+      4.185364264836951
+    ],
+    "yaw": -1.1970279339394954,
+    "seed": 33012,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-33012-swapped-S2",
+    "asset": "E02",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      1.1301155060070278,
+      -1.6002482175827026,
+      4.185364264836951
+    ],
+    "yaw": -1.1970279339394954,
+    "seed": 33012,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-33012-covered-S1",
+    "asset": "E01",
+    "truth": "hidden",
+    "first": "unreadable",
+    "final": "unreadable",
+    "start": [
+      1.2606466444283226,
+      -1.6002482175827026,
+      4.4399519885293275
+    ],
+    "yaw": -1.9270279339394953,
+    "seed": 33012,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-33012-covered-S1",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.2606466444283226,
+      -1.6002482175827026,
+      4.4399519885293275
+    ],
+    "yaw": -1.9270279339394953,
+    "seed": 33012,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-33012-covered-S2",
+    "asset": "E01",
+    "truth": "hidden",
+    "first": "unreadable",
+    "final": "unreadable",
+    "start": [
+      1.1301155060070278,
+      -1.6002482175827026,
+      4.185364264836951
+    ],
+    "yaw": -1.1970279339394954,
+    "seed": 33012,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-33012-covered-S2",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.1301155060070278,
+      -1.6002482175827026,
+      4.185364264836951
+    ],
+    "yaw": -1.1970279339394954,
+    "seed": 33012,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-34717-installed-S1",
+    "asset": "E01",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      1.1147692627183758,
+      -1.6002482175827026,
+      4.207392936197056
+    ],
+    "yaw": -2.5993037792079647,
+    "seed": 34717,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-34717-installed-S1",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.1147692627183758,
+      -1.6002482175827026,
+      4.207392936197056
+    ],
+    "yaw": -2.5993037792079647,
+    "seed": 34717,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-34717-installed-S2",
+    "asset": "E01",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      1.1711900157568325,
+      -1.6002482175827026,
+      3.9269112330879263
+    ],
+    "yaw": -1.8693037792079648,
+    "seed": 34717,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-34717-installed-S2",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.1711900157568325,
+      -1.6002482175827026,
+      3.9269112330879263
+    ],
+    "yaw": -1.8693037792079648,
+    "seed": 34717,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-34717-swapped-S1",
+    "asset": "E01",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.1147692627183758,
+      -1.6002482175827026,
+      4.207392936197056
+    ],
+    "yaw": -2.5993037792079647,
+    "seed": 34717,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-34717-swapped-S1",
+    "asset": "E02",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      1.1147692627183758,
+      -1.6002482175827026,
+      4.207392936197056
+    ],
+    "yaw": -2.5993037792079647,
+    "seed": 34717,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-34717-swapped-S2",
+    "asset": "E01",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.1711900157568325,
+      -1.6002482175827026,
+      3.9269112330879263
+    ],
+    "yaw": -1.8693037792079648,
+    "seed": 34717,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-34717-swapped-S2",
+    "asset": "E02",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      1.1711900157568325,
+      -1.6002482175827026,
+      3.9269112330879263
+    ],
+    "yaw": -1.8693037792079648,
+    "seed": 34717,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-34717-covered-S1",
+    "asset": "E01",
+    "truth": "hidden",
+    "first": "unreadable",
+    "final": "unreadable",
+    "start": [
+      1.1147692627183758,
+      -1.6002482175827026,
+      4.207392936197056
+    ],
+    "yaw": -2.5993037792079647,
+    "seed": 34717,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-34717-covered-S1",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.1147692627183758,
+      -1.6002482175827026,
+      4.207392936197056
+    ],
+    "yaw": -2.5993037792079647,
+    "seed": 34717,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-34717-covered-S2",
+    "asset": "E01",
+    "truth": "hidden",
+    "first": "unreadable",
+    "final": "unreadable",
+    "start": [
+      1.1711900157568325,
+      -1.6002482175827026,
+      3.9269112330879263
+    ],
+    "yaw": -1.8693037792079648,
+    "seed": 34717,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-34717-covered-S2",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.1711900157568325,
+      -1.6002482175827026,
+      3.9269112330879263
+    ],
+    "yaw": -1.8693037792079648,
+    "seed": 34717,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-35531-installed-S1",
+    "asset": "E01",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      0.8495131008643253,
+      -1.6002482175827026,
+      4.170898945854852
+    ],
+    "yaw": 2.7600628432534853,
+    "seed": 35531,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-35531-installed-S1",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      0.8495131008643253,
+      -1.6002482175827026,
+      4.170898945854852
+    ],
+    "yaw": 2.7600628432534853,
+    "seed": 35531,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-35531-installed-S2",
+    "asset": "E01",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      1.1073212119858742,
+      -1.6002482175827026,
+      4.0468495000988804
+    ],
+    "yaw": 3.4900628432534853,
+    "seed": 35531,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-35531-installed-S2",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.1073212119858742,
+      -1.6002482175827026,
+      4.0468495000988804
+    ],
+    "yaw": 3.4900628432534853,
+    "seed": 35531,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-35531-swapped-S1",
+    "asset": "E01",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      0.8495131008643253,
+      -1.6002482175827026,
+      4.170898945854852
+    ],
+    "yaw": 2.7600628432534853,
+    "seed": 35531,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-35531-swapped-S1",
+    "asset": "E02",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      0.8495131008643253,
+      -1.6002482175827026,
+      4.170898945854852
+    ],
+    "yaw": 2.7600628432534853,
+    "seed": 35531,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-35531-swapped-S2",
+    "asset": "E01",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.1073212119858742,
+      -1.6002482175827026,
+      4.0468495000988804
+    ],
+    "yaw": 3.4900628432534853,
+    "seed": 35531,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-35531-swapped-S2",
+    "asset": "E02",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      1.1073212119858742,
+      -1.6002482175827026,
+      4.0468495000988804
+    ],
+    "yaw": 3.4900628432534853,
+    "seed": 35531,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-35531-covered-S1",
+    "asset": "E01",
+    "truth": "hidden",
+    "first": "unreadable",
+    "final": "unreadable",
+    "start": [
+      0.8495131008643253,
+      -1.6002482175827026,
+      4.170898945854852
+    ],
+    "yaw": 2.7600628432534853,
+    "seed": 35531,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-35531-covered-S1",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      0.8495131008643253,
+      -1.6002482175827026,
+      4.170898945854852
+    ],
+    "yaw": 2.7600628432534853,
+    "seed": 35531,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-35531-covered-S2",
+    "asset": "E01",
+    "truth": "hidden",
+    "first": "unreadable",
+    "final": "unreadable",
+    "start": [
+      1.1073212119858742,
+      -1.6002482175827026,
+      4.0468495000988804
+    ],
+    "yaw": 3.4900628432534853,
+    "seed": 35531,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-35531-covered-S2",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.1073212119858742,
+      -1.6002482175827026,
+      4.0468495000988804
+    ],
+    "yaw": 3.4900628432534853,
+    "seed": 35531,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-33012-removed-S1",
+    "asset": "",
+    "truth": "removed",
+    "first": null,
+    "final": "no_report",
+    "start": [
+      1.2606466444283226,
+      -1.6002482175827026,
+      4.4399519885293275
+    ],
+    "yaw": -1.9270279339394953,
+    "seed": 33012,
+    "condition": "removed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-33012-removed-S2",
+    "asset": "",
+    "truth": "removed",
+    "first": null,
+    "final": "no_report",
+    "start": [
+      1.1301155060070278,
+      -1.6002482175827026,
+      4.185364264836951
+    ],
+    "yaw": -1.1970279339394954,
+    "seed": 33012,
+    "condition": "removed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-34717-removed-S1",
+    "asset": "",
+    "truth": "removed",
+    "first": null,
+    "final": "no_report",
+    "start": [
+      1.1147692627183758,
+      -1.6002482175827026,
+      4.207392936197056
+    ],
+    "yaw": -2.5993037792079647,
+    "seed": 34717,
+    "condition": "removed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-34717-removed-S2",
+    "asset": "",
+    "truth": "removed",
+    "first": null,
+    "final": "no_report",
+    "start": [
+      1.1711900157568325,
+      -1.6002482175827026,
+      3.9269112330879263
+    ],
+    "yaw": -1.8693037792079648,
+    "seed": 34717,
+    "condition": "removed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-35531-removed-S1",
+    "asset": "",
+    "truth": "removed",
+    "first": null,
+    "final": "no_report",
+    "start": [
+      0.8495131008643253,
+      -1.6002482175827026,
+      4.170898945854852
+    ],
+    "yaw": 2.7600628432534853,
+    "seed": 35531,
+    "condition": "removed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v8",
+    "run": "apartment-35531-removed-S2",
+    "asset": "",
+    "truth": "removed",
+    "first": null,
+    "final": "no_report",
+    "start": [
+      1.1073212119858742,
+      -1.6002482175827026,
+      4.0468495000988804
+    ],
+    "yaw": 3.4900628432534853,
+    "seed": 35531,
+    "condition": "removed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-33012-installed-S1",
+    "asset": "E01",
+    "truth": "inside",
+    "first": "inside",
+    "final": "inside",
+    "start": [
+      1.2606466444283226,
+      -1.6002482175827026,
+      4.4399519885293275
+    ],
+    "yaw": -1.9270279339394953,
+    "seed": 33012,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-33012-installed-S1",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.2606466444283226,
+      -1.6002482175827026,
+      4.4399519885293275
+    ],
+    "yaw": -1.9270279339394953,
+    "seed": 33012,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-33012-installed-S2",
+    "asset": "E01",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      1.1301155060070278,
+      -1.6002482175827026,
+      4.185364264836951
+    ],
+    "yaw": -1.1970279339394954,
+    "seed": 33012,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-33012-installed-S2",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.1301155060070278,
+      -1.6002482175827026,
+      4.185364264836951
+    ],
+    "yaw": -1.1970279339394954,
+    "seed": 33012,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-33012-swapped-S1",
+    "asset": "E01",
+    "truth": "outside",
+    "first": "outside",
+    "final": "outside",
+    "start": [
+      1.2606466444283226,
+      -1.6002482175827026,
+      4.4399519885293275
+    ],
+    "yaw": -1.9270279339394953,
+    "seed": 33012,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-33012-swapped-S1",
+    "asset": "E02",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      1.2606466444283226,
+      -1.6002482175827026,
+      4.4399519885293275
+    ],
+    "yaw": -1.9270279339394953,
+    "seed": 33012,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-33012-swapped-S2",
+    "asset": "E01",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.1301155060070278,
+      -1.6002482175827026,
+      4.185364264836951
+    ],
+    "yaw": -1.1970279339394954,
+    "seed": 33012,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-33012-swapped-S2",
+    "asset": "E02",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      1.1301155060070278,
+      -1.6002482175827026,
+      4.185364264836951
+    ],
+    "yaw": -1.1970279339394954,
+    "seed": 33012,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-33012-covered-S1",
+    "asset": "E01",
+    "truth": "hidden",
+    "first": "unreadable",
+    "final": "unreadable",
+    "start": [
+      1.2606466444283226,
+      -1.6002482175827026,
+      4.4399519885293275
+    ],
+    "yaw": -1.9270279339394953,
+    "seed": 33012,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-33012-covered-S1",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.2606466444283226,
+      -1.6002482175827026,
+      4.4399519885293275
+    ],
+    "yaw": -1.9270279339394953,
+    "seed": 33012,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-33012-covered-S2",
+    "asset": "E01",
+    "truth": "hidden",
+    "first": "unreadable",
+    "final": "unreadable",
+    "start": [
+      1.1301155060070278,
+      -1.6002482175827026,
+      4.185364264836951
+    ],
+    "yaw": -1.1970279339394954,
+    "seed": 33012,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-33012-covered-S2",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.1301155060070278,
+      -1.6002482175827026,
+      4.185364264836951
+    ],
+    "yaw": -1.1970279339394954,
+    "seed": 33012,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-34717-installed-S1",
+    "asset": "E01",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      1.1147692627183758,
+      -1.6002482175827026,
+      4.207392936197056
+    ],
+    "yaw": -2.5993037792079647,
+    "seed": 34717,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-34717-installed-S1",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.1147692627183758,
+      -1.6002482175827026,
+      4.207392936197056
+    ],
+    "yaw": -2.5993037792079647,
+    "seed": 34717,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-34717-installed-S2",
+    "asset": "E01",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      1.1711900157568325,
+      -1.6002482175827026,
+      3.9269112330879263
+    ],
+    "yaw": -1.8693037792079648,
+    "seed": 34717,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-34717-installed-S2",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.1711900157568325,
+      -1.6002482175827026,
+      3.9269112330879263
+    ],
+    "yaw": -1.8693037792079648,
+    "seed": 34717,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-34717-swapped-S1",
+    "asset": "E01",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.1147692627183758,
+      -1.6002482175827026,
+      4.207392936197056
+    ],
+    "yaw": -2.5993037792079647,
+    "seed": 34717,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-34717-swapped-S1",
+    "asset": "E02",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      1.1147692627183758,
+      -1.6002482175827026,
+      4.207392936197056
+    ],
+    "yaw": -2.5993037792079647,
+    "seed": 34717,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-34717-swapped-S2",
+    "asset": "E01",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.1711900157568325,
+      -1.6002482175827026,
+      3.9269112330879263
+    ],
+    "yaw": -1.8693037792079648,
+    "seed": 34717,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-34717-swapped-S2",
+    "asset": "E02",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      1.1711900157568325,
+      -1.6002482175827026,
+      3.9269112330879263
+    ],
+    "yaw": -1.8693037792079648,
+    "seed": 34717,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-34717-covered-S1",
+    "asset": "E01",
+    "truth": "hidden",
+    "first": "unreadable",
+    "final": "unreadable",
+    "start": [
+      1.1147692627183758,
+      -1.6002482175827026,
+      4.207392936197056
+    ],
+    "yaw": -2.5993037792079647,
+    "seed": 34717,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-34717-covered-S1",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.1147692627183758,
+      -1.6002482175827026,
+      4.207392936197056
+    ],
+    "yaw": -2.5993037792079647,
+    "seed": 34717,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-34717-covered-S2",
+    "asset": "E01",
+    "truth": "hidden",
+    "first": "unreadable",
+    "final": "unreadable",
+    "start": [
+      1.1711900157568325,
+      -1.6002482175827026,
+      3.9269112330879263
+    ],
+    "yaw": -1.8693037792079648,
+    "seed": 34717,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-34717-covered-S2",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.1711900157568325,
+      -1.6002482175827026,
+      3.9269112330879263
+    ],
+    "yaw": -1.8693037792079648,
+    "seed": 34717,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-35531-installed-S1",
+    "asset": "E01",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      0.8495131008643253,
+      -1.6002482175827026,
+      4.170898945854852
+    ],
+    "yaw": 2.7600628432534853,
+    "seed": 35531,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-35531-installed-S1",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      0.8495131008643253,
+      -1.6002482175827026,
+      4.170898945854852
+    ],
+    "yaw": 2.7600628432534853,
+    "seed": 35531,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-35531-installed-S2",
+    "asset": "E01",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      1.1073212119858742,
+      -1.6002482175827026,
+      4.0468495000988804
+    ],
+    "yaw": 3.4900628432534853,
+    "seed": 35531,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-35531-installed-S2",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.1073212119858742,
+      -1.6002482175827026,
+      4.0468495000988804
+    ],
+    "yaw": 3.4900628432534853,
+    "seed": 35531,
+    "condition": "installed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-35531-swapped-S1",
+    "asset": "E01",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      0.8495131008643253,
+      -1.6002482175827026,
+      4.170898945854852
+    ],
+    "yaw": 2.7600628432534853,
+    "seed": 35531,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-35531-swapped-S1",
+    "asset": "E02",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      0.8495131008643253,
+      -1.6002482175827026,
+      4.170898945854852
+    ],
+    "yaw": 2.7600628432534853,
+    "seed": 35531,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-35531-swapped-S2",
+    "asset": "E01",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.1073212119858742,
+      -1.6002482175827026,
+      4.0468495000988804
+    ],
+    "yaw": 3.4900628432534853,
+    "seed": 35531,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-35531-swapped-S2",
+    "asset": "E02",
+    "truth": "inside",
+    "first": "unreadable",
+    "final": "inside",
+    "start": [
+      1.1073212119858742,
+      -1.6002482175827026,
+      4.0468495000988804
+    ],
+    "yaw": 3.4900628432534853,
+    "seed": 35531,
+    "condition": "swapped",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-35531-covered-S1",
+    "asset": "E01",
+    "truth": "hidden",
+    "first": "unreadable",
+    "final": "unreadable",
+    "start": [
+      0.8495131008643253,
+      -1.6002482175827026,
+      4.170898945854852
+    ],
+    "yaw": 2.7600628432534853,
+    "seed": 35531,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-35531-covered-S1",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      0.8495131008643253,
+      -1.6002482175827026,
+      4.170898945854852
+    ],
+    "yaw": 2.7600628432534853,
+    "seed": 35531,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-35531-covered-S2",
+    "asset": "E01",
+    "truth": "hidden",
+    "first": "unreadable",
+    "final": "unreadable",
+    "start": [
+      1.1073212119858742,
+      -1.6002482175827026,
+      4.0468495000988804
+    ],
+    "yaw": 3.4900628432534853,
+    "seed": 35531,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-35531-covered-S2",
+    "asset": "E02",
+    "truth": "outside",
+    "first": "unreadable",
+    "final": "outside",
+    "start": [
+      1.1073212119858742,
+      -1.6002482175827026,
+      4.0468495000988804
+    ],
+    "yaw": 3.4900628432534853,
+    "seed": 35531,
+    "condition": "covered",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-33012-removed-S1",
+    "asset": "",
+    "truth": "removed",
+    "first": null,
+    "final": "no_report",
+    "start": [
+      1.2606466444283226,
+      -1.6002482175827026,
+      4.4399519885293275
+    ],
+    "yaw": -1.9270279339394953,
+    "seed": 33012,
+    "condition": "removed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-33012-removed-S2",
+    "asset": "",
+    "truth": "removed",
+    "first": null,
+    "final": "no_report",
+    "start": [
+      1.1301155060070278,
+      -1.6002482175827026,
+      4.185364264836951
+    ],
+    "yaw": -1.1970279339394954,
+    "seed": 33012,
+    "condition": "removed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-34717-removed-S1",
+    "asset": "",
+    "truth": "removed",
+    "first": null,
+    "final": "no_report",
+    "start": [
+      1.1147692627183758,
+      -1.6002482175827026,
+      4.207392936197056
+    ],
+    "yaw": -2.5993037792079647,
+    "seed": 34717,
+    "condition": "removed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-34717-removed-S2",
+    "asset": "",
+    "truth": "removed",
+    "first": null,
+    "final": "no_report",
+    "start": [
+      1.1711900157568325,
+      -1.6002482175827026,
+      3.9269112330879263
+    ],
+    "yaw": -1.8693037792079648,
+    "seed": 34717,
+    "condition": "removed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-35531-removed-S1",
+    "asset": "",
+    "truth": "removed",
+    "first": null,
+    "final": "no_report",
+    "start": [
+      0.8495131008643253,
+      -1.6002482175827026,
+      4.170898945854852
+    ],
+    "yaw": 2.7600628432534853,
+    "seed": 35531,
+    "condition": "removed",
+    "budget": 220
+  },
+  {
+    "scene": "apartment",
+    "version": "v9",
+    "run": "apartment-35531-removed-S2",
+    "asset": "",
+    "truth": "removed",
+    "first": null,
+    "final": "no_report",
+    "start": [
+      1.1073212119858742,
+      -1.6002482175827026,
+      4.0468495000988804
+    ],
+    "yaw": 3.4900628432534853,
+    "seed": 35531,
+    "condition": "removed",
+    "budget": 220
+  }
+]

@@ -1,0 +1,64 @@
+[
+  {
+    "id": "castle-installed",
+    "run": "castle-31032-installed-S1",
+    "asset": "E02",
+    "truth": "outside",
+    "first_state": "unreadable",
+    "state": "outside",
+    "stop_step": 35,
+    "first_step": 2,
+    "commands_before": 35,
+    "commands_after": 35,
+    "box": [
+      306,
+      24,
+      369,
+      79
+    ]
+  },
+  {
+    "id": "castle-covered",
+    "run": "castle-31032-covered-S1",
+    "asset": "E01",
+    "truth": "hidden",
+    "first_state": "unreadable",
+    "state": "unreadable",
+    "stop_step": null,
+    "first_step": 31,
+    "commands_before": 221,
+    "commands_after": 221,
+    "box": null
+  },
+  {
+    "id": "apartment-installed",
+    "run": "apartment-33012-installed-S1",
+    "asset": "E02",
+    "truth": "outside",
+    "first_state": "unreadable",
+    "state": "outside",
+    "stop_step": 53,
+    "first_step": 2,
+    "commands_before": 53,
+    "commands_after": 53,
+    "box": [
+      288,
+      21,
+      352,
+      82
+    ]
+  },
+  {
+    "id": "apartment-covered",
+    "run": "apartment-33012-covered-S1",
+    "asset": "E01",
+    "truth": "hidden",
+    "first_state": "unreadable",
+    "state": "unreadable",
+    "stop_step": null,
+    "first_step": 31,
+    "commands_before": 221,
+    "commands_after": 221,
+    "box": null
+  }
+]

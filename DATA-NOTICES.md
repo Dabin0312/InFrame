@@ -10,3 +10,11 @@
 MSR 7-Scenes 데이터에는 동봉한 비상업 연구 이용 조건이 적용된다. 외부 모델·라이브러리에는 각 배포자의 조건이 적용된다. [ORB-SLAM3](https://github.com/UZ-SLAMLab/ORB_SLAM3) · [Grounding DINO](https://github.com/IDEA-Research/GroundingDINO) · [SAM 2](https://github.com/facebookresearch/sam2) · [Habitat-Sim](https://github.com/facebookresearch/habitat-sim) · [Unitree SDK2 Python](https://github.com/unitreerobotics/unitree_sdk2_python)
 
 최신 주행 비교에는 [OVSegDT](https://github.com/CognitiveAISystems/OVSegDT)의 공개 체크포인트와 InFrame이 학습한 정책의 결과가 포함된다.
+
+## 소화기 순찰 및 압력 점검
+
+Castle과 Apartment_1의 주행 영상은 Habitat-Sim에 소화기와 표시 압력계를 추가해 렌더링한 카메라 기록입니다. Castle 원본 크레디트는 위 표와 같습니다. [Habitat 테스트 장면](https://huggingface.co/datasets/ai-habitat/habitat_test_scenes)
+
+대학 사진 비교는 발행 기관의 원본을 확대하고 검출 영역을 표시했습니다. 기기별 판정과 원본 위치를 함께 제공합니다. [한국해양대 2017](https://www.kmou.ac.kr/old_data/mv_safe_notice_final_2017_1.pdf) · [한국해양대 2016](https://www.kmou.ac.kr/old_data/mv_safe_notice_final_2016.pdf) · [신한대](https://www.shinhan.ac.kr/bbs/kr/197/90886/download.do) · [기타 현장·교육 사진의 개별 출처](inspection/photos.json)
+
+압력 판독에 활용한 외부 구현은 [ETH ASL Analog Gauge Reader](https://github.com/ethz-asl/analog_gauge_reader), [Open Gauge Reader](https://github.com/denys-cherniavskyi/open-gauge-reader) 및 [SmolVLM-256M](https://huggingface.co/HuggingFaceTB/SmolVLM-256M-Instruct)입니다. 릴리스에 해당 모델 카드와 라이선스를 동봉했습니다.

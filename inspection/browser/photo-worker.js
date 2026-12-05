@@ -12,7 +12,9 @@ async function initialize() {
   await Promise.all([
     py.loadPackage(['numpy', 'opencv-python']),
     ...modules.map(async path => {
-      const response = await fetch(new URL(path, here));
+      const url = new URL(path, here);
+      if (path.endsWith(".py")) url.search = self.location.search;
+      const response = await fetch(url);
       if (!response.ok) throw Error('점검 파일을 불러오지 못했습니다.');
       py.FS.writeFile(path.split('/').pop(), new Uint8Array(await response.arrayBuffer()));
     })

@@ -4,6 +4,7 @@ import json
 import cv2
 import numpy as np
 
+from view_pair import DialReference, view_evidence
 from dial import read_crop
 from face_geometry import read_amber
 from native_pigment import radial_read
@@ -45,6 +46,13 @@ def inspect_bgr(image):
     if len(boxes) > 1:
         return dict(state="unreadable", reason="multiple", boxes=[box for box,_ in boxes])
     box, confidence = boxes[0]
+    result = inspect_box(image, box, confidence)
+    if result["state"] == "unreadable":
+        result["quality"] = view_evidence(image, box)
+    return result
+
+
+def inspect_box(image, box, confidence):
     x,y,X,Y = box
     wh = np.array([X-x,Y-y])
     if min(wh) < 40:
@@ -90,3 +98,29 @@ def inspect_bgr(image):
 def inspect_rgba(buffer, width, height):
     rgba=np.frombuffer(buffer.to_py(),dtype=np.uint8).reshape(height,width,4)
     return json.dumps(inspect_bgr(cv2.cvtColor(rgba,cv2.COLOR_RGBA2BGR)))
+
+def revisit_rgba(buffer, width, height, previous_json, reference_buffer, ref_w, ref_h, reference_json):
+    previous, reference = json.loads(previous_json), json.loads(reference_json)
+    if previous['reason'] not in ('no_dial', 'small', 'unclear', 'oblique', 'multiple') or not reference.get('points'):
+        return 'null'
+    def bgr(buf, w, h):
+        return cv2.cvtColor(np.frombuffer(buf.to_py(), dtype=np.uint8).reshape(h,w,4), cv2.COLOR_RGBA2BGR)
+    target = bgr(buffer, width, height)
+    match = DialReference(bgr(reference_buffer, ref_w, ref_h), reference).locate(target)
+    if not match or match['inliers'] < 12 or match['residual'] > 2:
+        return 'null'
+    prior_boxes = previous.get('boxes') or ([previous['box']] if previous.get('box') else [])
+    if prior_boxes:
+        a,b,A,B = match['box']
+        def overlap_ratio(box):
+            x,y,X,Y = box
+            overlap = max(0,min(X,A)-max(x,a))*max(0,min(Y,B)-max(y,b))
+            union = (X-x)*(Y-y) + (A-a)*(B-b) - overlap
+            return overlap / max(union, 1)
+        if sum(overlap_ratio(box) >= .35 for box in prior_boxes) != 1:
+            return 'null'
+    # Only the box is transferred. Measure needle and both band ends in the held image itself.
+    fresh = inspect_box(target, match['box'], .5)
+    if fresh['state'] == 'unreadable' or len(fresh.get('points', [])) != 4:
+        return 'null'
+    return json.dumps(dict(fresh, registered=True, inliers=match['inliers']))

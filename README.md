@@ -36,7 +36,7 @@ python3 inspection/verify.py
 python3 -m http.server 8000
 ```
 
-브라우저에서 [localhost:8000](http://localhost:8000/)을 열고 장면을 선택하면 주행 영상, 전후 경로, 첫 사진과 마지막 사진이 연결됩니다. 새 사진의 실제 판독은 릴리스에 포함된 모델과 실행 안내를 사용합니다. [v9 릴리스](https://github.com/Dabin0312/InFrame/releases/tag/inspection-v9)
+브라우저에서 [localhost:8000](http://localhost:8000/)을 열고 장면을 선택하면 주행 영상, 전후 경로, 첫 사진과 마지막 사진이 연결됩니다. 공개 페이지의 [내 사진 점검](https://dabin0312.github.io/InFrame/#own-data)에 같은 소화기를 다른 위치에서 찍은 사진을 차례로 넣으면, 브라우저에서 재촬영 안내와 두 시점의 압력 판독 근거를 확인할 수 있습니다. [v9 릴리스](https://github.com/Dabin0312/InFrame/releases/tag/inspection-v9)
 
 ## 이전 탐색 실험
 

@@ -13,8 +13,8 @@
   <link rel="stylesheet" href="project/publication.css">
   <link rel="stylesheet" href="inspection/paper.css">
   <script defer src="inspection/patrol.js"></script>
-  <link rel="stylesheet" href="inspection/browser/photo.css">
-  <script type="module" src="inspection/browser/photo.js"></script>
+  <link rel="stylesheet" href="inspection/browser/photo.css?v=2">
+  <script type="module" src="inspection/browser/photo.js?v=2"></script>
 </head>
 <body>
 <a class="skip-nav" href="#main">본문으로</a>
@@ -149,27 +149,31 @@
     </div>
   </section>
   <section class="band" id="own-data"><p class="kicker">Try your own data</p><h2>내 소화기 사진으로 판독하기</h2>
-    <p class="section-desc">소화기 한 대의 바늘과 녹색 표시 띠가 함께 보이는 사진을 넣어 보세요. 사진 한 장에서 압력이 표시 범위 안인지 살펴보고, 흐리거나 가려진 경우에는 다시 찍을 위치를 안내합니다.</p>
+    <p class="section-desc">소화기 한 대의 압력계를 찍어 보세요. 첫 사진을 읽고 다음 촬영 위치를 안내합니다. 같은 기기의 두 사진에서 바늘이 녹색 띠 안에 있는지 함께 확인하세요.</p>
     <div class="photo-app" id="photo-app">
       <div class="photo-inputs">
-        <input id="photo-file" type="file" hidden accept="image/jpeg,image/png,image/webp,image/avif,image/heic,image/heif,.heic,.heif">
+        <input id="photo-file" type="file" hidden accept="image/*,.heic,.heif">
         <button type="button" id="photo-pick" class="photo-pick">내 사진 선택</button>
-        <div class="photo-samples" role="group" aria-label="예시 사진으로 판독"><span>예시로 체험</span><button type="button" data-photo="campus">대학 점검 사진</button><button type="button" data-photo="normal">정상 참조 기기</button><button type="button" data-photo="covered">가린 계기</button></div>
+        <div class="photo-samples" role="group" aria-label="실제 촬영 예시"><span>실제 두 시점</span><button type="button" data-series="cabin">벽걸이 소화기</button><button type="button" data-series="workshop">정비대 소화기</button></div>
+        <details class="photo-stills"><summary>한 장 예시</summary><div class="photo-samples"><button type="button" data-photo="campus">대학 점검 사진</button><button type="button" data-photo="normal">정상 참조 기기</button><button type="button" data-photo="covered">가린 계기</button></div></details>
       </div>
-      <div class="photo-panels">
-        <div class="photo-stage">
-          <div class="photo-empty" id="photo-empty"><b>여기에 사진을 놓으세요</b><small>JPG · PNG · WebP</small></div>
-          <canvas id="photo-canvas" hidden role="img" aria-label="선택한 사진과 계기 위치"></canvas>
-        </div>
-        <div class="photo-readout" role="status" aria-live="polite" aria-atomic="true">
-          <small id="photo-name">단일 사진 판독</small><h3 id="photo-result">사진을 기다리는 중</h3>
-          <p id="photo-hint">사진이나 예시를 선택하면 계기 위치와 판독 근거가 여기에 표시됩니다.</p>
-          <canvas id="photo-crop" class="photo-crop" hidden role="img" aria-label="판독에 사용한 계기 확대"></canvas>
-          <div class="photo-detail" id="photo-legend" hidden><span>바늘 방향</span><span id="band-key">표시 띠 양 끝</span></div>
-        </div>
+      <div id="photo-empty" class="photo-empty"><b>첫 사진을 여기에 놓으세요</b><small>바늘 끝과 녹색 띠가 함께 보이게 찍어 주세요. JPG · PNG · WebP</small></div>
+      <div id="photo-views" class="photo-views" aria-label="시점별 판독 근거"></div>
+      <template id="photo-view">
+        <article class="photo-view"><header><strong class="shot-label"></strong><small class="shot-name"></small></header>
+          <div class="photo-stage"><canvas class="shot-image" role="img" aria-label="원본 사진과 검출한 계기 위치"></canvas></div>
+          <div class="shot-evidence"><canvas class="shot-crop" role="img" aria-label="바늘과 표시 띠 근거 확대" hidden></canvas>
+            <div><h3 class="shot-state"></h3><p class="shot-note"></p><div class="photo-detail" hidden><span>바늘</span><span>표시 띠 양 끝</span></div></div></div>
+        </article>
+      </template>
+      <div class="photo-decision" id="photo-decision" hidden aria-live="polite" aria-atomic="true"><small id="photo-phase"></small><h3 id="photo-result"></h3><p id="photo-hint"></p></div>
+      <div class="photo-follow" id="photo-follow" hidden>
+        <div><strong id="photo-next-title"></strong><p id="photo-guide"></p></div>
+        <button id="photo-next" class="photo-pick" type="button"></button>
       </div>
+      <div id="photo-status" role="status" aria-live="polite"></div>
     </div>
-    <p class="photo-foot">사진은 이 브라우저에서 처리합니다. 첫 실행 시 모델을 내려받습니다. 웹 체험은 v9의 계기 검출·바늘 판독 모듈을 사용하며, 순찰의 최종 판정은 서로 다른 두 시점에서 확인합니다.</p>
+    <p class="photo-foot">사진은 이 브라우저에서 처리합니다. 첫 실행 시 모델을 내려받습니다. 직접 찍을 때는 같은 기기의 관리번호나 표찰을 확인하고 위치를 옮겨 주세요. 새 기기는 ‘새 점검 시작’으로 엽니다.</p>
     <noscript>사진 판독을 실행하려면 JavaScript를 켜 주세요.</noscript>
     <div class="source-links"><a href="https://github.com/Dabin0312/InFrame/releases/tag/inspection-v9">전체 v9 판독기와 실행 자료 ↗</a><a href="#replay">지도에서 순찰 경로 보기 ↑</a></div>
   </section>

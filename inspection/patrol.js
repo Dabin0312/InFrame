@@ -86,7 +86,8 @@
     get('case-detail').textContent=scene.stop===null
       ? '계기 가림 · 마지막 시점까지 압력 판독 보류'
       : '첫 판독 보류 → '+scene.stop+'스텝에 두 시점 합의 · 압력 범위 밖';
-    get('jump-end').textContent=scene.stop===null?'마지막 장면 ↗':'판정 장면 ↗';
+    get('jump-a').hidden=scene.stop===null || !scene.attempts.length;
+    get('jump-end').textContent=scene.stop===null?'마지막 장면 ↗':'시점 B · 판정';
     rooms.forEach(button => button.setAttribute('aria-pressed',String(button.dataset.room===room)));
     seek.max=scene.route.length-1;
     setupMap();
@@ -104,6 +105,7 @@
   get('condition').addEventListener('change',showCase);
   seek.addEventListener('input',() => seekStep(Number(seek.value)));
   get('jump-first').addEventListener('click',() => { video.pause(); seekStep(scene.first); });
+  get('jump-a').addEventListener('click',() => { video.pause(); seekStep(scene.attempts[0]); });
   get('jump-end').addEventListener('click',() => { video.pause(); seekStep(scene.stop??scene.route.length-1); });
   get('play').addEventListener('click',async () => {
     if (!video.paused) { video.pause(); return; }

@@ -1,0 +1,30 @@
+.story-hero{display:grid;grid-template-columns:1.02fr 1fr;align-items:center;gap:clamp(22px,5vw,72px);padding:clamp(36px,5vw,76px) 0;color:#142c32}
+.story-intro h1{margin:0;font-size:inherit;letter-spacing:normal}
+.story-intro h1 span:not(.sr-only){display:block}
+.story-intro .wordmark{font:650 clamp(60px,7vw,99px)/.95 Geist,system-ui,sans-serif;letter-spacing:-.09em;margin:0 0 22px -.045em}
+.story-intro .project-name{font-size:clamp(22px,2.15vw,32px);font-weight:660;line-height:1.38;letter-spacing:-.065em}
+.story-lede{font-size:clamp(15px,1.28vw,18px);letter-spacing:-.035em;line-height:1.75;color:#485e62;max-width:29em;margin:16px 0 20px}
+.story-lede strong{color:#005c53;font-weight:660}
+.story-links{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.story-credit{color:#53666b;font-size:12px;margin-top:16px}.story-credit span{margin:0 4px}
+.photo-sequence{background:#153431;color:#f2f7f4;border-radius:12px;overflow:hidden;min-width:0;box-shadow:0 9px 25px #16342f12}
+.seq-top{display:flex;justify-content:space-between;align-items:center;padding:10px 15px;font-size:12px;letter-spacing:-.015em}.seq-top span{color:#c3d6d0}
+.seq-frame img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.seq-tabs{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid #3e5a55}
+.seq-tabs button{border:0;background:none;color:#c7d8d4;min-height:43px;padding:6px 8px;font:600 13px/1.35 Geist,system-ui,sans-serif;display:flex;align-items:center;justify-content:center;gap:6px;border-top:3px solid transparent}
+.seq-tabs button+button{border-left:1px solid #49645d}
+.seq-tabs small{font:500 11px Geist,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.seq-tabs button[aria-pressed=true]{border-top-color:#ffb476;background:#2a4a43;color:#fff}
+.seq-tabs button:hover{background:#31534d}.seq-tabs button:focus-visible{outline-offset:-4px;outline-color:white}
+.photo-sequence figcaption{padding:10px 14px;color:#f2e2cc;font-size:13px;min-height:43px;line-height:1.55}
+.patrol-outcome{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(22px,6vw,80px);padding:46px 0 40px;border-top:1px solid var(--line);margin-top:30px}
+.patrol-outcome h2{margin:7px 0 14px}.patrol-outcome p:not(.kicker),.outcome-list dd,.field-steps span{color:#506369;font-size:15px;line-height:1.7}
+.outcome-list{margin:0}.outcome-list>div{padding:11px 0;border-bottom:1px solid var(--line)}.outcome-list dt{font:650 21px/1.4 Geist,system-ui,sans-serif;letter-spacing:-.03em}
+.outcome-list dt span{font-size:13px;color:#146357;margin-left:9px}.outcome-list .flagged dt span{color:#954019}.outcome-list dd{margin:4px 0 0}.outcome-list a{display:inline-block;font-size:12px;color:#00665a;text-decoration:underline;text-underline-offset:3px;margin-right:8px}
+.field-plan .field-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:0;gap:24px;margin:22px 0 0;list-style:none;counter-reset:stage}
+.field-steps li{border-top:2px solid #88a99d;padding-top:12px;counter-increment:stage}.field-steps b{display:block;font-size:16px}.field-steps b::before{content:counter(stage)'. ';color:#507167}.field-steps span{display:block;font-size:14px;margin-top:6px}
+@media(max-width:740px){.story-hero{gap:22px}.seq-tabs button{flex-direction:column;gap:1px}.story-intro .project-name{font-size:21px}.patrol-outcome{gap:20px}.field-plan .field-steps{gap:14px}}
+@media(max-width:630px){.story-hero,.patrol-outcome,.field-plan .field-steps{grid-template-columns:1fr}.story-hero{padding:30px 0;gap:22px}.story-intro .wordmark{font-size:64px;margin-bottom:12px}.story-intro .project-name{font-size:23px}.story-lede{margin:12px 0 14px}.story-credit{margin-top:12px}.seq-tabs button{flex-direction:row;gap:5px}.patrol-outcome{margin-top:20px;padding:30px 0}.patrol-outcome h2 br{display:none}.field-plan .field-steps{gap:16px}.bar nav{gap:10px}.bar nav a{white-space:nowrap}.transport-controls{flex-wrap:wrap}}
+
+.story-links .short-film{color:#2f5952;text-underline-offset:4px;text-decoration:underline;font-size:13px;padding:5px}
+.asset-location{display:block;font-variant-numeric:tabular-nums;font-size:13px;color:#284941;margin-top:7px}

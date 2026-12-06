@@ -4,15 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="InFrame은 순찰 중 소화기를 찾아, 바늘과 표시 띠가 함께 보이는 곳에서 다시 촬영하고 압력 이상을 기록합니다.">
-  <meta property="og:title" content="InFrame · 소화기 순찰 및 압력 점검">
-  <meta property="og:image" content="https://dabin0312.github.io/InFrame/inspection/framework-v9.png">
-  <title>InFrame · 소화기 순찰 및 압력 점검</title>
+  <meta name="description" content="소화기를 찾아 같은 기기의 압력계를 두 시점에서 촬영합니다. 정상은 기록하고, 압력 이상이 의심되는 기기만 위치와 근거 사진을 묶어 담당자 점검 요청으로 남깁니다.">
+  <meta property="og:title" content="InFrame — 자율주행 사족로봇을 이용한 실내 소화기 점검 보조">
+  <meta property="og:image" content="https://dabin0312.github.io/InFrame/inspection/browser/cabin-standard-10.50.jpg">
+  <title>InFrame — 자율주행 사족로봇을 이용한 실내 소화기 점검 보조</title>
   <link rel="icon" href="project/icon.svg">
   <link rel="stylesheet" href="project/site.css">
   <link rel="stylesheet" href="project/publication.css">
   <link rel="stylesheet" href="inspection/paper.css">
-  <script defer src="inspection/patrol.js"></script>
+  <link rel="stylesheet" href="inspection/story.css">
+  <script defer src="inspection/patrol.js?v=3"></script>
+  <script defer src="inspection/story.js"></script>
   <link rel="stylesheet" href="inspection/browser/photo.css?v=2">
   <script type="module" src="inspection/browser/photo.js?v=2"></script>
 </head>
@@ -20,25 +22,31 @@
 <a class="skip-nav" href="#main">본문으로</a>
 <header class="bar">
   <a class="brand" href="./"><img src="project/icon.svg" alt="">InFrame</a>
-  <nav aria-label="프로젝트 메뉴"><a href="#method">구조</a><a href="#results">결과</a><a href="#own-data">내 사진</a><a href="https://github.com/Dabin0312/InFrame">GitHub ↗</a></nav>
+  <nav aria-label="프로젝트 메뉴"><a href="#method">구조</a><a href="#results">결과</a><a href="#go2">실기 계획</a><a href="https://github.com/Dabin0312/InFrame">GitHub ↗</a></nav>
 </header>
 <main id="main">
-  <section class="mast">
-    <p class="kicker">Active visual inspection · Go2 EDU</p>
-    <h1>InFrame</h1>
-    <p class="statement">소화기를 찾아가 <span>두 시점에서 압력을 읽습니다.</span></p>
-    <p class="author">김다빈 <i aria-hidden="true"></i> 가천대학교 인공지능전공</p>
-    <div class="buttons">
-      <a class="pill primary" href="#replay">순찰 다시 보기 ↓</a>
-      <a class="pill" href="#own-data" lang="en">Try your own data</a>
-      <a class="pill" href="inspection/inspection-review.mp4">25초 영상 ↗</a>
-      <a class="pill" href="https://github.com/Dabin0312/InFrame">Code ↗</a>
+  <section class="story-hero" aria-labelledby="project-title">
+    <div class="story-intro">
+      <h1 id="project-title"><span class="wordmark" lang="en">InFrame</span><span class="sr-only"> — </span><span class="project-name">자율주행 사족로봇을 이용한<br>실내 소화기 점검 보조</span></h1>
+      <p class="story-lede">로봇이 소화기를 찾아가 두 위치에서 압력계를 찍습니다. 정상은 기록하고, <strong>이상이 의심되는 기기만</strong> 위치와 근거 사진을 묶어 담당자에게 점검을 요청합니다.</p>
+      <div class="story-links"><a class="pill primary" href="#replay">순찰 경로 보기 ↓</a><a class="pill" href="#own-data">내 사진으로 점검</a><a class="short-film" href="inspection/inspection-review.mp4">25초 영상 ↗</a></div>
+      <p class="story-credit">김다빈 <span>·</span> 가천대학교 인공지능전공</p>
     </div>
+    <figure class="photo-sequence" aria-label="공개 실영상에서 같은 소화기를 세 번 촬영한 기록">
+      <div class="seq-top"><strong>사람이 촬영한 실영상</strong><span>선실 벽걸이 소화기</span></div>
+      <div class="seq-frame"><img id="seq-image" width="1060" height="596" fetchpriority="high" src="inspection/browser/cabin-near-11.90.jpg" alt="11.90초에 옆에서 본 선실 소화기의 바늘과 표시 띠"></div>
+      <div class="seq-tabs" role="group" aria-label="실제 촬영 시점 선택">
+        <button type="button" data-shot="0" aria-pressed="false">첫 관측<small>09.20 s</small></button>
+        <button type="button" data-shot="1" aria-pressed="false">시점 A<small>10.50 s</small></button>
+        <button type="button" data-shot="2" aria-pressed="true">시점 B<small>11.90 s</small></button>
+      </div>
+      <figcaption id="seq-caption" aria-live="polite">두 시점 모두 표시 범위 밖 · 담당자 점검 요청 대상</figcaption>
+    </figure>
   </section>
 
   <section id="replay" class="showcase" aria-label="시뮬레이션 점검 기록">
     <div class="showbar">
-      <h2>점검 기록</h2>
+      <h2>시뮬레이션 순찰 기록</h2>
       <div class="scene-options">
         <div class="segmented" role="group" aria-label="실내 장면">
           <button type="button" data-room="castle" aria-pressed="true">Castle</button>
@@ -69,6 +77,7 @@
         <output id="clock" for="seek">0.00 s</output>
         <input id="seek" type="range" min="0" max="36" step="1" value="0" aria-label="녹화 프레임 탐색">
         <button id="jump-first" type="button">첫 판독</button>
+        <button id="jump-a" type="button" hidden>시점 A</button>
         <button id="jump-end" type="button">판정 장면 ↗</button>
       </div>
     </div>
@@ -80,10 +89,14 @@
       <a class="plain" id="route-link" href="inspection/castle-installed-route.png">같은 조건의 v8·v9 경로 비교 ↗</a>
     </details>
   </section>
-  <section class="brief"><h2>소화기 순찰 점검</h2><div>
-    <p>복도를 돌며 소화기마다 몸을 숙여 압력계를 확인하는 일을 로봇에 맡길 수 있을까요? 첫 사진에서는 소화기 몸체를 찾고도 작은 바늘을 읽지 못하는 경우가 많았습니다.</p>
-    <p>InFrame은 기기 위치를 기억하고 촬영 시점을 바꿉니다. 서로 다른 두 위치에서 바늘이 사용압력 띠 밖에 있는 것을 확인하면 기기 ID, 위치, 사진을 묶어 담당자 점검 요청을 남깁니다. 정상 기기는 순찰 기록에만 남깁니다.</p>
-  </div></section>
+  <section class="patrol-outcome" aria-labelledby="outcome-title">
+    <div><p class="kicker">Castle · 같은 순찰 기록</p><h2 id="outcome-title">두 대를 점검하고,<br>한 대만 점검 요청</h2>
+    <p>같은 복도에서 발견한 두 소화기를 기기 ID로 구분했습니다. 담당자가 확인할 것은 E02의 위치와 서로 다른 두 시점에서 읽은 압력계입니다.</p></div>
+    <dl class="outcome-list">
+      <div><dt>E01 <span>정상 기록</span></dt><dd>두 시점 모두 표시 범위 안. 순찰 일지에 저장합니다.</dd></div>
+      <div class="flagged"><dt>E02 <span>압력 이상 의심</span></dt><dd>첫 사진은 계기가 작아 보류했습니다. 시점 A와 B에서 모두 범위 밖을 읽어 점검 요청에 위치와 사진을 붙입니다.<small class="asset-location">Castle · X −0.36 m / Z 19.44 m</small><a href="inspection/castle-e02-view-a.jpg">시점 A · 20스텝 ↗</a> <a href="inspection/castle-installed-last.jpg">시점 B · 35스텝 ↗</a></dd></div>
+    </dl>
+  </section>
 
   <section id="method" class="band">
     <p class="kicker">Framework</p><h2>시스템 프레임워크</h2>
@@ -115,7 +128,7 @@
         </div>
         <div class="plate-panel decision">
           <div><h4><em>(c)</em> Inspection record</h4><p>같은 기기의 서로 다른 두 시점을 대조</p></div>
-          <div><b>범위 안</b><span>정상 기록</span></div><div><b>범위 밖</b><span>ID·위치·근거 사진으로 점검 요청</span></div><div><b>판독 보류</b><span>재촬영 또는 담당자 재확인</span></div>
+          <div><b>범위 안</b><span>정상 기록</span></div><div><b>범위 밖</b><span>ID·위치·근거 사진으로 점검 요청</span></div><div><b>판독 보류</b><span>재촬영 · 미확정 기록</span></div>
         </div>
       </div>
       <figcaption>Castle의 실행 프레임과 한국해양대 K356의 원본 계기를 사용했습니다. 시뮬레이션은 Habitat-Sim에서 깊이와 자세를 공급합니다.</figcaption>
@@ -131,14 +144,14 @@
         <p class="fine">장면별 3개 배치 × 2개 출발 자세 × 4조건(설치·상태 교환·가림·제거). 버전당 48회 순찰했고, 판독 가능한 기기는 장면별 30건이었습니다. 이동 예산은 기기당 220스텝입니다.</p>
       </article>
       <article><h3>미사용 설치 사진 <span>기기 단위 검증</span></h3>
-        <p class="big-value">4 <small>/ 5</small></p><p>판독기 고정 후 처음 본 이상 소화기 5대 중 4대를 검출했습니다.</p>
+        <p class="big-value">4 <small>/ 5</small></p><p>판독기 고정 후 처음 본 이상 소화기 5대 중 4대를 검출하고 1대는 보류했습니다.</p>
         <table><caption class="sr-only">미사용 설치 기기 v8·v9 비교</caption><thead><tr><th>기기별 결과</th><th>v8</th><th>v9</th></tr></thead><tbody>
         <tr><th>압력 이상 검출</th><td>4/5</td><td>4/5</td></tr><tr><th>범위 밖을 정상으로 오판</th><td>0/5</td><td>0/5</td></tr><tr><th>정상 기기 오알림</th><td>0/1</td><td>0/1</td></tr><tr><th>이상 기기 판독 보류</th><td>1/5</td><td>1/5</td></tr></tbody></table>
         <p class="fine">신한대·여수 터널의 이상 기기 5대와 정상 참조 1대를 평가했습니다. 기존 정상 사진 40장에서는 두 버전 모두 오알림이 1건 있었습니다.</p>
       </article>
     </div>
     <details class="evidence"><summary>개발 사진과 실영상 비교</summary><p>금속 바늘 측정을 추가한 개발 사진에서는 이상 검출이 5/6에서 6/6으로 늘었습니다. 사람이 기기를 들어 보여 준 영상에서는 두 버전 모두 첫 시점을 보류했고, 후속 두 시점에서 정상·이상 기기를 각각 맞혔습니다.</p><div class="source-links"><a href="inspection/K356.jpg">K356 판독 근거 ↗</a><a href="inspection/S156.jpg">미사용 기기 보류 근거 ↗</a><a href="https://www.youtube.com/watch?v=n0EzvXaTZzE">실영상 원본 ↗</a><a href="inspection/video-readings.json">영상 판독 기록 ↗</a></div></details>
-    <div class="source-links"><a href="inspection/episodes.json">배치·출발점·판정 기록 ↗</a><a href="https://github.com/Dabin0312/InFrame/tree/main/inspection">재현 코드 ↗</a><a href="https://github.com/Dabin0312/InFrame/releases/download/inspection-v9/inframe-v9-simulation.zip">120개 녹화 구간 ↓</a></div>
+    <div class="source-links"><a href="inspection/inspection-review.mp4">25초 실험 영상 ↗</a><a href="inspection/episodes.json">배치·출발점·판정 기록 ↗</a><a href="https://github.com/Dabin0312/InFrame/tree/main/inspection">재현 코드 ↗</a><a href="https://github.com/Dabin0312/InFrame/releases/download/inspection-v9/inframe-v9-simulation.zip">120개 녹화 구간 ↓</a></div>
   </section>
 
   <section class="band" id="field"><p class="kicker">Field evidence</p><h2>어디를 다시 찍어야 할까?</h2>
@@ -177,7 +190,15 @@
     <noscript>사진 판독을 실행하려면 JavaScript를 켜 주세요.</noscript>
     <div class="source-links"><a href="https://github.com/Dabin0312/InFrame/releases/tag/inspection-v9">전체 v9 판독기와 실행 자료 ↗</a><a href="#replay">지도에서 순찰 경로 보기 ↑</a></div>
   </section>
-  <section class="closing" id="go2"><div><p class="kicker">Deployment</p><h2>Go2 EDU 실기 검증</h2><p>저장된 카메라 입력으로 판독·재촬영 요청을 확인했습니다. 학교 Go2 EDU에서는 실제 카메라와 깊이·자세 입력을 연결하고, 로봇이 직접 다시 찍은 결과를 점검자 판정과 대조할 예정입니다.</p></div></section>
+  <section class="closing field-plan" id="go2">
+    <p class="kicker">Go2 EDU · 실기 검증 예정</p><h2>학교 복도에서 확인할 것</h2>
+    <p>모의 센서로 복도 왕복 기록을 저장하고, 두 사진을 v9에 넣어 점검표를 만드는 흐름까지 확인했습니다. 실기 성공은 학교에서 처음 본 소화기 한 대를 찾아 올바른 결과로 기록하거나 점검 요청을 남겼을 때 기기 단위로 셉니다.</p>
+    <ol class="field-steps">
+      <li><b>복도 왕복과 지도</b><span>기체에서 실제 수신되는 RGB·라이다·자세를 확인하고, 조종기로 복도를 왕복해 지도를 만들 데이터를 녹화합니다.</span></li>
+      <li><b>자율 접근과 재촬영</b><span>같은 기기를 지도에서 찾아 접근하고, 내장 카메라로 바늘과 표시 띠가 보이는 서로 다른 시점을 확보합니다.</span></li>
+      <li><b>담당자 수신과 대조</b><span>이상 의심 건만 담당자에게 도착하는지 확인합니다. 정상 오알림·이상 누락·판독 보류를 현장 점검자의 판정과 대조합니다.</span></li>
+    </ol>
+  </section>
 </main>
 <footer><strong>InFrame · 이전 탐색 실험</strong><div class="source-links"><a href="objectnav.html">OVSegDT ObjectNav</a><a href="h4-project.html#method">SLAM · H4 프레임워크</a><a href="demo/">영상 의미 지도</a><a href="go2-edu.html">Go2 모의 연결</a></div></footer>
 </body>

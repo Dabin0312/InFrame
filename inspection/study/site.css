@@ -91,3 +91,9 @@ footer {margin-top:55px;}
   .quality-head {align-items:start;} .quality-head h3 {font-size:17px;} .quality-head .segmented button {padding:5px 8px;}
 }
 @media (prefers-reduced-motion:reduce) {html {scroll-behavior:auto;}}
+
+.framework-figure { border:1px solid #d7e1dd; border-radius:10px; padding:clamp(8px,2vw,20px); }
+.framework-figure img { width:100%;height:auto;display:block; }
+.framework-figure figcaption { color:#50645e;font-size:13px;line-height:1.6;margin-top:9px; }
+.framework-figure figcaption a { color:#006558;text-decoration:underline;text-underline-offset:3px; }
+.framework-figure + .flow { margin-top:22px; }

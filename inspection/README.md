@@ -1,4 +1,6 @@
-# InFrame 소화기 압력 점검
+# InFrame 점검 실험
+
+최종 발표에 사용한 두 층 모의 순찰 기록과 촬영 방식 비교는 [study](study/)에 있습니다. 아래 자료는 Habitat 근거리 실험과 v9 압력 판독기의 공개 실행 기록입니다.
 
 [점검 시연과 촬영 근거](https://dabin0312.github.io/InFrame/) · [코드와 녹화 자료](https://github.com/Dabin0312/InFrame/releases/tag/inspection-v9)
 

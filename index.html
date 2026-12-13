@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="사족보행 로봇의 소화기 순찰 연구. 두 층의 모의 주행, 압력계와 내용연한 판독, 학교 소화기 사진 8장과 브라우저 체험을 공개합니다.">
+  <meta name="description" content="사족보행 로봇의 소화기 순찰 연구. Go2 실기기 배포와 MuJoCo 층별 순찰, 압력계와 내용연한 판독, 학교 소화기 사진 8장과 브라우저 체험을 공개합니다.">
   <meta property="og:title" content="InFrame — 자율주행 사족로봇을 이용한 실내 소화기 점검 보조">
   <meta property="og:image" content="https://dabin0312.github.io/InFrame/inspection/study/patrol-start.jpg">
   <title>InFrame — 자율주행 사족로봇을 이용한 실내 소화기 점검 보조</title>
@@ -17,8 +17,8 @@
   <script defer src="inspection/story.js"></script>
   <link rel="stylesheet" href="inspection/browser/photo.css?v=2">
   <script type="module" src="inspection/browser/photo.js?v=2"></script>
-  <link rel="stylesheet" href="inspection/study/site.css?v=go2-preview-2">
-  <script defer src="inspection/study/site.js?v=go2-preview-2"></script>
+  <link rel="stylesheet" href="inspection/study/site.css?v=go2-fieldkit-v1">
+  <script defer src="inspection/study/site.js?v=go2-fieldkit-v1"></script>
 </head>
 <body>
 <a class="skip-nav" href="#main">본문으로</a>
@@ -27,14 +27,14 @@
 <main id="main">
 <section class="mast" aria-labelledby="project-title">
 <h1 id="project-title">InFrame</h1><p class="statement">사족보행 로봇의 <span>실내 소화기 점검</span></p>
-<p class="mast-lede">로봇이 지도에 등록된 소화기를 찾아 압력계와 내용연한 라벨을 촬영합니다. <br>담당자는 기기별 기록에서 이상이 의심된 이유와 당시 사진을 함께 확인합니다.</p>
+<p class="mast-lede">Go2가 공장 설비동이나 물류센터처럼 점검 동선이 긴 실내에서 소화기를 찾아 압력계와 라벨을 촬영합니다. <br>담당자는 기기별 기록에서 이상이 의심된 이유와 당시 사진을 함께 확인합니다.</p>
 <p class="author">가천대학교 인공지능학과 <i></i> P실무프로젝트 AI 2분반 6조</p>
-<div class="buttons"><a class="pill primary" href="#patrol">순찰 영상 ↓</a><a class="pill" href="#own-data">내 사진으로 체험</a><a class="pill" href="inspection/study/presentation.pdf">발표자료 PDF ↗</a><a class="pill" href="https://github.com/Dabin0312/InFrame">GitHub ↗</a></div>
+<div class="buttons"><a class="pill primary" href="#patrol">순찰 영상 ↓</a><a class="pill" href="#own-data">내 사진으로 체험</a><a class="pill" href="#go2">Go2 실기기 배포 ↓</a><a class="pill" href="https://github.com/Dabin0312/InFrame">GitHub ↗</a></div>
 </section>
 
 <section class="study-feature" id="patrol" aria-labelledby="patrol-title">
-<div class="film-header"><div><p class="eyebrow">MuJoCo · 모의 주행</p><h2 id="patrol-title">두 층 순찰</h2></div><span>발표 26장 · 57초 편집본</span></div>
-<div class="screening"><video id="patrol-film" controls playsinline preload="metadata" poster="inspection/study/patrol-start.jpg" aria-label="모의 두 층에서 소화기 네 대를 방문하는 영상" src="inspection/study/patrol.mp4"></video>
+<div class="film-header"><div><p class="eyebrow">MuJoCo · 층별 순찰</p><h2 id="patrol-title">두 층 순찰</h2></div><span>소화기 4대 · 57초</span></div>
+<div class="screening"><video id="patrol-film" controls playsinline preload="metadata" poster="inspection/study/patrol-start.jpg" aria-label="MuJoCo의 두 층에서 소화기 네 대를 방문하는 영상" src="inspection/study/patrol.mp4"></video>
 <div class="chapters" aria-label="영상 장면 선택"><h3>장면 선택</h3>
 <button type="button" data-at="0" aria-pressed="true"><time>00:00</time>1층 순찰 시작</button>
 <button type="button" data-at="11" aria-pressed="false"><time>00:11</time>1층 바늘 범위 밖</button>
@@ -45,18 +45,23 @@
 </section>
 <section class="band study-band" id="routes"><p class="kicker">Patrol record</p><h2>층별 경로와 점검 기록</h2>
 <p class="section-desc">지도에서 주황 점은 등록된 소화기, 빈 원은 층별 출발점, 청록 선은 로봇이 이동한 길입니다.</p>
-<div class="floor-grid"><figure class="floor"><h3>1층 복도</h3><img class="" loading="lazy" src="inspection/study/floor-1.jpg" alt="1층의 출발점, 두 소화기 위치와 실제 모의 주행 경로"><figcaption>F1-01과 F1-02 사이 직선거리 <b>10.4 m</b><br>출발점 복귀를 포함한 이동 거리 <b>28.3 m</b></figcaption></figure><figure class="floor"><h3>2층 복도</h3><img class="" loading="lazy" src="inspection/study/floor-2.jpg" alt="2층의 출발점, 두 소화기 위치와 실제 모의 주행 경로"><figcaption>F2-01과 F2-02 사이 직선거리 <b>12.4 m</b><br>출발점 복귀를 포함한 이동 거리 <b>34.7 m</b></figcaption></figure></div><div class="table-wrap"><table class="study-table"><caption class="sr-only">모의 순찰 소화기별 압력, 내용연한, 처리</caption><thead><tr><th scope="col">지도에 등록한 기기</th><th scope="col">압력계</th><th scope="col">내용연한</th><th scope="col">처리</th></tr></thead><tbody><tr><th scope="row">1층 1번 · F1-01</th><td>같은 자리에서 찍은 두 장 모두 범위 밖</td><td>미판독</td><td>이상 알림</td></tr><tr><th scope="row">1층 2번 · F1-02</th><td>범위 안</td><td>미판독</td><td>라벨 재점검</td></tr><tr><th scope="row">2층 1번 · F2-01</th><td>범위 안</td><td>미판독</td><td>라벨 재점검</td></tr><tr><th scope="row">2층 2번 · F2-02</th><td>두 위치에서 10장 촬영 후 보류</td><td>미판독</td><td>계기·라벨 재점검</td></tr></tbody></table></div><div class="source-links"><a href="inspection/study/patrol.json">층별 실행 기록 JSON ↗</a></div></section>
+<div class="floor-grid"><figure class="floor"><h3>1층 복도</h3><img class="" loading="lazy" src="inspection/study/floor-1.jpg" alt="1층의 출발점, 두 소화기 위치와 MuJoCo 주행 경로"><figcaption>F1-01과 F1-02 사이 직선거리 <b>10.4 m</b><br>출발점 복귀를 포함한 이동 거리 <b>28.3 m</b></figcaption></figure><figure class="floor"><h3>2층 복도</h3><img class="" loading="lazy" src="inspection/study/floor-2.jpg" alt="2층의 출발점, 두 소화기 위치와 MuJoCo 주행 경로"><figcaption>F2-01과 F2-02 사이 직선거리 <b>12.4 m</b><br>출발점 복귀를 포함한 이동 거리 <b>34.7 m</b></figcaption></figure></div><div class="table-wrap"><table class="study-table"><caption class="sr-only">모의 순찰 소화기별 압력, 내용연한, 처리</caption><thead><tr><th scope="col">지도에 등록한 기기</th><th scope="col">압력계</th><th scope="col">내용연한</th><th scope="col">처리</th></tr></thead><tbody><tr><th scope="row">1층 1번 · F1-01</th><td>같은 자리에서 찍은 두 장 모두 범위 밖</td><td>미판독</td><td>이상 알림</td></tr><tr><th scope="row">1층 2번 · F1-02</th><td>범위 안</td><td>미판독</td><td>라벨 재점검</td></tr><tr><th scope="row">2층 1번 · F2-01</th><td>범위 안</td><td>미판독</td><td>라벨 재점검</td></tr><tr><th scope="row">2층 2번 · F2-02</th><td>두 위치에서 10장 촬영 후 보류</td><td>미판독</td><td>계기·라벨 재점검</td></tr></tbody></table></div><div class="source-links"><a href="inspection/study/patrol.json">층별 요약 JSON ↗</a><a href="inspection/study/floor-1-mission.json">1층 기록</a><a href="inspection/study/floor-2-mission.json">2층 기록</a><a href="inspection/study/mujoco-records.zip">MuJoCo 실행 기록 ZIP</a></div></section>
 
-<section class="band study-band" id="method"><p class="kicker">Framework</p><h2>점검 구조</h2>
-<figure class="framework-figure"><a href="inspection/study/framework.jpg" aria-label="점검 구조도 확대"><img loading="lazy" src="inspection/study/framework.jpg" width="1792" height="654" alt="지도 위치를 확인한 로봇이 압력계와 내용연한을 각각 판독하고, 근거가 부족하면 재촬영한 뒤 기기별 결과를 기록하는 흐름"></a><figcaption>발표 8장 · 왼쪽에서 오른쪽으로 한 기기의 점검 절차를 따라갑니다. 아래 화살표는 근거가 부족할 때 다시 촬영하는 경로입니다. <a href="inspection/study/framework.jpg">구조도 확대 ↗</a></figcaption></figure>
+<section class="band study-band" id="method"><p class="kicker">Framework</p><h2>전체 프레임워크</h2>
+<figure class="framework-figure"><a href="inspection/study/framework.png" aria-label="점검 구조도 확대"><img loading="lazy" src="inspection/study/framework.png" width="2340" height="1760" alt="지도 위치를 확인한 로봇이 압력계와 내용연한을 각각 판독하고, 근거가 부족하면 재촬영한 뒤 기기별 결과를 기록하는 흐름"></a><figcaption>기기 식별 후 압력과 내용연한을 따로 판독합니다. 갈색 화살표는 확인이 필요한 항목의 재촬영 경로입니다. <a href="inspection/study/framework.png">구조도 확대 ↗</a></figcaption></figure>
 <ol class="flow"><li><b>기기 위치 대조</b><p>전방 카메라가 찾은 소화기 방향을 벽면에 투영합니다. 반경 40 cm 안에 등록 기기가 한 대이고 방문 목표와 번호가 일치하면 사진을 연결합니다.</p></li>
-<li><b>압력과 기한 판독</b><p>계기의 바늘을 녹색 띠와 비교합니다. 라벨에서는 글자 인식(OCR)으로 ‘내용연한’을 찾아 그 옆의 연·월을 읽습니다.</p></li>
-<li><b>추가 촬영</b><p>반사나 가림이 있으면 제자리에서 새 사진을 찍습니다. 그래도 바늘이나 날짜를 읽기 어려우면 촬영 위치를 바꿉니다.</p></li>
+<li><b>압력과 기한 판독</b><p>YOLO로 계기판을 찾습니다. SmolVLM의 SigLIP 특징에서 합성곱 모델이 바늘과 녹색 띠의 네 점을 찾고, 한국어 PP-OCRv5가 라벨의 표제와 연월을 읽습니다.</p></li>
+<li><b>추가 촬영</b><p>범위 안과 밖 모두 판독이 끝나면 그 항목의 촬영을 멈춥니다. 확인된 결과를 보존하고 가림이나 반사가 남은 항목만 시점을 바꿔 다시 봅니다.</p></li>
 <li><b>기기별 기록</b><p>압력 범위 밖이나 기한 경과는 담당자에게 알립니다. 근거가 부족하거나 판독이 엇갈리면 재점검으로 남기고, 두 항목이 양호하면 이력에 저장합니다.</p></li></ol>
-<div class="reader-pair"><article><img class="" loading="lazy" src="inspection/study/pressure.jpg" alt="모의 1층 1번 소화기의 바늘과 녹색 띠 양 끝을 표시한 압력계"><div><h3>압력계의 네 점</h3><p>1층 1번의 확대 사진입니다. 노란 선은 바늘의 중심과 끝을 잇고, 청록색 두 점은 녹색 띠의 양 끝을 표시합니다.</p></div></article><article><img class="" loading="lazy" src="inspection/study/expiry.jpg" alt="학교 소화기 004902의 라벨에서 읽은 내용연한 2031년 12월"><div><h3>내용연한 라벨</h3><p>학교 소화기 004902에서 ‘2031년 12월’을 읽은 화면입니다. 제조연월은 별도 항목으로 구분합니다.</p></div></article></div>
-<details class="evidence"><summary>압력계 판독기 학습 자료</summary><p>계기 위치를 표시한 실사진 29장으로 검출기를 95회 반복 학습했습니다. 네 점을 표시한 실사진 45장과 변형·합성을 통해 얻은 학습 특징 2,280개로 네 점의 위치를 추정합니다.</p><div class="training"><figure><img class="" loading="lazy" src="inspection/study/original.jpg" alt="사람이 네 점을 표시한 원본"><figcaption>사람이 네 점을 표시한 원본</figcaption></figure><figure><img class="" loading="lazy" src="inspection/study/augmented.jpg" alt="같은 사진의 회전·색 변형"><figcaption>같은 사진의 회전·색 변형</figcaption></figure><figure><img class="" loading="lazy" src="inspection/study/synthetic.jpg" alt="바늘 각도를 지정한 합성 사진"><figcaption>바늘 각도를 지정한 합성 사진</figcaption></figure></div></details></section><section class="band study-band" id="results"><p class="kicker">Evaluation</p><h2>판독 성능</h2>
-<div class="study-measure"><div><h3>촬영 방식 비교</h3><p>배치 3종, 소화기 2대, 가시 조건 3종을 조합한 18조건에 네 방식을 적용했습니다. 시간은 조건당 평균 모의 주행 시간과 컴퓨터 판독 시간의 합입니다.</p></div><div class="table-wrap"><table class="study-table"><caption class="sr-only">모의 촬영 방식 4종 비교</caption><thead><tr><th scope="col">촬영 방식</th><th scope="col">압력 정답</th><th scope="col">두 번째 위치 방문</th><th scope="col">평균 시간</th></tr></thead><tbody><tr><th scope="row">한 장 촬영</th><td>1/18</td><td>0회</td><td>49초</td></tr><tr><th scope="row">제자리 연속 촬영</th><td>4/18</td><td>0회</td><td>140초</td></tr><tr><th scope="row">매번 이동</th><td>9/18</td><td>18회</td><td>455초</td></tr><tr><th scope="row">필요할 때 이동</th><td>9/18</td><td>14회</td><td>366초</td></tr></tbody></table></div></div><p class="takeaway"><strong>조건당 89초 단축.</strong> 첫 위치에서 필요할 때만 이동하자 정답 수를 유지하면서 두 번째 위치 방문이 4회 줄었습니다. 새 배치 3곳의 추가 6조건에서는 한 장 촬영과 두 이동 방식이 각각 1건만 맞혔고, 이상 조건 3건은 모두 보류했습니다.</p>
-<div class="study-measure"><div><h3>시설 소화기 평가</h3><p>같은 사진 한 장씩을 각 모델에 주고 기준 압력을 맞힌 기기 수를 셌습니다. 보류는 정답 수에서 제외했습니다. ‘첫 평가’는 모델 개발을 마친 뒤 처음 본 시설 기기입니다.</p></div><div class="table-wrap"><table class="study-table"><caption class="sr-only">시설 사진 압력 판독의 정답 기기 수</caption><thead><tr><th scope="col">판독 모델</th><th scope="col">기존 12대</th><th scope="col">개발용 3대</th><th scope="col">첫 평가 2대</th></tr></thead><tbody><tr><th scope="row">Qwen2-VL 2B</th><td>7/12</td><td>2/3</td><td>1/2</td></tr><tr><th scope="row">Qwen3-VL 4B · 4비트</th><td>4/12</td><td>1/3</td><td>1/2</td></tr><tr><th scope="row">Open Gauge Reader¹</th><td>4/12</td><td>0/3</td><td>0/2</td></tr><tr><th scope="row">네 점만 사용</th><td>9/12</td><td>2/3</td><td>2/2</td></tr><tr><th scope="row">직전 v9</th><td>10/12</td><td>2/3</td><td>2/2</td></tr><tr><th scope="row">개선 v9</th><td>11/12</td><td>3/3</td><td>2/2</td></tr></tbody></table></div></div><p class="fine">¹ 공개 모델의 바늘 예측에 녹색 범위 판독을 추가했습니다. 전체 평가에서 실제로 범위 밖이었던 11대를 개선 모델이 정상으로 읽은 사례는 0건이었습니다.</p><div class="source-links"><a href="inspection/study/strategies.json">촬영 방식별 집계 JSON ↗</a><a href="inspection/study/presentation.pdf#page=23">시설 평가표 · 발표 23장 ↗</a></div></section>  <section id="replay" class="band study-band" aria-label="시뮬레이션 점검 기록">
+<div class="reader-pair"><article><img class="" loading="lazy" src="inspection/study/pressure.jpg" alt="MuJoCo 1층 1번 소화기의 바늘과 녹색 띠 양 끝을 표시한 압력계"><div><h3>압력계의 네 점</h3><p>1층 1번의 확대 사진입니다. 노란 선은 바늘의 중심과 끝을 잇고, 청록색 두 점은 녹색 띠의 양 끝을 표시합니다.</p></div></article><article><img class="" loading="lazy" src="inspection/study/expiry.jpg" alt="학교 소화기 004902의 라벨에서 읽은 내용연한 2031년 12월"><div><h3>내용연한 라벨</h3><p>학교 소화기 004902에서 ‘2031년 12월’을 읽은 화면입니다. 제조연월은 별도 항목으로 구분합니다.</p></div></article></div>
+<details class="evidence"><summary>YOLO와 네 기준점 예측기 학습</summary><p>계기 위치를 표시한 실사진 29장으로 검출기를 95회 반복 학습했습니다. 네 점을 표시한 실사진 45장과 변형·합성을 통해 얻은 학습 특징 2,280세트를 사용했습니다.</p><p>512 × 512 계기 영상에서 SmolVLM-256M의 SigLIP 시각 인코더를 고정해 32 × 32 격자별 특징을 추출했습니다. 합성곱 세 층에서 채널 수를 768 → 128 → 96 → 4로 줄여 바늘 중심과 끝, 녹색 띠의 양 끝을 각각 예측했습니다. 원본에서 바늘의 선과 띠의 색이 뒷받침되지 않으면 판정을 보류합니다.</p><div class="training"><figure><img class="" loading="lazy" src="inspection/study/original.jpg" alt="사람이 네 점을 표시한 원본"><figcaption>사람이 네 점을 표시한 원본</figcaption></figure><figure><img class="" loading="lazy" src="inspection/study/augmented.jpg" alt="같은 사진의 회전·색 변형"><figcaption>같은 사진의 회전·색 변형</figcaption></figure><figure><img class="" loading="lazy" src="inspection/study/synthetic.jpg" alt="바늘 각도를 지정한 합성 사진"><figcaption>바늘 각도를 지정한 합성 사진</figcaption></figure></div></details></section><section class="band study-band" id="results"><p class="kicker">Evaluation</p><h2>판독 성능</h2>
+<div class="study-measure"><div><h3>촬영 방식 비교</h3><p>배치 3종, 소화기 2대, 가시 조건 3종을 조합한 18조건에 네 방식을 적용했습니다. 시간은 조건당 평균 MuJoCo 주행 시간과 컴퓨터 판독 시간의 합입니다.</p></div><div class="table-wrap"><table class="study-table"><caption class="sr-only">MuJoCo 촬영 방식 4종 비교</caption><thead><tr><th scope="col">촬영 방식</th><th scope="col">압력 정답</th><th scope="col">두 번째 위치 방문</th><th scope="col">평균 시간</th></tr></thead><tbody><tr><th scope="row">한 장 촬영</th><td>1/18</td><td>0회</td><td>49초</td></tr><tr><th scope="row">제자리 연속 촬영</th><td>4/18</td><td>0회</td><td>140초</td></tr><tr><th scope="row">매번 이동</th><td>9/18</td><td>18회</td><td>455초</td></tr><tr><th scope="row">필요할 때 이동</th><td>9/18</td><td>14회</td><td>366초</td></tr></tbody></table></div></div><p class="takeaway"><strong>같은 9건을 맞히고 두 번째 위치 방문은 18회에서 14회로 줄였습니다.</strong> 두 위치를 항상 방문할 때보다 조건당 평균 89초가 줄었습니다. 이 시간에는 컴퓨터 판독 시간이 포함됩니다. 새 배치 3곳의 추가 6조건에서는 한 장 촬영과 두 이동 방식이 각각 1건만 맞혔고, 이상 조건 3건은 모두 보류했습니다.</p>
+<details class="evidence"><summary>재촬영으로 추가 판독한 5건</summary><p>제자리에서 판독을 보류한 14건 중 5건을 다른 위치에서 추가로 읽었습니다. 전체를 가린 6건은 계속 보류했습니다.</p>
+<div class="table-wrap"><table class="study-table"><thead><tr><th>가시 조건</th><th>제자리 연속 촬영</th><th>보류 시 이동</th><th>추가 정답</th></tr></thead><tbody>
+<tr><th>가림 없음</th><td>4/6</td><td>5/6</td><td>1건</td></tr><tr><th>부분 가림</th><td>0/6</td><td>4/6</td><td>4건</td></tr><tr><th>전체 가림</th><td>0/6</td><td>0/6</td><td>0건</td></tr></tbody></table></div>
+<p>두 번째 위치에서는 시점과 사진 수가 함께 달라집니다. 새 배치 시험은 위치당 한 장을 사용해 앞선 18개 조건과 따로 집계했습니다.</p>
+<div class="source-links"><a href="inspection/study/trials.csv">18개 조건별 기록 CSV</a><a href="inspection/study/additional-trials.csv">새 배치 6개 조건 CSV</a></div></details>
+<div class="study-measure"><div><h3>시설 소화기 평가</h3><p>같은 사진 한 장씩을 각 모델에 주고 기준 압력을 맞힌 기기 수를 셌습니다. 보류는 정답 수에서 제외했습니다. ‘첫 평가’는 모델 개발을 마친 뒤 처음 본 시설 기기입니다.</p></div><div class="table-wrap"><table class="study-table"><caption class="sr-only">시설 사진 압력 판독의 정답 기기 수</caption><thead><tr><th scope="col">판독 모델</th><th scope="col">기존 12대</th><th scope="col">개발용 3대</th><th scope="col">첫 평가 2대</th></tr></thead><tbody><tr><th scope="row">Qwen2-VL 2B</th><td>7/12</td><td>2/3</td><td>1/2</td></tr><tr><th scope="row">Qwen3-VL 4B · 4비트</th><td>4/12</td><td>1/3</td><td>1/2</td></tr><tr><th scope="row">Open Gauge Reader¹</th><td>4/12</td><td>0/3</td><td>0/2</td></tr><tr><th scope="row">네 점만 사용</th><td>9/12</td><td>2/3</td><td>2/2</td></tr><tr><th scope="row">직전 v9</th><td>10/12</td><td>2/3</td><td>2/2</td></tr><tr><th scope="row">개선 v9</th><td>11/12</td><td>3/3</td><td>2/2</td></tr></tbody></table></div></div><p class="fine">¹ 공개 모델의 바늘 예측에 녹색 범위 판독을 추가했습니다. 전체 평가에서 실제로 범위 밖이었던 11대를 개선 모델이 정상으로 읽은 사례는 0건이었습니다.</p><div class="source-links"><a href="inspection/study/strategies.json">촬영 방식별 집계 JSON ↗</a><a href="inspection/study/facility-results.json">기기별 판독 결과 JSON ↗</a></div></section>  <section id="replay" class="band study-band" aria-label="시뮬레이션 점검 기록">
     <p class="kicker">Habitat-Sim</p><h2>근거리 점검 실험</h2><p class="section-desc">계기가 보일 때 성 내부와 아파트에서 각각 30건 모두 맞혔습니다. 계기를 가린 12건은 모두 보류했고, 소화기를 치운 12회에는 기기가 있다고 보고한 사례가 없었습니다. 공간과 가림 조건을 바꾸면 영상과 이동 경로가 함께 바뀝니다.</p><div class="showbar">
       <h3>카메라와 이동 경로</h3>
       <div class="scene-options">
@@ -110,9 +115,9 @@
         <button type="button" data-shot="2" aria-pressed="true">시점 B<small>11.90 s</small></button>
       </div>
       <figcaption id="seq-caption" aria-live="polite">두 시점 모두 표시 범위 밖 · 담당자 점검 요청 대상</figcaption>
-    </figure><figure class="standalone-media"><video controls playsinline preload="none" src="inspection/study/facility.mp4" poster="inspection/study/facility-poster.jpg" aria-label="선실·정비대 소화기의 판독 영상"></video><figcaption>발표 18장 · 선실은 범위 밖, 정비대는 범위 안으로 판독했습니다.</figcaption></figure></div><div class="source-links"><a href="https://www.youtube.com/watch?v=n0EzvXaTZzE">시설 촬영 원본 ↗</a><a href="inspection/video-readings.json">시점별 판독 기록 ↗</a></div></section><section class="band study-band" id="school">
+    </figure><figure class="standalone-media"><video controls playsinline preload="none" src="inspection/study/facility.mp4" poster="inspection/study/facility-poster.jpg" aria-label="선실·정비대 소화기의 판독 영상"></video><figcaption>선실은 범위 밖, 정비대는 범위 안으로 판독했습니다.</figcaption></figure></div><div class="source-links"><a href="https://www.youtube.com/watch?v=n0EzvXaTZzE">시설 촬영 원본 ↗</a><a href="inspection/video-readings.json">시점별 판독 기록 ↗</a></div></section><section class="band study-band" id="school">
   <p class="kicker">School field photos</p><h2>학교 소화기 두 대</h2>
-  <p class="section-desc">학교 소화기 두 대를 휴대전화로 네 번씩 촬영했습니다. 각 기기에서 모델이 바늘 끝을 처음 읽기까지의 사진을 촬영 순서대로 골랐습니다.</p>
+  <p class="section-desc">관리번호 표찰이 없어 라벨의 제조번호로 두 대를 구분했습니다. 기기별 원본 네 장에 촬영 종료 규칙을 적용해 처음 판독에 성공한 시점까지만 표시했습니다.</p>
   <div class="reading-examples">
     <article class="reading-example">
       <header><p class="serial-label">제조번호 004152</p><h3>첫 촬영에서 판독</h3><p>첫 사진에서 바늘 끝이 녹색 띠 안에 보였습니다.</p></header>
@@ -129,11 +134,11 @@
       </div>
     </article>
   </div>
-  <p class="fine">004152는 이후 촬영에서 범위 밖 판독도 나와 현장 재확인 대상으로 남겼습니다.</p>
-  <details class="evidence school-log"><summary>두 기기의 전체 촬영 기록 · 8장</summary>
+
+  <details class="evidence school-log"><summary>별도 비교용 원본 8장 전체 판독</summary><p class="fine">종료 규칙과 별개로 촬영 각도에 따른 차이를 비교한 기록입니다. 004152는 첫 장 이후의 사진에서 범위 밖 결과도 나와 현장 대조가 필요합니다.</p>
 <article class="school-row"><div><h3><small>제조번호</small>004902</h3><p>세 번째 촬영에서만 바늘을 읽었습니다.</p></div><div class="shots"><figure><span>첫 촬영</span><a href="inspection/study/004902-1.jpg"><img class="" loading="lazy" src="inspection/study/004902-1.jpg" alt="004902 첫 촬영 압력계 확대"></a><figcaption class="state state-0">보류</figcaption></figure><figure><span>두 번째 촬영</span><a href="inspection/study/004902-2.jpg"><img class="" loading="lazy" src="inspection/study/004902-2.jpg" alt="004902 두 번째 촬영 압력계 확대"></a><figcaption class="state state-0">보류</figcaption></figure><figure><span>세 번째 촬영</span><a href="inspection/study/004902-3.jpg"><img class="" loading="lazy" src="inspection/study/004902-3.jpg" alt="004902 세 번째 촬영 압력계 확대"></a><figcaption class="state state-1">범위 안</figcaption></figure><figure><span>네 번째 촬영</span><a href="inspection/study/004902-4.jpg"><img class="" loading="lazy" src="inspection/study/004902-4.jpg" alt="004902 네 번째 촬영 압력계 확대"></a><figcaption class="state state-0">보류</figcaption></figure></div></article><article class="school-row"><div><h3><small>제조번호</small>004152</h3><p>촬영 각도에 따라 판독이 엇갈려 현장 재확인이 필요합니다.</p></div><div class="shots"><figure><span>첫 촬영</span><a href="inspection/study/004152-1.jpg"><img class="" loading="lazy" src="inspection/study/004152-1.jpg" alt="004152 첫 촬영 압력계 확대"></a><figcaption class="state state-1">범위 안</figcaption></figure><figure><span>두 번째 촬영</span><a href="inspection/study/004152-2.jpg"><img class="" loading="lazy" src="inspection/study/004152-2.jpg" alt="004152 두 번째 촬영 압력계 확대"></a><figcaption class="state state-2">범위 밖</figcaption></figure><figure><span>세 번째 촬영</span><a href="inspection/study/004152-3.jpg"><img class="" loading="lazy" src="inspection/study/004152-3.jpg" alt="004152 세 번째 촬영 압력계 확대"></a><figcaption class="state state-1">범위 안</figcaption></figure><figure><span>네 번째 촬영</span><a href="inspection/study/004152-4.jpg"><img class="" loading="lazy" src="inspection/study/004152-4.jpg" alt="004152 네 번째 촬영 압력계 확대"></a><figcaption class="state state-0">보류</figcaption></figure></div></article>
   </details>
-  <p class="takeaway"><strong>내용연한 2031년 12월.</strong> 라벨은 여덟 장 중 일곱 장에서 같은 날짜로 읽혔습니다. 두 기기의 실제 압력은 현장에서 대조할 예정입니다.</p>
+  <p class="takeaway"><strong>내용연한 2031년 12월.</strong> 004152는 4장 중 3장, 004902는 4장 모두에서 같은 날짜를 읽었습니다. 사진에 표시된 압력 범위와 라벨을 평가했으며, 실제 용기 압력은 별도 확인이 필요합니다.</p>
   <div class="source-links"><a href="#go2">같은 기기의 거리별 촬영 예시 ↓</a></div>
 </section>  <section class="band study-band" id="own-data"><p class="kicker">Try your own data</p><h2>내 사진 압력 점검</h2>
     <p class="section-desc">이 체험은 압력계 판독용입니다. 같은 기기의 두 사진을 차례로 넣거나 정비대 예시를 선택하면, 바늘과 녹색 띠를 어디서 읽었는지 직접 확인할 수 있습니다.</p>
@@ -161,13 +166,14 @@
       <div id="photo-status" role="status" aria-live="polite"></div>
     </div>
     <p class="photo-foot">사진은 이 브라우저에서 처리합니다. 첫 실행 시 모델을 내려받습니다. 직접 찍을 때는 같은 기기의 제조번호나 관리 표찰을 확인하고 위치를 옮겨 주세요. 새 기기는 ‘새 점검 시작’으로 엽니다.</p>
-    <details class="evidence"><summary>웹 체험 시연 영상 · 발표 28장</summary><video class="demo-film" controls playsinline preload="none" poster="inspection/study/browser-poster.jpg" src="inspection/study/browser.mp4" aria-label="정비대 소화기 사진 두 장으로 압력을 확인하는 브라우저 시연"></video></details>
+    <details class="evidence"><summary>웹 체험 시연 영상</summary><video class="demo-film" controls playsinline preload="none" poster="inspection/study/browser-poster.jpg" src="inspection/study/browser.mp4" aria-label="정비대 소화기 사진 두 장으로 압력을 확인하는 브라우저 시연"></video></details>
     <noscript>사진 판독을 실행하려면 JavaScript를 켜 주세요.</noscript>
     <div class="source-links"><a href="https://github.com/Dabin0312/InFrame/releases/tag/inspection-v9">전체 v9 판독기와 실행 자료 ↗</a><a href="#replay">근거리 실험 경로 ↑</a></div>
   </section>
 <section class="band study-band" id="go2">
-  <p class="kicker">Go2 EDU · 실험 예정</p><h2>학교 실주행 계획</h2>
-  <p class="section-desc">로봇이 두 보관함을 방문해 압력계 바늘과 내용연한을 읽을 수 있는 거리, 재촬영 횟수, 기기별 점검 시간을 기록할 예정입니다.</p>
+  <p class="kicker">Unitree Go2 EDU</p><h2>Go2 실기기 배포</h2>
+  <p class="section-desc">학교 실내의 소화기 두 대를 순서대로 방문하는 경로를 Go2에 배포했습니다. Unitree SDK2로 받은 영상과 센서 정보를 제어 컴퓨터에서 처리하고, 마지막 기기의 점검 기록을 저장한 위치에서 정지하도록 구성했습니다.</p>
+<div class="source-links"><a href="https://github.com/Dabin0312/InFrame/releases/tag/go2-fieldkit-v1">현장키트와 실행 환경 ↗</a><a href="https://github.com/Dabin0312/InFrame/tree/main/inspection/go2">기기 등록·순찰 코드 ↗</a><a href="https://github.com/Dabin0312/InFrame/tree/main/inspection/study">실험별 검증 기록 ↗</a></div>
   <div class="quality-head"><h3>거리별 촬영 예시</h3><div class="segmented" aria-label="화질을 비교할 기기" role="group"><button type="button" data-serial="004902" aria-pressed="true">004902</button><button type="button" data-serial="004152" aria-pressed="false">004152</button></div></div>
   <p class="fine" id="quality-caption" aria-live="polite">제조번호 004902 · 위는 압력계, 아래는 내용연한 라벨입니다.</p>
   <div class="quality-grid">
@@ -175,7 +181,7 @@
       <h4>원본</h4>
       <img loading="lazy" data-kind="phone-dial" src="inspection/study/004902-phone-dial.jpg" alt="004902 원본 압력계">
       <img loading="lazy" data-kind="phone-date" src="inspection/study/004902-phone-date.jpg" alt="004902 원본 내용연한 라벨">
-      <figcaption>세 번째 촬영 사진</figcaption>
+      <figcaption>004902 · 압력계와 라벨</figcaption>
     </figure>
     <figure>
       <h4>0.5 m 예시</h4>
@@ -190,7 +196,7 @@
       <figcaption>두 배 거리에서 본 같은 부분</figcaption>
     </figure>
   </div>
-  <p class="fine">1 m에서는 계기와 글자의 가로·세로 픽셀 수를 0.5 m의 절반으로 줄인 뒤, 같은 크기로 확대해 비교했습니다. 실제 Go2 카메라의 화질은 현장 주행에서 확인합니다.</p>
+  <p class="fine">1 m에서는 계기와 글자의 가로·세로 픽셀 수를 0.5 m의 절반으로 줄인 뒤, 같은 크기로 확대해 비교했습니다. 거리별 예시는 원본의 해상도를 조정한 비교용 이미지입니다. 위 학교 사진의 촬영 횟수는 저장된 사진에 종료 규칙을 적용한 결과입니다.</p>
 </section>
 </main>
 <footer><strong>InFrame · 이전 탐색 실험</strong><div class="source-links"><a href="objectnav.html">ObjectNav</a><a href="h4-project.html#method">SLAM · H4</a><a href="demo/">영상 의미 지도</a><a href="go2-edu.html">Go2 모의 연결</a><a href="https://github.com/Dabin0312/InFrame">GitHub ↗</a></div></footer>

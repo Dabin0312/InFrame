@@ -1,11 +1,10 @@
-# 발표 영상
+# 프로젝트 시연 영상
 
-| 발표 위치 | 재생 파일 | 장면 |
+| 실험 | 영상 | 관찰 항목 |
 |---|---|---|
-| 18장 | [시설 촬영](study/facility.mp4) | 사람이 촬영한 선실과 정비대의 바늘을 비교 |
-| 26장 | [두 층 모의 순찰](study/patrol.mp4) | 1층 순찰 시작, 00:11 압력 범위 밖, 00:30 2층 시작, 00:42 가려진 계기 재촬영 |
-| 28장 | [웹 사진 체험](study/browser.mp4) | 정비대 소화기의 두 사진을 차례로 입력하고 판독 근거 확인 |
+| MuJoCo 층별 순찰 | [57초 영상](study/patrol.mp4) | 00:11 압력 범위 이탈 · 00:30 2층 순찰 · 00:42 계기 가림과 재촬영 |
+| 시설 촬영 | [선실과 정비대](study/facility.mp4) | 사람이 촬영한 영상에서 바늘 방향과 녹색 띠 비교 |
+| 사진 체험 | [브라우저 판독](study/browser.mp4) | 같은 기기의 서로 다른 시점 비교 |
+| Habitat-Sim | [성 내부와 아파트](https://dabin0312.github.io/InFrame/#replay) | 설치 상태와 가림 조건별 영상·경로 선택 |
 
-26장의 57초는 MuJoCo에서 독립적으로 실행한 두 층 순찰을 편집한 길이입니다. 29장의 학교 Go2 주행은 촬영 예정입니다. 30장의 거리 비교는 휴대전화 사진을 바탕으로 계산한 예상 화질입니다.
-
-[발표자료 PDF](study/presentation.pdf) · [재생 시각별 장면 선택](https://dabin0312.github.io/InFrame/#patrol) · [웹 체험](https://dabin0312.github.io/InFrame/#own-data)
+[순찰 기록](study/patrol.json) · [Go2 현장키트](go2/) · [웹 체험](https://dabin0312.github.io/InFrame/#own-data)

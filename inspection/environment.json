@@ -1,0 +1,13 @@
+{
+  "torch": "2.2.1+cu118",
+  "transformers": "4.46.3",
+  "cuda": "11.8",
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "pillow": "9.5.0",
+  "python": "3.8.20 | packaged by conda-forge | (default, Sep 30 2024, 17:52:49) \n[GCC 13.3.0]",
+  "model_sha256": {
+    "model-00001-of-00002.safetensors": "994ac2b03f97de8bc647d0fe5eba2e4b632b3e28dc03574c29bdfc36cf47e1b9",
+    "model-00002-of-00002.safetensors": "92540d8353c8d226a589a3b179bdb33851c970ee2cc2ac7ba035f79425e7b833"
+  },
+  "pinned_revision": "1860c46f12b7449d0f5b426a7474ab715342bc65"
+}

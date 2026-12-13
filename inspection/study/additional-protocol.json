@@ -1,0 +1,13 @@
+{
+ "modality":"MuJoCo floor layouts; physics and rendered RGB; previously used dial textures; no new physical devices",
+ "layouts":[
+ {"floor":1,"end":6.65,"bays":[[-2.85,"workshop"],[2.63,"cabin"]],"doors":[-5.8,-1.2,1.2,4.7],"starts":[[-4.61,1.05],[0.35,1.24]],"screen":[false,false]},
+ {"floor":2,"end":7.32,"bays":[[-3.27,"cabin"],[3.52,"workshop"]],"doors":[-5.8,-1.4,1.3,5.3],"starts":[[-5.13,1.35],[5.38,-1.31]],"screen":[true,true]},
+ {"floor":3,"end":6.94,"bays":[[-2.64,"workshop"],[2.94,"covered"]],"doors":[-5.6,-1.27,1.36,5.0],"starts":[[-4.54,1.16],[4.72,-1.19]],"screen":[true,false]}],
+ "reference":{"1-1":"inside","1-2":"outside","2-1":"outside","2-2":"inside","3-1":"inside","3-2":"outside"},
+ "methods":["single","fixed","conditional"],"limit_seconds":120,"limit_m":8,
+ "scope":"pressure indication only; one registered device per matched start. Run shared deterministic route and replay identical acquired causal prefixes. One frame per stopped position. No human crops. fixed requires two acquired images and abstains on conflict; conditional only requests lateral view on first abstention. Outside requires actual alert record, inside normal record. Unreached, unresolved, timeout or missing record fails. Budget includes locomotion simulation time and measured runtime of site matching and pressure inference (including preprocessing); model startup, offline rendering, transport and evidence export excluded and not a measured robot wall time.",
+ "primary":"correct final processing / all prespecified installations including occluded, missing approach and timeout. Paired exact McNemar and paired difference interval reported at convenience-layout level; no extrapolation to facilities.",
+ "angles":"same near front and lateral observation sequence shared by all methods, with matched visible location triangulated against registered wall; geometric matches require single registered device within 0.40 m",
+ "sha_reader":"e5e065e9e0abec380004a4ccba08979c1d22f03ff4c9ccf5403ea18e724da955"
+}

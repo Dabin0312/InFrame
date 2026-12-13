@@ -1,0 +1,12 @@
+{"event": "patrol_start", "wall_s": 0.742, "clock_s": 0.7, "registry": ["F1-01", "F1-02"], "startup_s": 0.742}
+{"event": "visit_start", "wall_s": 0.742, "clock_s": 0.7, "asset": "F1-01", "registered_xy": [3.1, -5.4], "location": "1층 복도 1번"}
+{"event": "asset_check", "wall_s": 5.536, "clock_s": 19.8, "asset": "F1-01", "detections": 1, "matched": 1}
+{"event": "body_detected", "wall_s": 5.537, "clock_s": 19.8, "asset": "F1-01", "detector": "grounding_dino", "box": [336.7430419921875, 506.5872497558594, 764.0904541015625, 1076.214599609375, 0.9610758423805237], "estimate": [3.1, -5.335351616580734]}
+{"event": "capture", "wall_s": 5.789, "clock_s": 27.5, "asset": "F1-01", "xy": [2.06, -5.335351616580734]}
+{"event": "inbox_updated", "wall_s": 65.972, "clock_s": 27.75, "asset": "F1-01", "registered_xy": [3.1, -5.4], "estimated_xy": [3.1, -5.335351616580734], "state": "outside", "reason": "station_agreement", "expiry_state": "unreadable", "queue": "outside", "alert": true, "body_checks": 1, "stations": 1, "poses": [[2.06, -5.335351616580734]], "frames": 2, "decision_s": 65.229, "visit_clock_s": 27.05}
+{"event": "visit_start", "wall_s": 65.972, "clock_s": 27.75, "asset": "F1-02", "registered_xy": [3.1, 5.0], "location": "1층 복도 2번"}
+{"event": "asset_check", "wall_s": 71.237, "clock_s": 103.85, "asset": "F1-02", "detections": 1, "matched": 1}
+{"event": "body_detected", "wall_s": 71.237, "clock_s": 103.85, "asset": "F1-02", "detector": "grounding_dino", "box": [188.1608428955078, 397.9990539550781, 696.5313720703125, 1076.358642578125, 0.9468311667442322], "estimate": [3.1, 5.072716706764144]}
+{"event": "capture", "wall_s": 71.517, "clock_s": 112.95, "asset": "F1-02", "xy": [2.06, 5.072716706764144]}
+{"event": "inbox_updated", "wall_s": 83.127, "clock_s": 112.95, "asset": "F1-02", "registered_xy": [3.1, 5.0], "estimated_xy": [3.1, 5.072716706764144], "state": "inside", "reason": "clear_single", "expiry_state": "unreadable", "queue": "review", "alert": false, "body_checks": 1, "stations": 1, "poses": [[2.06, 5.072716706764144]], "frames": 1, "decision_s": 17.154, "visit_clock_s": 85.2}
+{"event": "return_complete", "wall_s": 86.548, "clock_s": 210.05}

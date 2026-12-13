@@ -1,0 +1,261 @@
+{
+  "mode": "registered_periodic_inspection",
+  "completed": true,
+  "elapsed_s": 174.207,
+  "clock_s": 256.15,
+  "max_views": 6,
+  "reader_s": 154.626,
+  "read_frames": 12,
+  "scan_detector_s": 5.323,
+  "scans": 2,
+  "planned_assets": 2,
+  "visits": [
+    {
+      "asset": "F2-01",
+      "registered_xy": [
+        3.1,
+        6.4
+      ],
+      "estimated_xy": [
+        3.1,
+        6.457234691053226
+      ],
+      "state": "inside",
+      "reason": "station_agreement",
+      "expiry_state": "unreadable",
+      "queue": "review",
+      "alert": false,
+      "body_checks": 1,
+      "stations": 1,
+      "poses": [
+        [
+          2.06,
+          6.457234691053226
+        ]
+      ],
+      "frames": 2,
+      "decision_s": 15.595,
+      "visit_clock_s": 31.85
+    },
+    {
+      "asset": "F2-02",
+      "registered_xy": [
+        3.1,
+        -6.0
+      ],
+      "estimated_xy": [
+        3.1,
+        -5.93138545849363
+      ],
+      "state": "review",
+      "reason": "insufficient_evidence",
+      "expiry_state": "unreadable",
+      "queue": "review",
+      "alert": false,
+      "body_checks": 1,
+      "stations": 2,
+      "poses": [
+        [
+          2.06,
+          -5.93138545849363
+        ],
+        [
+          2.23,
+          -5.61138545849363
+        ]
+      ],
+      "frames": 10,
+      "decision_s": 154.317,
+      "visit_clock_s": 112.7
+    }
+  ],
+  "telemetry": {
+    "distance_m": 34.685,
+    "contact_samples": 0
+  },
+  "events": [
+    {
+      "event": "patrol_start",
+      "wall_s": 0.669,
+      "clock_s": 0.7,
+      "registry": [
+        "F2-01",
+        "F2-02"
+      ],
+      "startup_s": 0.669
+    },
+    {
+      "event": "visit_start",
+      "wall_s": 0.669,
+      "clock_s": 0.7,
+      "asset": "F2-01",
+      "registered_xy": [
+        3.1,
+        6.4
+      ],
+      "location": "2층 복도 1번"
+    },
+    {
+      "event": "asset_check",
+      "wall_s": 4.426,
+      "clock_s": 26.0,
+      "asset": "F2-01",
+      "detections": 1,
+      "matched": 1
+    },
+    {
+      "event": "body_detected",
+      "wall_s": 4.427,
+      "clock_s": 26.0,
+      "asset": "F2-01",
+      "detector": "grounding_dino",
+      "box": [
+        204.4657745361328,
+        451.6786193847656,
+        713.787353515625,
+        1076.506103515625,
+        0.9457451105117798
+      ],
+      "estimate": [
+        3.1,
+        6.457234691053226
+      ]
+    },
+    {
+      "event": "capture",
+      "wall_s": 4.64,
+      "clock_s": 32.3,
+      "asset": "F2-01",
+      "xy": [
+        2.06,
+        6.457234691053226
+      ]
+    },
+    {
+      "event": "inbox_updated",
+      "wall_s": 16.264,
+      "clock_s": 32.55,
+      "asset": "F2-01",
+      "registered_xy": [
+        3.1,
+        6.4
+      ],
+      "estimated_xy": [
+        3.1,
+        6.457234691053226
+      ],
+      "state": "inside",
+      "reason": "station_agreement",
+      "expiry_state": "unreadable",
+      "queue": "review",
+      "alert": false,
+      "body_checks": 1,
+      "stations": 1,
+      "poses": [
+        [
+          2.06,
+          6.457234691053226
+        ]
+      ],
+      "frames": 2,
+      "decision_s": 15.595,
+      "visit_clock_s": 31.85
+    },
+    {
+      "event": "visit_start",
+      "wall_s": 16.265,
+      "clock_s": 32.55,
+      "asset": "F2-02",
+      "registered_xy": [
+        3.1,
+        -6.0
+      ],
+      "location": "2층 복도 2번"
+    },
+    {
+      "event": "asset_check",
+      "wall_s": 22.484,
+      "clock_s": 128.25,
+      "asset": "F2-02",
+      "detections": 1,
+      "matched": 1
+    },
+    {
+      "event": "body_detected",
+      "wall_s": 22.484,
+      "clock_s": 128.25,
+      "asset": "F2-02",
+      "detector": "grounding_dino",
+      "box": [
+        1.1357402801513672,
+        369.2032165527344,
+        578.649658203125,
+        1076.7513427734375,
+        0.832411527633667
+      ],
+      "estimate": [
+        3.1,
+        -5.93138545849363
+      ]
+    },
+    {
+      "event": "capture",
+      "wall_s": 22.745,
+      "clock_s": 135.95,
+      "asset": "F2-02",
+      "xy": [
+        2.06,
+        -5.93138545849363
+      ]
+    },
+    {
+      "event": "retake",
+      "wall_s": 111.064,
+      "clock_s": 144.25,
+      "asset": "F2-02",
+      "xy": [
+        2.23,
+        -5.61138545849363
+      ]
+    },
+    {
+      "event": "inbox_updated",
+      "wall_s": 170.582,
+      "clock_s": 145.25,
+      "asset": "F2-02",
+      "registered_xy": [
+        3.1,
+        -6.0
+      ],
+      "estimated_xy": [
+        3.1,
+        -5.93138545849363
+      ],
+      "state": "review",
+      "reason": "insufficient_evidence",
+      "expiry_state": "unreadable",
+      "queue": "review",
+      "alert": false,
+      "body_checks": 1,
+      "stations": 2,
+      "poses": [
+        [
+          2.06,
+          -5.93138545849363
+        ],
+        [
+          2.23,
+          -5.61138545849363
+        ]
+      ],
+      "frames": 10,
+      "decision_s": 154.317,
+      "visit_clock_s": 112.7
+    },
+    {
+      "event": "return_complete",
+      "wall_s": 174.207,
+      "clock_s": 256.15
+    }
+  ]
+}

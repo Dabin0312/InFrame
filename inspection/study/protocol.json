@@ -1,0 +1,15 @@
+{
+  "version": 1, "layouts": {
+    "L1": {"x":0.36,"y":-0.32,"yaw":0.11,"dy":0.16,"dz":-0.025,"wall":1.23},
+    "L2": {"x":0.16,"y":0.57,"yaw":-0.14,"dy":-0.13,"dz":0.04,"wall":-1.37},
+    "L3": {"x":0.48,"y":-0.53,"yaw":0.17,"dy":-0.02,"dz":0.025,"wall":1.42}
+  },
+  "assets":{"cabin":{"id":"C-01","reference":"outside"},"workshop":{"id":"W-01","reference":"inside"}},
+  "visibility":["clear","screen","cover"],
+  "methods":["single","burst","fixed","conditional"],
+  "budget":{"seconds":48,"meters":5,"max_stations":2,"station_frames":5,"interval_seconds":0.25,"vmax":0.25,"wmax":0.60},
+  "first_radius_m":0.72,"second_radius_m":0.55,"second_offset_degrees":32,
+  "screen":{"dx":-0.14,"dy_towards_start":0.033,"dz":-0.055,"half_width":0.033,"half_height":0.115},
+  "rules":{"single":"first close frame, same station_decision","burst":"one close station, up to five frames, early exit on station_decision","fixed":"visit the paired second station even if the first station resolves; either station or cross-view agreement suffices, conflicting evidence -> review","conditional":"same evaluation and same second waypoint as fixed, leave first station only on insufficient evidence; conflicting/ambiguous evidence -> review"},
+  "metrics":"Mean simulated elapsed time (starting stabilization included) and integrated XY base path on all cases. Runtime of inference on the host excluded. Rates by reference; include cover in denominator. Reports represent gauge indication, not measured cylinder pressure."
+}

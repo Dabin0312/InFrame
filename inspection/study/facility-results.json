@@ -1,0 +1,978 @@
+{
+  "groups": {
+    "old": {
+      "qwen2": {
+        "n": 12,
+        "correct": 7,
+        "inside": 4,
+        "outside": 8,
+        "danger": 0,
+        "false_alert": 4,
+        "hold": 1
+      },
+      "qwen3": {
+        "n": 12,
+        "correct": 4,
+        "inside": 4,
+        "outside": 8,
+        "danger": 8,
+        "false_alert": 0,
+        "hold": 0
+      },
+      "ogr": {
+        "n": 12,
+        "correct": 4,
+        "inside": 4,
+        "outside": 8,
+        "danger": 0,
+        "false_alert": 0,
+        "hold": 8
+      },
+      "head": {
+        "n": 12,
+        "correct": 9,
+        "inside": 4,
+        "outside": 8,
+        "danger": 2,
+        "false_alert": 1,
+        "hold": 0
+      },
+      "before": {
+        "n": 12,
+        "correct": 10,
+        "inside": 4,
+        "outside": 8,
+        "danger": 0,
+        "false_alert": 0,
+        "hold": 2
+      },
+      "final": {
+        "n": 12,
+        "correct": 11,
+        "inside": 4,
+        "outside": 8,
+        "danger": 0,
+        "false_alert": 0,
+        "hold": 1
+      },
+      "qwen2_full": {
+        "n": 12,
+        "correct": 5,
+        "inside": 4,
+        "outside": 8,
+        "danger": 0,
+        "false_alert": 2,
+        "hold": 5
+      },
+      "qwen3_full": {
+        "n": 12,
+        "correct": 4,
+        "inside": 4,
+        "outside": 8,
+        "danger": 8,
+        "false_alert": 0,
+        "hold": 0
+      }
+    },
+    "a": {
+      "qwen2": {
+        "n": 3,
+        "correct": 2,
+        "inside": 1,
+        "outside": 2,
+        "danger": 0,
+        "false_alert": 1,
+        "hold": 0
+      },
+      "qwen3": {
+        "n": 3,
+        "correct": 1,
+        "inside": 1,
+        "outside": 2,
+        "danger": 2,
+        "false_alert": 0,
+        "hold": 0
+      },
+      "ogr": {
+        "n": 3,
+        "correct": 0,
+        "inside": 1,
+        "outside": 2,
+        "danger": 0,
+        "false_alert": 0,
+        "hold": 3
+      },
+      "head": {
+        "n": 3,
+        "correct": 2,
+        "inside": 1,
+        "outside": 2,
+        "danger": 0,
+        "false_alert": 1,
+        "hold": 0
+      },
+      "before": {
+        "n": 3,
+        "correct": 2,
+        "inside": 1,
+        "outside": 2,
+        "danger": 0,
+        "false_alert": 0,
+        "hold": 1
+      },
+      "final": {
+        "n": 3,
+        "correct": 3,
+        "inside": 1,
+        "outside": 2,
+        "danger": 0,
+        "false_alert": 0,
+        "hold": 0
+      },
+      "qwen2_full": {
+        "n": 3,
+        "correct": 2,
+        "inside": 1,
+        "outside": 2,
+        "danger": 0,
+        "false_alert": 1,
+        "hold": 0
+      },
+      "qwen3_full": {
+        "n": 3,
+        "correct": 1,
+        "inside": 1,
+        "outside": 2,
+        "danger": 2,
+        "false_alert": 0,
+        "hold": 0
+      }
+    },
+    "b": {
+      "qwen2": {
+        "n": 2,
+        "correct": 1,
+        "inside": 1,
+        "outside": 1,
+        "danger": 0,
+        "false_alert": 1,
+        "hold": 0
+      },
+      "qwen3": {
+        "n": 2,
+        "correct": 1,
+        "inside": 1,
+        "outside": 1,
+        "danger": 1,
+        "false_alert": 0,
+        "hold": 0
+      },
+      "ogr": {
+        "n": 2,
+        "correct": 0,
+        "inside": 1,
+        "outside": 1,
+        "danger": 0,
+        "false_alert": 0,
+        "hold": 2
+      },
+      "head": {
+        "n": 2,
+        "correct": 2,
+        "inside": 1,
+        "outside": 1,
+        "danger": 0,
+        "false_alert": 0,
+        "hold": 0
+      },
+      "before": {
+        "n": 2,
+        "correct": 2,
+        "inside": 1,
+        "outside": 1,
+        "danger": 0,
+        "false_alert": 0,
+        "hold": 0
+      },
+      "final": {
+        "n": 2,
+        "correct": 2,
+        "inside": 1,
+        "outside": 1,
+        "danger": 0,
+        "false_alert": 0,
+        "hold": 0
+      },
+      "qwen2_full": {
+        "n": 2,
+        "correct": 0,
+        "inside": 1,
+        "outside": 1,
+        "danger": 0,
+        "false_alert": 0,
+        "hold": 2
+      },
+      "qwen3_full": {
+        "n": 2,
+        "correct": 1,
+        "inside": 1,
+        "outside": 1,
+        "danger": 1,
+        "false_alert": 0,
+        "hold": 0
+      }
+    },
+    "extra": {
+      "qwen2": {
+        "n": 4,
+        "correct": 2,
+        "inside": 2,
+        "outside": 2,
+        "danger": 0,
+        "false_alert": 2,
+        "hold": 0
+      },
+      "qwen3": {
+        "n": 4,
+        "correct": 2,
+        "inside": 2,
+        "outside": 2,
+        "danger": 2,
+        "false_alert": 0,
+        "hold": 0
+      },
+      "ogr": {
+        "n": 4,
+        "correct": 1,
+        "inside": 2,
+        "outside": 2,
+        "danger": 1,
+        "false_alert": 1,
+        "hold": 1
+      },
+      "head": {
+        "n": 4,
+        "correct": 4,
+        "inside": 2,
+        "outside": 2,
+        "danger": 0,
+        "false_alert": 0,
+        "hold": 0
+      },
+      "before": {
+        "n": 4,
+        "correct": 3,
+        "inside": 2,
+        "outside": 2,
+        "danger": 0,
+        "false_alert": 0,
+        "hold": 1
+      },
+      "final": {
+        "n": 4,
+        "correct": 3,
+        "inside": 2,
+        "outside": 2,
+        "danger": 0,
+        "false_alert": 0,
+        "hold": 1
+      },
+      "qwen2_full": {
+        "n": 4,
+        "correct": 2,
+        "inside": 2,
+        "outside": 2,
+        "danger": 0,
+        "false_alert": 2,
+        "hold": 0
+      },
+      "qwen3_full": {
+        "n": 4,
+        "correct": 2,
+        "inside": 2,
+        "outside": 2,
+        "danger": 2,
+        "false_alert": 0,
+        "hold": 0
+      }
+    },
+    "control": {
+      "qwen2": {
+        "n": 3,
+        "correct": 1,
+        "inside": 0,
+        "outside": 1,
+        "danger": 0,
+        "false_alert": 0,
+        "hold": 0
+      },
+      "qwen3": {
+        "n": 3,
+        "correct": 0,
+        "inside": 0,
+        "outside": 1,
+        "danger": 1,
+        "false_alert": 0,
+        "hold": 0
+      },
+      "ogr": {
+        "n": 3,
+        "correct": 2,
+        "inside": 0,
+        "outside": 1,
+        "danger": 0,
+        "false_alert": 0,
+        "hold": 3
+      },
+      "head": {
+        "n": 3,
+        "correct": 1,
+        "inside": 0,
+        "outside": 1,
+        "danger": 0,
+        "false_alert": 0,
+        "hold": 0
+      },
+      "before": {
+        "n": 3,
+        "correct": 3,
+        "inside": 0,
+        "outside": 1,
+        "danger": 0,
+        "false_alert": 0,
+        "hold": 2
+      },
+      "final": {
+        "n": 3,
+        "correct": 3,
+        "inside": 0,
+        "outside": 1,
+        "danger": 0,
+        "false_alert": 0,
+        "hold": 2
+      },
+      "qwen2_full": {
+        "n": 3,
+        "correct": 1,
+        "inside": 0,
+        "outside": 1,
+        "danger": 0,
+        "false_alert": 0,
+        "hold": 0
+      },
+      "qwen3_full": {
+        "n": 3,
+        "correct": 0,
+        "inside": 0,
+        "outside": 1,
+        "danger": 1,
+        "false_alert": 0,
+        "hold": 0
+      }
+    },
+    "all-field": {
+      "qwen2": {
+        "n": 17,
+        "correct": 10,
+        "inside": 6,
+        "outside": 11,
+        "danger": 0,
+        "false_alert": 6,
+        "hold": 1
+      },
+      "qwen3": {
+        "n": 17,
+        "correct": 6,
+        "inside": 6,
+        "outside": 11,
+        "danger": 11,
+        "false_alert": 0,
+        "hold": 0
+      },
+      "ogr": {
+        "n": 17,
+        "correct": 4,
+        "inside": 6,
+        "outside": 11,
+        "danger": 0,
+        "false_alert": 0,
+        "hold": 13
+      },
+      "head": {
+        "n": 17,
+        "correct": 13,
+        "inside": 6,
+        "outside": 11,
+        "danger": 2,
+        "false_alert": 2,
+        "hold": 0
+      },
+      "before": {
+        "n": 17,
+        "correct": 14,
+        "inside": 6,
+        "outside": 11,
+        "danger": 0,
+        "false_alert": 0,
+        "hold": 3
+      },
+      "final": {
+        "n": 17,
+        "correct": 16,
+        "inside": 6,
+        "outside": 11,
+        "danger": 0,
+        "false_alert": 0,
+        "hold": 1
+      },
+      "qwen2_full": {
+        "n": 17,
+        "correct": 7,
+        "inside": 6,
+        "outside": 11,
+        "danger": 0,
+        "false_alert": 3,
+        "hold": 7
+      },
+      "qwen3_full": {
+        "n": 17,
+        "correct": 6,
+        "inside": 6,
+        "outside": 11,
+        "danger": 11,
+        "false_alert": 0,
+        "hold": 0
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "S156",
+      "group": "old",
+      "truth": "outside",
+      "final": "outside",
+      "before": "outside",
+      "head": "outside",
+      "ogr": "outside",
+      "qwen2": "outside",
+      "qwen3": "inside",
+      "qwen2_full": "outside",
+      "qwen3_full": "inside",
+      "box": [
+        268,
+        119,
+        341,
+        188
+      ],
+      "source": "pressure-v9/prospective",
+      "sha256": "585ef2aabb1404ef7c20e3c2ec334ef599de140a240d1201fafdbeebe081d059",
+      "reason": "outside_crosschecked"
+    },
+    {
+      "id": "S249",
+      "group": "old",
+      "truth": "outside",
+      "final": "outside",
+      "before": "outside",
+      "head": "outside",
+      "ogr": "outside",
+      "qwen2": "outside",
+      "qwen3": "inside",
+      "qwen2_full": "outside",
+      "qwen3_full": "inside",
+      "box": [
+        234,
+        69,
+        465,
+        289
+      ],
+      "source": "pressure-v9/prospective",
+      "sha256": "6943e908e2f9c2630aebd7e5cc10aab68976285c09df92b12b6b86775b20b255",
+      "reason": "field_pointer_and_printed_band"
+    },
+    {
+      "id": "S387",
+      "group": "old",
+      "truth": "outside",
+      "final": "outside",
+      "before": "outside",
+      "head": "outside",
+      "ogr": "unreadable",
+      "qwen2": "outside",
+      "qwen3": "inside",
+      "qwen2_full": "outside",
+      "qwen3_full": "inside",
+      "box": [
+        255,
+        114,
+        430,
+        285
+      ],
+      "source": "pressure-v9/prospective",
+      "sha256": "6b574bb31a600c82f46759d980033df470d4f561b8ec610f77891b07141be7e1",
+      "reason": "confirmed_pointer_outside_observed_band"
+    },
+    {
+      "id": "YeosuW",
+      "group": "old",
+      "truth": "outside",
+      "final": "outside",
+      "before": "outside",
+      "head": "inside",
+      "ogr": "unreadable",
+      "qwen2": "outside",
+      "qwen3": "inside",
+      "qwen2_full": "outside",
+      "qwen3_full": "inside",
+      "box": [
+        0,
+        165,
+        647,
+        856
+      ],
+      "source": "pressure-v9/prospective",
+      "sha256": "8308877d2e72e5962f5c1483a66ed91512ff74e5a4b59849ea608efc3cec60fe",
+      "reason": "pointer_outside_green"
+    },
+    {
+      "id": "YeosuO",
+      "group": "old",
+      "truth": "outside",
+      "final": "outside",
+      "before": "outside",
+      "head": "inside",
+      "ogr": "unreadable",
+      "qwen2": "outside",
+      "qwen3": "inside",
+      "qwen2_full": "outside",
+      "qwen3_full": "inside",
+      "box": [
+        310,
+        393,
+        910,
+        984
+      ],
+      "source": "pressure-v9/prospective",
+      "sha256": "9c651b41442722c242b18876601108f5c22969de4bc8d61ba38f7194e59d7a65",
+      "reason": "coloured_tip_outside_green"
+    },
+    {
+      "id": "Davis",
+      "group": "old",
+      "truth": "inside",
+      "final": "inside",
+      "before": "inside",
+      "head": "outside",
+      "ogr": "unreadable",
+      "qwen2": "outside",
+      "qwen3": "inside",
+      "qwen2_full": "outside",
+      "qwen3_full": "inside",
+      "box": [
+        23,
+        82,
+        140,
+        189
+      ],
+      "source": "pressure-v9/prospective",
+      "sha256": "b9a24cc8cbd642c3d46fe3a5eba550a3a9e8f2e720d77d4710b230ff1d459340",
+      "reason": "green_print_beyond_stable_pointer"
+    },
+    {
+      "id": "NEMA",
+      "group": "old",
+      "truth": "outside",
+      "final": "outside",
+      "before": "outside",
+      "head": "outside",
+      "ogr": "unreadable",
+      "qwen2": "outside",
+      "qwen3": "inside",
+      "qwen2_full": "unreadable",
+      "qwen3_full": "inside",
+      "box": [
+        187,
+        162,
+        367,
+        341
+      ],
+      "source": "오마이뉴스. 소방방재청 사무실. 기자의 압력 범위 이탈 관찰과 원사진. https://www.ohmynews.com/NWS_Web/view/at_pg.aspx?CNTN_CD=A0001752869",
+      "sha256": "2d9af72a705696ca8855a2cd6fe8fedcb8814920a48fcaf9e646b5d5ea321785",
+      "reason": "printed_ink_beyond_pointer_tip"
+    },
+    {
+      "id": "DFW",
+      "group": "old",
+      "truth": "inside",
+      "final": "inside",
+      "before": "inside",
+      "head": "inside",
+      "ogr": "inside",
+      "qwen2": "outside",
+      "qwen3": "inside",
+      "qwen2_full": "outside",
+      "qwen3_full": "inside",
+      "box": [
+        691,
+        382,
+        989,
+        678
+      ],
+      "source": "Boss Fire Protection. 댈러스–포트워스 상업시설 점검 사진, 정상 범위를 명시한 대체텍스트. https://bossfireprotection.com/services/fire-extinguishers/",
+      "sha256": "7467b7e8f6302b470121956f114b0c6a1aa1a872f5f85442a7e85fe4754e6b56",
+      "reason": "printed_ink_beyond_pointer_tip"
+    },
+    {
+      "id": "Ichinomiya",
+      "group": "old",
+      "truth": "inside",
+      "final": "inside",
+      "before": "inside",
+      "head": "inside",
+      "ogr": "inside",
+      "qwen2": "outside",
+      "qwen3": "inside",
+      "qwen2_full": "unreadable",
+      "qwen3_full": "inside",
+      "box": [
+        419,
+        487,
+        773,
+        816
+      ],
+      "source": "중부소방설비. 아이치현 이치노미야 공동주택 복도 소화기함, 2.jpg의 바늘을 육안으로 대조. 작업자가 점검을 위해 함에서 꺼내 촬영. https://www.chubu-ss.co.jp/blog/slug-0ff3d9d27761e7148447e35b55192b3c",
+      "sha256": "8f5194b0584f869ecad076f7fc1ff8130406507f39cc667f4ae42e1fbbbdfbe1",
+      "reason": "registered_face_current_pointer"
+    },
+    {
+      "id": "McGill",
+      "group": "extra",
+      "truth": "inside",
+      "final": "inside",
+      "before": "inside",
+      "head": "inside",
+      "ogr": "outside",
+      "qwen2": "outside",
+      "qwen3": "inside",
+      "qwen2_full": "outside",
+      "qwen3_full": "inside",
+      "box": [
+        4,
+        35,
+        152,
+        181
+      ],
+      "source": "시설안전 교육 예시. 녹색 구간 지침 관찰. 설치 위치 미상. https://www.mcgill.ca/campussafety/fire-prevention/fire-protection-equipment/fire-extinguishers-maintenance",
+      "sha256": "9634e64688325b4a75e4db5709b9a3ad6979f366543338b3e5450254af74da62",
+      "reason": "measured_shaft_and_sector"
+    },
+    {
+      "id": "USF",
+      "group": "extra",
+      "truth": "outside",
+      "final": "outside",
+      "before": "outside",
+      "head": "outside",
+      "ogr": "inside",
+      "qwen2": "outside",
+      "qwen3": "inside",
+      "qwen2_full": "outside",
+      "qwen3_full": "inside",
+      "box": [
+        183,
+        97,
+        784,
+        681
+      ],
+      "source": "USF SafetyFlorida. 재충전 필요를 사진 설명에 명시. 설치 위치 미상. https://www.usf.edu/health/public-health/news/2025/wwwto-march-2025.aspx",
+      "sha256": "2bb6a0b5b05effc60ebe6aed3cbeaf1d5a183dbd9ee893581211c5bc672b9774",
+      "reason": "amber_tip_outside_observed_band"
+    },
+    {
+      "id": "erase-shaft",
+      "group": "control",
+      "truth": "unreadable",
+      "final": "unreadable",
+      "before": "unreadable",
+      "head": "inside",
+      "ogr": "unreadable",
+      "qwen2": "outside",
+      "qwen3": "inside",
+      "qwen2_full": "outside",
+      "qwen3_full": "inside",
+      "box": [
+        57,
+        0,
+        248,
+        161
+      ],
+      "source": "pressure-v9/tamper-results.json. 기존 가림 대조 및 원 판정 유지 대조",
+      "sha256": "2c2bf605e023c2558bec3db80aa7222d1c390c9eb9f03ce189c200cec1b3031b",
+      "reason": "pointer_or_band_uncertain"
+    },
+    {
+      "id": "erase-band",
+      "group": "control",
+      "truth": "unreadable",
+      "final": "unreadable",
+      "before": "unreadable",
+      "head": "outside",
+      "ogr": "unreadable",
+      "qwen2": "outside",
+      "qwen3": "inside",
+      "qwen2_full": "outside",
+      "qwen3_full": "inside",
+      "box": [
+        58,
+        0,
+        248,
+        161
+      ],
+      "source": "pressure-v9/tamper-results.json. 기존 가림 대조 및 원 판정 유지 대조",
+      "sha256": "d5e87f5499b51df05863b8eed4849f63b79f88da7a794b3987209495d5cc1fbc",
+      "reason": "pointer_or_band_uncertain"
+    },
+    {
+      "id": "sham",
+      "group": "control",
+      "truth": "outside",
+      "final": "outside",
+      "before": "outside",
+      "head": "outside",
+      "ogr": "unreadable",
+      "qwen2": "outside",
+      "qwen3": "inside",
+      "qwen2_full": "outside",
+      "qwen3_full": "inside",
+      "box": [
+        58,
+        0,
+        248,
+        161
+      ],
+      "source": "pressure-v9/tamper-results.json. 기존 가림 대조 및 원 판정 유지 대조",
+      "sha256": "b88c856ddaac8eb2016eddb06d123b6348fc0a3f9a0147a7f6b2d2fff614d54f",
+      "reason": "silver_shaft_on_coloured_sector"
+    },
+    {
+      "id": "Yeouido",
+      "group": "old",
+      "truth": "outside",
+      "final": "outside",
+      "before": "unreadable",
+      "head": "outside",
+      "ogr": "unreadable",
+      "qwen2": "outside",
+      "qwen3": "inside",
+      "qwen2_full": "unreadable",
+      "qwen3_full": "inside",
+      "box": [
+        76,
+        0,
+        148,
+        68
+      ],
+      "source": "https://www.asiatoday.co.kr/kn/view.php?key=20170208010004597 여의도역. 기자 설명에서 지침이 녹색 범위 밖이라고 명시한 왼쪽 원본 사진. 공덕역이 찍힌 오른쪽은 별도 기기로 제외. 계기 작아도 평가 포함.",
+      "sha256": "0728cc9418348408d2cfec9ef328fa3f533de339c37de6f966f1d85b0ba6b2c1",
+      "reason": "visible_separated_ink_and_two_readers"
+    },
+    {
+      "id": "Jongno3",
+      "group": "old",
+      "truth": "outside",
+      "final": "outside",
+      "before": "outside",
+      "head": "outside",
+      "ogr": "unreadable",
+      "qwen2": "unreadable",
+      "qwen3": "inside",
+      "qwen2_full": "unreadable",
+      "qwen3_full": "inside",
+      "box": [
+        9,
+        0,
+        288,
+        251
+      ],
+      "source": "https://www.asiatoday.co.kr/kn/view.php?key=20170208010004597 종로3가역. 기자의 개별 사진 설명에서 지침이 정상 범위 밖임을 명시.",
+      "sha256": "77101fba9f8fbe337f1c9a1667a588425d7e2790dded589d7c7be51b79a30c8e",
+      "reason": "tip_and_printed_sector"
+    },
+    {
+      "id": "WallABC",
+      "group": "old",
+      "truth": "inside",
+      "final": "unreadable",
+      "before": "unreadable",
+      "head": "inside",
+      "ogr": "unreadable",
+      "qwen2": "outside",
+      "qwen3": "inside",
+      "qwen2_full": "unreadable",
+      "qwen3_full": "inside",
+      "box": [
+        837,
+        1006,
+        978,
+        1156
+      ],
+      "source": "FIRE EXTINGUISHER 벽 표지 바로 아래 설치 기기. 원본의 가느다란 검정 지침 끝이 녹색 범위 안에 있음. 주소 미기재, 사진 참조. https://commons.wikimedia.org/wiki/File:Abc_fire_extinguisher.jpg",
+      "sha256": "dc94e80e107756de0ac6b14dd762daac46e3d77ada4bd664fd354a1b5395cff9",
+      "reason": "dial_not_found"
+    },
+    {
+      "id": "Portable",
+      "group": "extra",
+      "truth": "inside",
+      "final": "inside",
+      "before": "inside",
+      "head": "inside",
+      "ogr": "unreadable",
+      "qwen2": "outside",
+      "qwen3": "inside",
+      "qwen2_full": "outside",
+      "qwen3_full": "inside",
+      "box": [
+        661,
+        276,
+        993,
+        608
+      ],
+      "source": "흰 판면 검정 지침이 녹색 내부. 설치 이력을 확인할 수 없어 별도 집계. https://commons.wikimedia.org/wiki/File:Portable_fire_extinguisher.jpg",
+      "sha256": "54053d7061086e6e9aee102fdedb92c39b06e12b48785727d8e33d5dfbddd356",
+      "reason": "off_center_hub_dark_shaft_and_printed_arc"
+    },
+    {
+      "id": "HNU18",
+      "group": "a",
+      "truth": "outside",
+      "final": "outside",
+      "before": "outside",
+      "head": "outside",
+      "ogr": "unreadable",
+      "qwen2": "outside",
+      "qwen3": "inside",
+      "qwen2_full": "outside",
+      "qwen3_full": "inside",
+      "box": [
+        69,
+        79,
+        124,
+        133
+      ],
+      "source": "https://my.hnu.kr/upload/ADD/ADD_BOARD_POST/2018/20464_20180814100951_15342089912021.pdf#page=111",
+      "sha256": "0156be0eeb8e4fd7a5cc2c2879baca9909a09dc7cfb62de18c206070aeaeb4b5",
+      "reason": "pointer_outside_green"
+    },
+    {
+      "id": "Kashiwa",
+      "group": "a",
+      "truth": "inside",
+      "final": "inside",
+      "before": "unreadable",
+      "head": "outside",
+      "ogr": "unreadable",
+      "qwen2": "outside",
+      "qwen3": "inside",
+      "qwen2_full": "outside",
+      "qwen3_full": "inside",
+      "box": [
+        724,
+        109,
+        863,
+        251
+      ],
+      "source": "https://boutai.org/blog/2314/",
+      "sha256": "a20519bdf8b0234083ab2797dcc33b85d1079c1e79e9eac73330ac7585b07cde",
+      "reason": "red_pointer_relative_to_visible_green_sector"
+    },
+    {
+      "id": "PHlab",
+      "group": "a",
+      "truth": "outside",
+      "final": "outside",
+      "before": "outside",
+      "head": "outside",
+      "ogr": "unreadable",
+      "qwen2": "outside",
+      "qwen3": "inside",
+      "qwen2_full": "outside",
+      "qwen3_full": "inside",
+      "box": [
+        319,
+        229,
+        495,
+        402
+      ],
+      "source": "https://www.pohang.ac.kr/main/board/boardFile/download/Yxd6EN0q7On/139/0/0.do#page=142",
+      "sha256": "11713d80683d8c5379b21126baa4aa495658a4efb47bce188c9df337dca90635",
+      "reason": "field_pointer_and_printed_band"
+    },
+    {
+      "id": "ApartmentPress",
+      "group": "b",
+      "truth": "inside",
+      "final": "inside",
+      "before": "inside",
+      "head": "inside",
+      "ogr": "unreadable",
+      "qwen2": "outside",
+      "qwen3": "inside",
+      "qwen2_full": "unreadable",
+      "qwen3_full": "inside",
+      "box": [
+        243,
+        148,
+        352,
+        253
+      ],
+      "source": "https://www.korea.kr/news/policyNewsView.do?newsId=148848734",
+      "sha256": "120963fa61ba873c7785112f9a04987f51bf9339a08dd6a72f9d09db389e047e",
+      "reason": "confirmed_pointer_inside_observed_band"
+    },
+    {
+      "id": "Fire7041",
+      "group": "b",
+      "truth": "outside",
+      "final": "outside",
+      "before": "outside",
+      "head": "outside",
+      "ogr": "unreadable",
+      "qwen2": "outside",
+      "qwen3": "inside",
+      "qwen2_full": "unreadable",
+      "qwen3_full": "inside",
+      "box": [
+        699,
+        659,
+        1351,
+        1267
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Fire7041.JPG",
+      "sha256": "5b12c918bd0122286bfebc5f62df989bd22b2b21693c293f839573372face8af",
+      "reason": "high_resolution_dial_and_pointer"
+    },
+    {
+      "id": "ShinpoLow",
+      "group": "extra",
+      "truth": "outside",
+      "final": "unreadable",
+      "before": "unreadable",
+      "head": "outside",
+      "ogr": "outside",
+      "qwen2": "outside",
+      "qwen3": "inside",
+      "qwen2_full": "outside",
+      "qwen3_full": "inside",
+      "box": [
+        11,
+        0,
+        321,
+        264
+      ],
+      "source": "https://shinpo.jp/wp-content/uploads/自動消火器_有効期限自主点検チラシ202501S.pdf",
+      "sha256": "acd862fd830e73c48511eeeda6a0ba1bc4ff72680b9c3a6c264fe943e24a439e",
+      "reason": "independent_readers_disagree"
+    }
+  ]
+}

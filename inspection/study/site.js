@@ -46,6 +46,8 @@ for (const button of switches) {
       img.src = 'inspection/study/' + serial + '-' + img.dataset.kind + '.jpg';
       img.alt = img.alt.replace(/^\d{6}/,serial);
     }
+    const caption = document.querySelector('.quality-grid figure:first-child figcaption');
+    if (caption) caption.textContent = serial + ' · 압력계와 라벨';
     document.getElementById('quality-caption').textContent = '제조번호 ' + serial + ' · 위는 압력계, 아래는 내용연한 라벨입니다.';
   });
 }

@@ -115,3 +115,9 @@ footer {margin-top:55px;}
   .reading-examples {grid-template-columns:1fr;gap:17px;}
   .reading-example:first-child {display:grid;grid-template-columns:minmax(0,1fr) minmax(85px,31%);gap:12px;align-items:start;}
 }
+
+.framework-figure img{max-width:820px;margin-inline:auto}
+.framework-figure figcaption{text-align:center}
+.source-links{flex-wrap:wrap}
+#go2 .source-links{margin:16px 0 26px}
+@media(max-width:560px){.framework-figure{margin-inline:0}.framework-figure figcaption{text-align:left}.study-table th,.study-table td{white-space:nowrap}.table-wrap{max-width:100%}.buttons{flex-wrap:wrap}}

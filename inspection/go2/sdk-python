@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -e
+root="$(cd "$(dirname "$0")" && pwd)"
+if [[ -d "$root/.sdk-dds" ]]; then
+  export CYCLONEDDS_HOME="$root/.sdk-dds"
+  export LD_LIBRARY_PATH="$root/.sdk-dds/lib:$root/.sdk-dds/lib64${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+else
+  unset CYCLONEDDS_HOME
+fi
+unset PYTHONPATH CYCLONEDDS_URI
+exec "$root/.sdk-env/bin/python" "$@"

@@ -117,7 +117,153 @@ footer {margin-top:55px;}
 }
 
 .framework-figure img{max-width:820px;margin-inline:auto}
-.framework-figure figcaption{text-align:center}
+
 .source-links{flex-wrap:wrap}
 #go2 .source-links{margin:16px 0 26px}
-@media(max-width:560px){.framework-figure{margin-inline:0}.framework-figure figcaption{text-align:left}.study-table th,.study-table td{white-space:nowrap}.table-wrap{max-width:100%}.buttons{flex-wrap:wrap}}
+@media(max-width:560px){.framework-figure{margin-inline:0}.table-wrap{max-width:100%}.buttons{flex-wrap:wrap}}
+
+/* Route distances and reading status */
+.floor figcaption {
+  display:grid; grid-template-columns:minmax(0,1fr) auto;
+  gap:5px 10px; align-items:baseline; margin-top:10px;
+}
+.floor figcaption b {white-space:nowrap;text-align:right;font-weight:670;font-variant-numeric:tabular-nums}
+#routes .alert-action {color:#933c1c;font-weight:650}
+.framework-figure figcaption {align-items:baseline;flex-wrap:wrap;justify-content:center}
+.framework-figure figcaption a {white-space:nowrap}
+.diagram-link {display:none}
+#school .quality-head {padding-top:24px;margin-top:30px;border-top:1px solid #dbe5e1;align-items:center}
+#quality-caption {margin:6px 0 12px}
+#school .quality-grid figcaption {display:block;margin:0}
+#go2 .source-links {margin:0}
+footer strong {font-size:16px;color:var(--ink);letter-spacing:-.04em}
+
+/* Matched conditions and model comparisons */
+.outcome {
+  padding:22px 28px 24px;margin:0 0 32px;
+  border-radius:12px;background:#103933;color:#fff;
+}
+.outcome p {
+  display:flex;align-items:center;justify-content:space-between;gap:4px 14px;flex-wrap:wrap;
+  margin:0 0 18px;padding:0 0 15px;border-bottom:1px solid #376059;
+}
+.outcome p strong {font-size:18px;font-weight:650;letter-spacing:-.025em}
+.outcome p span,.outcome dt {font-size:14px;color:#c6dfd8}
+.outcome dl {display:grid;grid-template-columns:repeat(3,1fr);margin:0}
+.outcome dl>div+div {padding-left:clamp(16px,4vw,52px);border-left:1px solid #376059}
+.outcome dd {
+  margin:6px 0 0;line-height:1.12;font-size:clamp(28px,3.2vw,38px);font-weight:650;
+  letter-spacing:-.04em; white-space:nowrap;font-variant-numeric:tabular-nums;
+}
+.outcome dd span {font-size:.49em;color:#9be5c4;letter-spacing:-.02em;font-weight:600}
+#results .study-measure tbody tr:last-child>* {color:#095444;background:#e4f4ec;font-weight:700}
+#results .study-measure tbody tr:last-child th {box-shadow:inset 3px 0 #23705e}
+#results .study-table :is(th,td):not(:first-child) {text-align:center}
+#results .study-table td {white-space:nowrap}
+#results .fine strong {color:#1d5144;margin-right:6px}
+#results .evidence {margin:15px 0 32px;padding:13px 0;border-bottom:1px solid var(--line)}
+#results .evidence summary {color:#135144}
+#results .evidence p {font-size:14px;color:#455d55}
+.model-delta {margin-top:20px;font-size:13px}
+.model-delta p {margin:0 0 6px;font-size:13px;font-weight:600}
+.model-delta div {display:grid;grid-template-columns:4em 1fr 3em;gap:8px;align-items:center;color:#49605b}
+.model-delta div+div {margin-top:5px;color:#005b4b;font-weight:650}
+.model-delta i {
+  display:block;height:10px;border-radius:2px;
+  background:linear-gradient(to right,#99b0ab 83.333%,#e4edeb 83.333%);
+}
+.model-delta div+div i {background:linear-gradient(to right,#137761 91.667%,#e4edeb 91.667%)}
+.model-delta b {font-variant-numeric:tabular-nums;text-align:right}
+
+@media(max-width:900px){
+  .study-measure {grid-template-columns:1fr;gap:12px}
+  .model-delta {max-width:440px;margin:14px 0 4px}
+}
+@media(max-width:750px){
+  .outcome {padding:17px 18px;margin-bottom:24px}
+  .outcome p {align-items:start;flex-direction:column;gap:2px;margin-bottom:13px;padding-bottom:12px}
+  .outcome p span,.outcome dt {font-size:12px}
+  .outcome dl>div+div {padding-left:10px}
+  .outcome dd {font-size:25px}
+  .floor figcaption {font-size:13px;padding-inline:12px}
+  .study-table th,.study-table td {padding:9px 7px}
+  #results .study-table {font-size:13px}
+  #results .study-table thead th {font-size:12px}
+  #results .evidence {margin-bottom:24px}
+  #results .evidence p {font-size:13px}
+  #results .study-table th {text-wrap:balance}
+}
+@media(max-width:680px){
+  /* Reflow the diagram into its four steps. Keep the full-size drawing one tap away. */
+  .framework-figure {display:none}
+  .framework-figure+.flow {display:block; margin:0; padding:0; counter-reset:stage}
+  .flow li {position:relative;border:0;padding:0 0 19px 45px}
+  .flow li:last-child {padding-bottom:0}
+  .flow li:not(:last-child)::after {
+    content:"";position:absolute;top:34px;bottom:3px;left:15px;width:1px;background:#98b7af;
+  }
+  .flow li b {display:block;line-height:30px;font-size:17px}
+  .flow li b::before {
+    content:counter(stage,decimal-leading-zero);position:absolute;left:0;top:0;
+    width:31px;line-height:31px;border-radius:50%;text-align:center;
+    font-size:13px;letter-spacing:0;font-variant-numeric:tabular-nums;
+    background:#e3f2ed;color:#0a5748;
+  }
+  .flow li:nth-child(3) b::before {background:#fbefdf;color:#814815}
+  .flow li p {font-size:14px;line-height:1.65;margin-top:3px}
+  .flow li p span {display:block}
+  .flow li p span+span {margin-top:5px}
+  .diagram-link {
+    display:flex;justify-content:center;align-items:center;
+    color:#0c5b4b;background:#f4f9f7;border:1px solid #c7ded8;border-radius:8px;
+    min-height:44px;font-size:14px;font-weight:600;margin-top:18px;
+  }
+  #routes .table-wrap {overflow:visible}
+  #routes .study-table {display:block;font-size:13px}
+  #routes .study-table thead {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  #routes .study-table tbody {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px}
+  #routes .study-table tr {display:grid;grid-template-columns:1fr auto;gap:5px 6px;border-top:1px solid #c6d8d2;padding:13px 0}
+  #routes .study-table tr>* {border:none;padding:0}
+  #routes .study-table th {font-size:14px;color:#203834;font-weight:680}
+  #routes .study-table td[data-field] {grid-column:1/-1;display:grid;grid-template-columns:4.5em 1fr}
+  #routes .study-table td[data-field]::before {content:attr(data-field);color:#566963}
+  #routes .study-table td:last-child {grid-area:1/2;font-size:13px;font-weight:650;text-align:right}
+  #routes .source-links {margin-top:8px}
+  .floor-grid {grid-template-columns:1fr}
+}
+@media(max-width:560px){
+  .mast .buttons {display:grid;grid-template-columns:repeat(2,1fr);gap:8px;max-width:340px;margin-inline:auto}
+  .mast .pill {justify-content:center;min-height:40px;font-size:13px;padding:7px 4px}
+  #routes .study-table tbody {grid-template-columns:1fr}
+  .outcome {padding:15px 12px 17px}
+  .outcome p strong {font-size:16px}
+  .outcome dl {grid-template-columns:1fr 1.25fr 1.15fr}
+  .outcome dt {font-size:clamp(10px,2.9vw,12px);white-space:nowrap}
+  .outcome dd {font-size:clamp(20px,5.8vw,26px)}
+  .outcome dd span {font-size:12px}
+  #results .study-table {font-size:12px;table-layout:fixed}
+  #results .study-table thead th {font-size:11px}
+  #results .study-table :is(td,th) {padding:9px 4px;overflow-wrap:anywhere}
+  #results .study-table th:first-child {width:35%;padding-left:7px}
+  #results .study-table thead th:not(:first-child) {word-break:keep-all}
+  #results .study-measure .table-wrap {margin-top:2px}
+  #school .quality-head {margin-top:22px;padding-top:18px}
+  #school .quality-grid h4 {font-size:12px}
+  #school .quality-grid figcaption {font-size:11px;line-height:1.5;letter-spacing:-.02em}
+  .reading-example header p {font-size:13px}
+  #go2 .source-links a {line-height:2}
+}
+@media(max-width:370px){
+  .outcome {padding-inline:9px}
+  .outcome dl>div+div {padding-left:6px}
+  .bar {height:auto;flex-direction:column;gap:8px;padding:8px 0}
+  .bar nav {width:100%;justify-content:space-between}
+  .bar nav a {font-size:12px}
+  .counts {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .counts>div {padding-inline:12px}
+  .counts>div:nth-child(3) {border-left:0}
+  .counts span {font-size:12px}
+  .quality-head {flex-wrap:wrap;gap:8px}
+  .chapters {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .chapters button {padding-inline:12px}
+}

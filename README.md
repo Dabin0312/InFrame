@@ -4,7 +4,7 @@
 
 공장 설비동이나 물류센터에서는 담당자가 긴 동선을 반복해서 걸으며 기기별 상태를 기록합니다. InFrame은 사족보행 로봇 **Unitree Go2 EDU**가 등록된 소화기를 찾아 촬영하고, 담당자가 이상이 의심되는 기기와 판독이 어려운 항목을 근거 사진으로 확인할 수 있게 합니다.
 
-[프로젝트 페이지](https://dabin0312.github.io/InFrame/) · [사진 압력 점검 체험](https://dabin0312.github.io/InFrame/#own-data) · [Go2 현장키트](https://github.com/Dabin0312/InFrame/releases/tag/go2-fieldkit-v1) · [시연 영상](inspection/FILM.md)
+[프로젝트 페이지](https://dabin0312.github.io/InFrame/) · [MuJoCo 순찰 영상](https://dabin0312.github.io/InFrame/#patrol) · [사진 압력 점검 체험](https://dabin0312.github.io/InFrame/#own-data) · [Go2 실행 자료](https://dabin0312.github.io/InFrame/#go2) · [전체 시연 영상](inspection/FILM.md)
 
 ## 전체 프레임워크
 
@@ -17,18 +17,42 @@
 
 [Go2 실기기 소스](inspection/go2/) · [학습·평가 코드](inspection/) · [브라우저 판독기](inspection/browser/) · [원자료 출처](DATA-NOTICES.md)
 
-## 배포와 검증
+## 순찰과 판독 성능
 
-학교 소화기 두 대를 방문하는 경로를 Go2 EDU에 배포했습니다. 아래 학교 사진 결과는 저장한 원본에 촬영 종료 규칙을 적용한 기록입니다. 압력 범위는 사진에 보이는 지침을 기준으로 하며, 용기 내부의 실제 압력은 별도 확인이 필요합니다.
+[MuJoCo 두 층 순찰](https://dabin0312.github.io/InFrame/#patrol)에서는 층마다 소화기 두 대를 방문하고 같은 층의 출발점으로 돌아왔습니다. 네 대 모두 [지도에 등록한 기기](https://dabin0312.github.io/InFrame/#routes)와 일치했고, 압력 이상 알림 1건과 재점검 기록 3건을 남겼습니다.
 
-| 검증 환경 | 확인한 내용 | 결과 |
-|---|---|---|
-| [MuJoCo 두 층 순찰](https://dabin0312.github.io/InFrame/#routes) | 층마다 소화기 두 대 방문 후 출발점 복귀 | 기기 식별 4/4, 복귀 2/2. 이상 알림 1건, 재점검 3건 |
-| [MuJoCo 촬영 방식](inspection/study/trials.csv) | 3개 배치 × 2대 × 3가지 가시 조건 | 항상 이동과 보류 시 이동 모두 9/18 정답. 보류 시에만 이동하면 두 번째 정차가 18회에서 14회로, 조건당 평균 시간이 455초에서 366초로 감소 |
-| [별도 배치 시험](inspection/study/additional-trials.csv) | 위치당 한 장씩 촬영한 6개 조건 | 세 방식 모두 1/6 정답. 이상 조건 3건 모두 보류 |
-| [Habitat-Sim](https://dabin0312.github.io/InFrame/#replay) | 성 내부와 아파트에서 근거리 판독 | 계기가 보일 때 장면별 30/30 정답. 가림 12건 모두 보류, 기기 제거 12회 오보고 0건 |
-| [시설 사진](inspection/study/facility-results.json) | 기기별 기준과 압력 판독 일치 여부 | 기존 11/12, 개발용 3/3, 개발 후 처음 평가한 기기 2/2 |
-| [학교 사진](https://dabin0312.github.io/InFrame/#school) | 제조번호 두 개, 기기당 원본 4장 | 004152는 첫 장, 004902는 두 번 보류 후 세 번째 장에서 압력 판독. 날짜는 전체 8장 중 7장에서 2031년 12월로 인식 |
+### 촬영 방식 비교
+
+MuJoCo에서 배치 3종, 소화기 2대, 가시 조건 3종을 조합해 18개 조건을 시험했습니다. 매번 이동한 경우와 판독을 보류했을 때만 이동한 경우 모두 **18건 중 9건**을 맞혔습니다. 보류 시에만 이동하자 두 번째 위치 방문은 **4회**, 조건당 평균 시간은 **89초** 줄었습니다.
+
+| 촬영 방식 | 압력 판독 정답 | 두 번째 위치 방문 | 조건당 평균 시간 |
+|---|---:|---:|---:|
+| 한 장 촬영 | 1/18 | 0회 | 49초 |
+| 제자리 연속 촬영 | 4/18 | 0회 | 140초 |
+| 매번 이동 | 9/18 | 18회 | 455초 |
+| **판독 보류 시에만 이동** | **9/18** | **14회** | **366초** |
+
+평균 시간은 시뮬레이션 주행 시간과 컴퓨터 판독 시간을 합한 값입니다. [18개 조건별 기록](inspection/study/trials.csv)에서 제자리 연속 촬영으로 읽지 못한 14건 중 5건을 이동 후 추가로 판독했습니다. 이 중 4건은 계기가 일부 가려진 경우였습니다.
+
+[새 배치 3곳의 추가 시험](inspection/study/additional-trials.csv)에서는 위치당 한 장씩 촬영했습니다. 한 장 촬영과 두 이동 방식 모두 6건 중 1건만 맞혔고, 이상 조건 3건은 모두 보류했습니다.
+
+### 근거리 점검과 시설 사진
+
+- [Habitat-Sim 근거리 점검](https://dabin0312.github.io/InFrame/#replay)에서 계기가 보일 때는 성 내부와 아파트에서 각각 30건 모두 맞혔습니다. 가림 12건은 모두 보류했고, 소화기를 치운 12회에는 기기가 있다고 보고한 사례가 없었습니다.
+- [시설 소화기 평가](https://dabin0312.github.io/InFrame/#results)에서 기존 12대 중 압력 범위를 맞힌 기기 수가 **10대(직전 v9)에서 11대(개선 v9)**로 늘었습니다. 개선 v9은 개발용 3대와 개발 후 처음 평가한 2대도 모두 맞혔습니다. [기기별 판독 기록](inspection/study/facility-results.json) · [선실·정비대 촬영 영상](https://dabin0312.github.io/InFrame/#field)
+
+## 실기기 검증사진
+
+학교에 설치된 소화기 두 대의 사진으로 Go2에 적용한 압력계·내용연한 판독 기능을 검증했습니다. 관리번호 표찰이 없어 라벨의 제조번호로 구분했습니다. 기기별 원본 4장에 촬영 종료 규칙을 적용해 처음 판독에 성공한 시점까지만 표시했습니다.
+
+| 제조번호 | 첫 촬영 | 두 번째 촬영 | 세 번째 촬영 |
+|---|---|---|---|
+| `004152` | <img src="inspection/study/004152-1.jpg" width="100" alt="004152 첫 촬영 압력계"><br>**범위 안 · 종료** | — | — |
+| `004902` | <img src="inspection/study/004902-1.jpg" width="100" alt="004902 첫 촬영 압력계"><br>판독 보류 | <img src="inspection/study/004902-2.jpg" width="100" alt="004902 두 번째 촬영 압력계"><br>판독 보류 | <img src="inspection/study/004902-3.jpg" width="100" alt="004902 세 번째 촬영 압력계"><br>**범위 안 · 종료** |
+
+내용연한은 원본 8장 중 7장에서 **2031년 12월**로 읽었습니다. 압력 판독은 사진 속 바늘과 녹색 띠의 위치를 기준으로 합니다. 전체 사진을 따로 비교했을 때 `004152`는 촬영 각도에 따라 결과가 달라 실제 압력을 현장에서 확인해야 합니다.
+
+[원본 8장 판독과 거리별 화질 비교](https://dabin0312.github.io/InFrame/#school) · [내 사진으로 압력 점검](https://dabin0312.github.io/InFrame/#own-data)
 
 ## 실행과 재집계
 
@@ -41,7 +65,3 @@ python3 inspection/verify.py
 python3 inspection/check_results.py
 python3 -m http.server 8000
 ```
-
-## 이전 탐색 실험
-
-[OVSegDT ObjectNav](https://dabin0312.github.io/InFrame/objectnav.html) · [Semantic SLAM·H4](https://dabin0312.github.io/InFrame/h4-project.html) · [Go2 모의 연결](https://dabin0312.github.io/InFrame/go2-edu.html) · [단계별 재현 기록](RUNBOOK.md)
